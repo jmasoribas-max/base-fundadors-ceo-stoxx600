@@ -73,3 +73,10 @@ Entitat rellevant: Royal Dutch/Shell Group (Koninklijke/Shell Groep), combinacio
 ## Lot 22 · pas3_cerca
 
 - **L22-GB00BP6MXD84-F01** · fundador · 2022-2025 · [V] · `b`. «So, in 1907, the decision was taken to merge Shell Transport and Trading Company with Royal Dutch and form the Royal Dutch Shell Group.» [Font original](https://www.shell.com/who-we-are/our-history/our-company-history.model.json).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BP6MXD84-C01** · ceo · 2022 · [V] · `R1`. «Ben van Beurden stepped down from his role as Chief Executive Officer (CEO) at the end of 2022, his successor was Wael Sawan.» [Font original](https://www.shell.com/investors/results-and-reporting/annual-report-archive/_jcr_content/root/main/section_812377294/tabs/tab_1219767661/text.multi.stream/1742905354181/24ff673614687df7a13f18ce0cbd126cd73bc788/shell-annual-report-2022.pdf).
+- **L34-GB00BP6MXD84-C02** · ceo · 2023 · [V] · `R1`. «Wael Sawan was appointed as Chief Executive Officer (CEO) with effect from January 1, 2023.» [Font original](https://www.shell.com/investors/results-and-reporting/annual-report-archive/_jcr_content/root/main/section_812377294/tabs/tab/text.multi.stream/1742905301176/ce28b952e201476287788cfcf35406e464f9785c/shell-annual-report-2023.pdf).
+- **L34-GB00BP6MXD84-C03** · ceo · 2024 · [V] · `R1`. «Wael Sawan Chief Executive Officer Board Committee membership: N/A Lebanese and Canadian, 50. Appointed January 1, 2023.» [Font original](https://www.shell.com/investors/results-and-reporting/annual-report-archive/_jcr_content/root/main/section_812377294/tabs/tab_copy/text.multi.stream/1752580693041/6c20b8111738b9a590ba145f0d1c4fa0e530dae0/shell-annual-report-2024.pdf).
+- **L34-GB00BP6MXD84-C04** · ceo · 2025 · [V] · `R1`. «Wael Sawan Chief Executive Officer Board Committee membership: N/A Lebanese and Canadian, 51. Appointed January 1, 2023.» [Font original](https://www.shell.com/investors/results-and-reporting/annual-report/_jcr_content/root/main/section/promo/links/item0.stream/1774544186011/5727c329a58b5eb7a54442c0a03f562a5aef1159/shell-annual-report-2025-interactive.pdf).

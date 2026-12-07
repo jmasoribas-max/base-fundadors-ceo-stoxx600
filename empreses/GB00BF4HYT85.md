@@ -53,3 +53,7 @@ Entitat rellevant: JSC Bank of Georgia (constituida el 21/10/1994 per privatitza
 ## Lot 22 · pas3_cerca
 
 - **L22-GB00BF4HYT85-F01** · fundador · 2025 · [V] · `b`. «Date of birth June 1979» [Font original](https://find-and-update.company-information.service.gov.uk/officers/DG0XhPsc-dWZF603sIPLg4HgoVE/appointments).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BF4HYT85-C01** · ceo · 2025 · [V] · `R1`. «Archil Gachechiladze Chief Executive Officer Lion Finance Group PLC Registered No. 10917019 14 April 2025» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117838/NI-000117838.pdf).

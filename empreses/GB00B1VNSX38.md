@@ -55,3 +55,7 @@ Aquesta empresa no té entrades al registre de canvis de la v8 r1 (el registre c
 No consten pendències específiques d'aquesta empresa als fitxers d'origen d'aquest repositori.
 
 Índex: [INDEX.md](../INDEX.md) · Base: [dades/base_isin_any_v8r3.csv](../dades/base_isin_any_v8r3.csv)
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00B1VNSX38-F01** · fundador · 2016,2022-2025 · [V] · `e`. «1967 The Selby coalfield is discovered and the Central Electricity Generating Board begins building Drax Power Station to use its coal.» [Font original](https://www.drax.com/about-us/our-history/).

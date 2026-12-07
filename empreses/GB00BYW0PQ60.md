@@ -80,3 +80,7 @@ No consten pendències específiques d'aquesta empresa als fitxers d'origen d'aq
 - **L22-GB00BYW0PQ60-F01** · fundador · 2017-2025 · [V] · `b`. «Company type Public limited Company Incorporated on 1 July 1955» [Font original](https://find-and-update.company-information.service.gov.uk/company/00551412).
 - **L22-GB00BYW0PQ60-F02** · fundador · 2017-2025 · [V] · `b`. «Our story began in 1944, when Harold Samuel set up Land Securities, carrying out vital work to rebuild communities after World War Two.» [Font original](https://www.landsec.com/en/about/about-landsec).
 - **L22-GB00BYW0PQ60-F03** · fundador · 2020-2025 · [V] · `b`. «ALLAN, Mark Christopher Correspondence address 100 Victoria Street, London, United Kingdom, SW1E 5JL Role Active Director Date of birth April 1972» [Font original](https://find-and-update.company-information.service.gov.uk/company/04369054/officers).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BYW0PQ60-C01** · ceo · 2025 · [V] · `R1`. «Mark Allan, Chief Executive of Landsec, commented: "We continue to see clear positive momentum across every part of our business» [Font original](https://data.fca.org.uk/artefacts/NSM/RNS/3882de79-ce53-47b1-b3fb-f9c8e73d5cb4.html).

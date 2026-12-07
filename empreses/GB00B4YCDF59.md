@@ -63,3 +63,8 @@ Entitat rellevant: TalkTalk, negoci creat dins Carphone Warehouse (2002/2003) i 
 ## Lot 27 · Cites de CEO extretes dels documents de l'exercici
 
 - **L27-GB00B4YCDF59-C01** · 2016 · [V] · `evidencia_ceo` (`R1`). «Dido Harding as Chief Executive» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/136308118.pdf).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00B4YCDF59-F01** · fundador · 2016 · [V] · `e`. «In March 2010 we demerged from The Carphone Warehouse Group PLC and listed on the London Stock Exchange as TalkTalk Telecom Group PLC, and are now a constituent of the FTSE 250.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/27484372.pdf).
+- **L34-GB00B4YCDF59-F02** · fundador · 2016 · [V] · `e`. «Charles founded the Carphone Warehouse, and created TalkTalk in 2002.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/27484372.pdf).

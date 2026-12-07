@@ -92,3 +92,7 @@ Entitat rellevant: Rightmove.co.uk, formada el 2000 per Countrywide, Connells, H
 ## Lot 23 · pas3b_cerca
 
 - **L23-GB00BGDT3G23-F01** · fundador · 2023-2025 · [V] · `d`. «Johan will join Rightmove on 20 February 2023 as Executive Director and CEO designate and will be appointed Chief Executive Officer on 6 March 2023» [Font original](https://data.fca.org.uk/artefacts/NSM/PRN/202210210200PR_NEWS_UKDISCLO_0013.html).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BGDT3G23-C01** · ceo · 2022 · [V] · `R1`. «Peter Brooks-Johnson was Chief Executive Officer from 9 May 2017 and stepped down from the Board on 6 March 2023» [Font original](https://plc.rightmove.co.uk/content/uploads/2024/03/Rightmove-plc-Annual-Report-2023.pdf).

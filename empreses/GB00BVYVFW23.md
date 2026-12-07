@@ -88,3 +88,10 @@ No consten pendències específiques d'aquesta empresa als fitxers d'origen d'aq
 
 - **L27-GB00BVYVFW23-C01** · 2016 · [V] · `evidencia_ceo` (`R1`). «Trevor Mather Chief Executive» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/137477230.pdf).
 - **L27-GB00BVYVFW23-C02** · 2019 · [V] · `evidencia_ceo` (`R1`). «CEO Trevor Mather.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000007366.pdf).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BVYVFW23-C01** · ceo · 2022 · [V] · `R1`. «Nathan Coe, Chief Executive Officer of Auto Trader, said:» [Font original](https://www.investegate.co.uk/announcement/rns/autotrader-group-plc--auto/half-year-results/7332688).
+- **L34-GB00BVYVFW23-C02** · ceo · 2023 · [V] · `R1`. «Nathan Coe, Chief Executive Officer of Auto Trader, said:» [Font original](https://www.investegate.co.uk/announcement/rns/autotrader-group-plc--auto/half-year-results-/7869748).
+- **L34-GB00BVYVFW23-C03** · ceo · 2024 · [V] · `R1`. «Nathan Coe, Chief Executive Officer of Auto Trader, said:» [Font original](https://www.investegate.co.uk/announcement/rns/autotrader-group-plc--auto/half-year-results/8534718).
+- **L34-GB00BVYVFW23-C04** · ceo · 2025 · [V] · `R1`. «Nathan Coe, Chief Executive Officer of Autotrader, said:» [Font original](https://www.investegate.co.uk/announcement/rns/autotrader-group-plc--auto/half-year-results/9215511).

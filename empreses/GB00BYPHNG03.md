@@ -59,3 +59,8 @@ Entitat rellevant: Countryside Properties (negoci de promocio residencial fundat
 ## Lot 21 · dades_persona
 
 - **L21-GB00BYPHNG03-F01** · fundador · 2021 · [V] · `b`. «Since Countryside was founded in 1958, we have maintained a belief that placemaking is more than geography.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/123061519.pdf).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BYPHNG03-C01** · ceo · 2021 · [V] · `R1`. «Partnership homes developer Countryside Properties today announced chief executive Iain McPherson is to step down with immediate effect by mutual agreement.» [Font original](https://www.constructionenquirer.com/2022/01/13/countryside-chief-executive-takes-sudden-exit/).
+- **L34-GB00BYPHNG03-F01** · fundador · 2021 · [V] · `b`. «Iain Duncan MCPHERSON Filter appointments Filter appointments, selecting an input will reload the page. Current appointments Total number of appointments 20 Date of birth June 1973» [Font original](https://find-and-update.company-information.service.gov.uk/officers/PACA1vJnRTYOwCAcxgot8MpSRXY/appointments).

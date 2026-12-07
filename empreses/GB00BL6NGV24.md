@@ -66,3 +66,8 @@ Entitat rellevant: Negoci Dr. Martens de R. Griggs Group (empresa familiar de Wo
 ## Lot 27 · Cites de CEO extretes dels documents de l'exercici
 
 - **L27-GB00BL6NGV24-C01** · 2021 · [V] · `evidencia_ceo` (`R1`). «Our CEO , Kenn y Wilson» [Font original](https://filings.xbrl.org/213800QPT8YM6NQZPH28/2022-03-31/ESEF/GB/0/213800QPT8YM6NQZPH28-2022-03-31/reports/213800QPT8YM6NQZPH28-2022-03-31-T01.xhtml).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BL6NGV24-F01** · fundador · 2021 · [V] · `b`. «The first boot was born on 1 April 1960 in Wollaston, England, and was so called the ‘1460’.» [Font original](https://www.drmartensplc.com/application/files/3716/5519/3907/DMs-AR22.pdf).
+- **L34-GB00BL6NGV24-F02** · fundador · 2021 · [V] · `d`. «Appointed: July 2018. Experience: Kenny has 30 years of experience in building and growing global consumer brands. At Dr. Martens he has led the transition from private limited company to publicly listed business during the global pandemic. Prior to joining the business, Kenny was Chief Executive Officer of Cath Kidston for seven years.» [Font original](https://www.drmartensplc.com/application/files/3716/5519/3907/DMs-AR22.pdf).

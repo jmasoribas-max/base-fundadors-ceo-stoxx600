@@ -69,3 +69,7 @@ No consten pendències específiques d'aquesta empresa als fitxers d'origen d'aq
 - **L22-GB00BK9RKT01-F07** · fundador · 2024 · [V] · `b`. «Date of birth August 1970 TRAVIS PERKINS PLC (00824821)» [Font original](https://find-and-update.company-information.service.gov.uk/officers/EEW8jrXi2paw2CBJMkQHlXL1q3g/appointments).
 - **L22-GB00BK9RKT01-F08** · fundador · 2024 · [V] · `d`. «Role Resigned Director Appointed on 16 September 2024 Resigned on 10 March 2025» [Font original](https://find-and-update.company-information.service.gov.uk/officers/EEW8jrXi2paw2CBJMkQHlXL1q3g/appointments).
 - **L22-GB00BK9RKT01-F09** · fundador · 2024 · [V] · `d`. «British construction materials firm Travis Perkins on Wednesday named Pete Redfern as it new CEO, succeeding Nick Roberts who will step down on Sept. 16 after five years at the helm. Until 2022, Redfern was CEO of Taylor Wimpey, one of the UK’s largest home construction firms.» [Font original](https://swissinfo.ch/eng/travis-perkins-names-former-taylor-wimpey-boss-as-new-ceo/83322863).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BK9RKT01-X01** · context · 2021-2024 · [NV] · `context`. «SANDELL PERKINS PUBLIC LIMITED COMPANY 27 Oct 1964 - 21 Oct 1988» [Font original](https://find-and-update.company-information.service.gov.uk/company/00824821).

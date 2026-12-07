@@ -87,3 +87,7 @@ Entitat rellevant: Beazley Furlonge & Hiscox Limited (agent gestor de Lloyd's, 1
 - **L22-GB00BYQ0JC66-F05** · fundador · 2022-2025 · [V] · `d`. «Adrian joined Beazley in June 2001. Prior to this, Adrian was at General Re for eight years, writing both treaty and facultative business.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/128135526.pdf).
 - **L22-GB00BYQ0JC66-F06** · fundador · 2022-2025 · [V] · `d`. «Adrian joined Beazley in June 2001. Prior to this, Adrian was at General Re for eight years, writing both treaty and facultative business.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/128135526.pdf).
 - **L22-GB00BYQ0JC66-F07** · fundador · 2022-2025 · [V] · `b`. «COX, Adrian Peter Correspondence address 22 Bishopsgate, London, United Kingdom, EC2N 4BQ Role Resigned Director Date of birth March 1971» [Font original](https://find-and-update.company-information.service.gov.uk/company/09763575/officers).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BYQ0JC66-C01** · ceo · 2020 · [V] · `R1`. «David Andrew Horton Chief Executive» [Font original](https://www.beazley.com/globalassets/ir-documents/annual-reports/annual-report-2020/annual-report-2020.pdf).
