@@ -276,6 +276,9 @@ Paraules de Jordi a la sessió de Claude del 7/12/2026: «d'acord amb les tres r
 - **Hermès i Elior:** sense canvi. El representant d'Émile Hermès no surt anomenat Gérant de la cotitzada, i Elior ja no era una SCA.
 - **Cellnex 2016-2022 (i 2019 del segon ISIN):** de ND a 1 per D37 i P4. El fullet de l'oferta del 2015 (CNMV) diu que l'equip directiu «está dirigida por el fundador de Cellnex (ATS)». És «fundador» sol (P6), no l'expressió «CEO fundador» de la Q3. Com que Cellnex és una escissió d'Abertis, porta la marca de fundador d'escissió i la robustesa a 0, com Arkema. Aplicat al lot de correcció 8; la base queda sense files ND.
 - **INWIT 2023-2025:** el CEO (Diego Galli, director general) ho és per R3, amb la marca, com el 2022. L'emissor declara que el Consell no preveu un CEO i que el director general n'és «the figure most similar». L'etiqueta (0) no canvia. Aplicat al lot de correcció 8.
+- **Howden 2016-2017:** es manté l'1 per D37 («its founder and CEO, Matthew Ingle»), amb `fundador_transformador`=1 i `fundacio_corporativa`, perquè el 1995 va fundar Howdens com a divisió de MFI i la cotitzada és l'antiga MFI Furniture Group. Aplicat al lot de correcció 9.
+- **Heineken Holding i Dino Polska:** es mantenen sense CEO (R-SC). L'emissor descriu una direcció conjunta sense primer executiu, i no es llegeix com a co-CEO.
+- **Evraz 2018-2020: pendent, no aplicat.** Jordi va acceptar passar-lo a 0 sobre la base que l'emissor donava una prova d completa. No és així: Frolov entra el 1994 i la fundació és del 1992, dos anys, i la prova d en demana tres o més. Tampoc no tanquen la a ni la b. Sense una prova A completa, la P6 manté l'1 per `si_font_B`. Es torna a consultar a Jordi.
 
 ## Metodologia vigent
 
@@ -302,3 +305,5 @@ Actualitzat el 26/11/2026 per Claude (lot de correcció 6), perquè Jordi el rev
 Actualitzat el 7/12/2026 per Claude (lot de correcció 7), perquè Jordi el revisi i el fusioni: decisions de Jordi del 7/12/2026 (Michelin, Lagardère i KBC Ancora).
 
 Actualitzat el 7/12/2026 per Claude (lot de correcció 8), perquè Jordi el revisi i el fusioni: decisions de Jordi del 7/12/2026 sobre Cellnex i INWIT.
+
+Actualitzat el 7/12/2026 per Claude (lot de correcció 9), perquè Jordi el revisi i el fusioni: decisions de Jordi del 7/12/2026 sobre el lot 33 (Howden, Heineken Holding i Dino Polska; Evraz, pendent).
