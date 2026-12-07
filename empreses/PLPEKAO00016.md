@@ -141,3 +141,8 @@ Entitat rellevant: Bank Polska Kasa Opieki S.A. (Bank Pekao), establert el 17/3/
 - **L18-PLPEKAO00016-F02** · [V] · `context`. «The merger of Bank Pekao and the separated part of Bank BPH was a complex operation of a scale and scope not previously encountered in Polish banking. As a result, a new Bank Pekao was created - a large, strong institution and new quality on the banking market.» [Font original](https://www.pekao.com.pl/en/about-bank/History-of-Bank-Pekao.html).
 - **L18-PLPEKAO00016-F03** · [V] · `context`. «On 3 August, 1999, Pekao SA became a member of the international banking group UniCredit.» [Font original](https://www.pekao.com.pl/en/about-bank/History-of-Bank-Pekao.html).
 - **L18-PLPEKAO00016-F04** · [V] · `e`. «On 17 March, 1929, pursuant to the decision of the Ministry of the Treasury, Bank Polska Kasa Opieki Spółka Akcyjna was established with share capital worth PLN 2.5 million. Henryk Gruber became the CEO, and Emil Modrycki became the first director.» [Font original](https://www.pekao.com.pl/en/about-bank/History-of-Bank-Pekao.html).
+
+## Lot 31 · reparacio_auditoria_final
+
+- **L31-PLPEKAO00016-C01** · ceo · 2024 · [V] · `R2`. «On 5 October 2024, Mr Cezary Stypułkowski began to perform the role of Vice President of the Management Board of the Bank leading the work of the Management Board.» [Font original](https://www.pekao.com.pl/dam/jcr:4508067b-d2e6-4771-a4e0-0ef4ebfffdad/Report_on_the_Activities_Bank_Pekao_Group_RR2024.pdf).
+- **L31-PLPEKAO00016-X01** · context · 2024 · [V] · `context`. «Komisja jednogłośnie wyraziła zgodę na powołanie: Cezarego Stypułkowskiego na stanowisko Prezesa Zarządu Banku Polska Kasa Opieki SA z siedzibą w Warszawie» [Font original](https://www.knf.gov.pl/?articleId=91178&p_id=18).

@@ -1,0 +1,1801 @@
+[
+ {
+  "isin": "GB00B033F229",
+  "any": "2022",
+  "empresa": "Centrica PLC Reg. Shares LS -,061728395",
+  "cites": [
+   {
+    "id": "L15-GB00B033F229-C02",
+    "tipus": "CEO",
+    "cita": "Chris O’Shea Group Chief",
+    "url": "https://filings.xbrl.org/E26EDV109X6EEPBKVH76/2022-12-31/ESEF/GB/0/E26EDV109X6EEPBKVH76-2022-12-31/reports/E26EDV109X6EEPBKVH76-2022-12-31-T01.xhtml",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L18-GB00B033F229-F01",
+    "tipus": "fundació/fundador",
+    "cita": "The schemes are relatively young in nature (the schemes opened in 1997 on the formation of Centrica plc on demerger from BG plc (formerly British Gas plc), and only took on liabilities in respect of active employees).",
+    "url": "https://data.fca.org.uk/artefacts/NSM/data-migration/167380280.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-GB00B033F229-F05",
+    "tipus": "fundació/fundador",
+    "cita": "Chris was Group Chief Financial Officer of the Company from 1 November 2018 until 17 March 2020. He was Interim Group Chief Executive from 17 March 2020 until 14 April 2020. Prior to joining Centrica, Chris was group chief financial officer of both Smiths Group plc and Vesuvius plc, and a non-executive director of Foseco India Ltd, an Indian-listed supplier to the foundry industry.",
+    "url": "https://www.centrica.com/media/4860/centrica-ar2020.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-GB00B033F229-F04",
+    "tipus": "fundació/fundador",
+    "cita": "Date of birth October 1973",
+    "url": "https://find-and-update.company-information.service.gov.uk/officers/DJQr4vwhfZGSov2zlQ2Y06MAgR0/appointments",
+    "copia_wayback": ""
+   }
+  ]
+ },
+ {
+  "isin": "LU2237380790",
+  "any": "2022",
+  "empresa": "Allegro.eu Registered Shares ZY -,01",
+  "cites": [
+   {
+    "id": "L22-LU2237380790-F03",
+    "tipus": "fundació/fundador",
+    "cita": "Founded in 1999 and headquartered in Poznań, the group runs Poland’s largest e-commerce platform, Allegro.pl, as well as leading price comparison site Ceneo.pl.",
+    "url": "https://notesfrompoland.com/2020/09/14/polish-e-commerce-giant-plans-record-listing-on-warsaw-stock-exchange/",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-LU2237380790-F04",
+    "tipus": "fundació/fundador",
+    "cita": "From September 2022 Roy Perticucci took over from Francois Nuyts as the new Chief Executive and a member of the Management Board of Allegro.",
+    "url": "https://about.allegro.eu/wp-content/uploads/2026/01/Consolidated-Annual-Report-Q4-2022.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260512143630id_/https://about.allegro.eu/wp-content/uploads/2026/01/Consolidated-Annual-Report-Q4-2022.pdf"
+   },
+   {
+    "id": "L22-LU2237380790-F05",
+    "tipus": "fundació/fundador",
+    "cita": "He led the European Operations/Customer Fulfillment at Amazon between 2013-2020 and for a short time simultaneously held the same responsibility for North America.",
+    "url": "https://about.allegro.eu/wp-content/uploads/2026/01/Consolidated-Annual-Report-Q4-2022.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260512143630id_/https://about.allegro.eu/wp-content/uploads/2026/01/Consolidated-Annual-Report-Q4-2022.pdf"
+   },
+   {
+    "id": "L7-LU2237380790-C02",
+    "tipus": "CEO",
+    "cita": "Roy Perticucci CEO",
+    "url": "https://about.allegro.eu/wp-content/uploads/2026/01/Consolidated-Annual-Report-Q4-2022.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260512143630id_/https://about.allegro.eu/wp-content/uploads/2026/01/Consolidated-Annual-Report-Q4-2022.pdf"
+   },
+   {
+    "id": "L21-LU2237380790-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Allegro.eu was established pursuant to the notarial deed drawn up on 5 May 2017.",
+    "url": "https://filings.xbrl.org/222100VRLXV3FPMG4982/2021-12-31/ESEF/LU/0/ESEF_Allegro.eu_Group_Consolidated_Financial_Statements_31.12.2021/reports/esef_ale_2021-12-31_en.xhtml",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L7-LU2237380790-F03",
+    "tipus": "fundació/fundador",
+    "cita": "executive officer of the Allegro Group with effect as of 21 September 2022.",
+    "url": "https://about.allegro.eu/wp-content/uploads/2026/01/Consolidated-Annual-Report-Q4-2022.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260512143630id_/https://about.allegro.eu/wp-content/uploads/2026/01/Consolidated-Annual-Report-Q4-2022.pdf"
+   },
+   {
+    "id": "L7-LU2237380790-F04",
+    "tipus": "fundació/fundador",
+    "cita": "at Amazon between 2013-2020",
+    "url": "https://about.allegro.eu/wp-content/uploads/2026/01/Consolidated-Annual-Report-Q4-2022.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260512143630id_/https://about.allegro.eu/wp-content/uploads/2026/01/Consolidated-Annual-Report-Q4-2022.pdf"
+   },
+   {
+    "id": "L18-LU2237380790-F01",
+    "tipus": "context",
+    "cita": "December 13th: The first auction on Allegro (USB Camera); The website’s first version fit on one floppy disk.",
+    "url": "https://about.allegro.eu/who-we-are/",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L18-LU2237380790-F02",
+    "tipus": "context",
+    "cita": "The Parent was established as a limited liability company (société à responsabilité limitée) in Luxembourg on 5 May 2017. The Parent was transformed into a joint-stock company (société anonyme) on 27 August 2020. The name was changed from Adinan Super Topco S.à r.l. to Allegro.eu on 27 August 2020.",
+    "url": "https://filings.xbrl.org/222100VRLXV3FPMG4982/2021-12-31/ESEF/LU/0/ESEF_Allegro.eu_Group_Consolidated_Financial_Statements_31.12.2021/reports/esef_ale_2021-12-31_en.xhtml",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L18-LU2237380790-F03",
+    "tipus": "context",
+    "cita": "Customers of hosting services are companies owned or previously owned by Naspers Group, the previous owner of the Group.",
+    "url": "https://filings.xbrl.org/222100VRLXV3FPMG4982/2021-12-31/ESEF/LU/0/ESEF_Allegro.eu_Group_Consolidated_Financial_Statements_31.12.2021/reports/esef_ale_2021-12-31_en.xhtml",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L7-LU2237380790-X01",
+    "tipus": "context",
+    "cita": "Allegro began life in December 1999 as a consumer-to-consumer auction site in Poland.",
+    "url": "https://about.allegro.eu/wp-content/uploads/2026/01/Consolidated-Annual-Report-2023.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260512185203id_/https://about.allegro.eu/wp-content/uploads/2026/01/Consolidated-Annual-Report-2023.pdf"
+   },
+   {
+    "id": "L7-LU2237380790-X02",
+    "tipus": "context",
+    "cita": "incurred in relation to the completed acquisition of Mall Group a.s. and WE|DO CZ s.r.o.",
+    "url": "https://about.allegro.eu/wp-content/uploads/2026/01/Consolidated-Annual-Report-Q4-2022.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260512143630id_/https://about.allegro.eu/wp-content/uploads/2026/01/Consolidated-Annual-Report-Q4-2022.pdf"
+   }
+  ]
+ },
+ {
+  "isin": "CH0435377954",
+  "any": "2023",
+  "empresa": "SIG Group AG Namens-Aktien SF-,01",
+  "cites": [
+   {
+    "id": "L21-CH0435377954-F05",
+    "tipus": "fundació/fundador",
+    "cita": "The founders of SIG A vision that lives on today after 170 years was kickstarted by three pioneers who had the foresightedness to tap into the industrial growth of the era. Friedrich Peyer im Hof Born in 1817, Friedrich was a politician and member of the Swiss National Council, as well as one of the pioneers of Switzerland’s rail transport sector.",
+    "url": "https://www.sig.biz/en/about-sig/history",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L5-CH0435377954-C07",
+    "tipus": "CEO",
+    "cita": "Samuel Sigrist Chief Executive Officer",
+    "url": "https://api.sig.biz/media/r5alrshw/sig-annual-report-2023.pdf",
+    "copia_wayback": "https://web.archive.org/web/20240708053243id_/https://api.sig.biz/media/r5alrshw/sig-annual-report-2023.pdf"
+   },
+   {
+    "id": "L21-CH0435377954-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Founded 1853, SIG is headquartered in Neuhausen, Switzerland.",
+    "url": "https://api.sig.biz/media/32hmjk4i/sig-q1-2019-media-release.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L21-CH0435377954-F04",
+    "tipus": "fundació/fundador",
+    "cita": "Heinrich Moser Born in 1805, Heinrich was a third-generation watchmaker who built a successful career before joining forces with his two co-founders to establish Schweizerische Industriegesellschaft (SIG) Neuhausen.",
+    "url": "https://www.sig.biz/en/about-sig/history",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L21-CH0435377954-F06",
+    "tipus": "fundació/fundador",
+    "cita": "Johann Conrad Neher Born in 1818, Johann was an industrialist who honed his skills in mining and metallurgy at his father’s ironworks and casting factory before coming up with the idea for SIG with his fellow founders (with Friedrich also being his brother-in-law).",
+    "url": "https://www.sig.biz/en/about-sig/history",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L5-CH0435377954-F06",
+    "tipus": "fundació/fundador",
+    "cita": "his two co-founders to establish Schweizerische Industriegesellschaft (SIG) Neuhausen",
+    "url": "https://www.sig.biz/en-us/about-sig/history",
+    "copia_wayback": "https://web.archive.org/web/20260616222308id_/https://www.sig.biz/en-us/about-sig/history"
+   },
+   {
+    "id": "L5-CH0435377954-F08",
+    "tipus": "fundació/fundador",
+    "cita": "Friedrich Peyer im Hof",
+    "url": "https://www.sig.biz/en-us/about-sig/history",
+    "copia_wayback": "https://web.archive.org/web/20260616222308id_/https://www.sig.biz/en-us/about-sig/history"
+   },
+   {
+    "id": "L5-CH0435377954-F09",
+    "tipus": "fundació/fundador",
+    "cita": "Heinrich Moser",
+    "url": "https://www.sig.biz/en-us/about-sig/history",
+    "copia_wayback": "https://web.archive.org/web/20260616222308id_/https://www.sig.biz/en-us/about-sig/history"
+   },
+   {
+    "id": "L5-CH0435377954-F10",
+    "tipus": "fundació/fundador",
+    "cita": "Johann Conrad Neher",
+    "url": "https://www.sig.biz/en-us/about-sig/history",
+    "copia_wayback": "https://web.archive.org/web/20260616222308id_/https://www.sig.biz/en-us/about-sig/history"
+   },
+   {
+    "id": "L21-CH0435377954-F02",
+    "tipus": "context",
+    "cita": "SIG Combibloc Group AG (“SIG” or the “Company”) is domiciled in Switzerland and has since 28 September 2018 been listed on SIX Swiss Exchange.",
+    "url": "https://api.sig.biz/media/ydspyxqn/sig_annual-report_2021.pdf",
+    "copia_wayback": "https://web.archive.org/web/20241121032524id_/https://api.sig.biz/media/ydspyxqn/sig_annual-report_2021.pdf"
+   },
+   {
+    "id": "L21-CH0435377954-F03",
+    "tipus": "context",
+    "cita": "A decisive step was the entry into the beverage carton business with the acquisition of PKL Papier- und Klebstoffwerke Linnich in 1989, opening the liquid food packaging sector for SIG with products such as milk, juices, soups, and sauces.",
+    "url": "https://www.sig.biz/en/about-sig/history",
+    "copia_wayback": ""
+   }
+  ]
+ },
+ {
+  "isin": "NO0010208051",
+  "any": "2023",
+  "empresa": "Yara International ASA Navne-Aksjer NK",
+  "cites": [
+   {
+    "id": "L15-NO0010208051-C02",
+    "tipus": "CEO",
+    "cita": "Svein Tore Holsether CEO",
+    "url": "https://filings.xbrl.org/213800WKOUWXWFJ5Z514/2023-12-31/ESEF/NO/0/yarainternationalasa-2023-12-31-en/reports/yarainternationalasa-2023-12-31-en.xhtml",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L18-NO0010208051-F03",
+    "tipus": "fundació/fundador",
+    "cita": "In 1905, Norsk Hydro was founded by Sam Eyde and Kristian Birkeland in Norway, marking the beginning of our journey.",
+    "url": "https://www.yara.com/this-is-yara/our-history/",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L18-NO0010208051-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Founded in Norway in 1905, Yara operates in over 60 countries and serves more than 140 markets, employing about 15,700 people.",
+    "url": "https://www.yara.com/siteassets/investors/057-reports-and-presentations/annual-reports/2025/yara-annual-report-2025.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L18-NO0010208051-F02",
+    "tipus": "context",
+    "cita": "Under Norwegian law, Yara is contingently liable for its share of unfunded pension liabilities accrued prior to demerging from Norsk Hydro ASA (Hydro) on March 24, 2004.",
+    "url": "https://www.yara.com/siteassets/investors/057-reports-and-presentations/annual-reports/2025/yara-annual-report-2025.pdf",
+    "copia_wayback": ""
+   }
+  ]
+ },
+ {
+  "isin": "JE00BJ1DLW90",
+  "any": "2019",
+  "empresa": "Man Group Ltd. Reg. SharesDL-,0342857142",
+  "cites": [
+   {
+    "id": "L18-JE00BJ1DLW90-F05",
+    "tipus": "fundació/fundador",
+    "cita": "1783 James Man founds the company as a sugar cooperage and brokerage in the City of London",
+    "url": "https://www.man.com/about-us",
+    "copia_wayback": "https://web.archive.org/web/20171116104811id_/https://www.man.com/about-us"
+   },
+   {
+    "id": "L7-JE00BJ1DLW90-C01",
+    "tipus": "CEO",
+    "cita": "Luke Ellis, Chief Executive Officer of Man",
+    "url": "https://www.man.com/documents/download/hPdjX-vkQr2-0wHZC-Tu5BC/Press_Release_Results_for_the_financial_year_ended_31_December_2019_English_28-02-2020.pdf",
+    "copia_wayback": "https://web.archive.org/web/20200228141431id_/https://www.man.com/documents/download/hPdjX-vkQr2-0wHZC-Tu5BC/Press_Release_Results_for_the_financial_year_ended_31_December_2019_English_28-02-2020.pdf"
+   },
+   {
+    "id": "L7-JE00BJ1DLW90-F01",
+    "tipus": "fundació/fundador",
+    "cita": "James Man founds the company as a sugar cooperage and brokerage",
+    "url": "https://www.man.com/about-us",
+    "copia_wayback": "https://web.archive.org/web/20171116104811id_/https://www.man.com/about-us"
+   },
+   {
+    "id": "L7-JE00BJ1DLW90-F02",
+    "tipus": "fundació/fundador",
+    "cita": "Man Group demerges from the agricultural commodities business, known as ED&F Man",
+    "url": "https://www.man.com/about-us",
+    "copia_wayback": "https://web.archive.org/web/20171116104811id_/https://www.man.com/about-us"
+   },
+   {
+    "id": "L18-JE00BJ1DLW90-F01",
+    "tipus": "context",
+    "cita": "The former holding company of the Group, previously known as E D & F Man Group plc, was incorporated in England and Wales under the Companies Act 1985 (as amended) on 22 April 1994 as a company limited by shares under the name E D & F Man Group Limited, with registered number 02921462 (‘‘Former HoldCo’’).",
+    "url": "https://data.fca.org.uk/artefacts/NSM/data-migration/218380543.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L18-JE00BJ1DLW90-F02",
+    "tipus": "context",
+    "cita": "On 29 September 2000, the name of Former HoldCo was changed to ‘‘Man Group plc’’ (now Man Strategic Holdings Limited).",
+    "url": "https://data.fca.org.uk/artefacts/NSM/data-migration/218380543.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L18-JE00BJ1DLW90-F03",
+    "tipus": "context",
+    "cita": "New Man will be the new holding company of the Group;",
+    "url": "https://data.fca.org.uk/artefacts/NSM/data-migration/218380543.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L18-JE00BJ1DLW90-F04",
+    "tipus": "context",
+    "cita": "Man Group demerges from the agricultural commodities business, known as ED&F Man",
+    "url": "https://www.man.com/about-us",
+    "copia_wayback": "https://web.archive.org/web/20171116104811id_/https://www.man.com/about-us"
+   },
+   {
+    "id": "L7-JE00BJ1DLW90-X01",
+    "tipus": "context",
+    "cita": "NEW: JE00BJ1DLW90",
+    "url": "https://www.ice.com/publicdocs/liffe/corporate_actions/2019/CA-2019-201-Lo.pdf",
+    "copia_wayback": ""
+   }
+  ]
+ },
+ {
+  "isin": "GB0005758098",
+  "any": "2019",
+  "empresa": "Meggitt PLC Registered Shares LS -,05",
+  "cites": [
+   {
+    "id": "L15-GB0005758098-C02",
+    "tipus": "CEO",
+    "cita": "Tony Wood Chief Executive",
+    "url": "https://data.fca.org.uk/artefacts/NSM/data-migration/271824220.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L18-GB0005758098-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Incorporated on 11 April 1947",
+    "url": "https://find-and-update.company-information.service.gov.uk/company/00432989",
+    "copia_wayback": "https://web.archive.org/web/20260518012459id_/https://find-and-update.company-information.service.gov.uk/company/00432989"
+   },
+   {
+    "id": "L22-GB0005758098-F02",
+    "tipus": "fundació/fundador",
+    "cita": "WOOD, Antony Correspondence address Pilot Way, Ansty Business Park, Coventry, England, CV7 9JU Role Resigned Director Date of birth April 1966 Appointed on 1 December 2016",
+    "url": "https://find-and-update.company-information.service.gov.uk/company/00432989/officers?page=2",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-GB0005758098-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Antony Wood was appointed Chief Operating Officer with effect from 1 December 2016 prior to being appointed Chief Executive Officer with effect from 1 January 2018.",
+    "url": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000031674/NI-000031674.pdf",
+    "copia_wayback": ""
+   }
+  ]
+ },
+ {
+  "isin": "GB00BG12Y042",
+  "any": "2023",
+  "empresa": "Energean PLC Registered Shares (WI) LS",
+  "cites": [
+   {
+    "id": "L12-GB00BG12Y042-C01",
+    "tipus": "CEO",
+    "cita": "Mathios Rigas, Chief Executive Officer of Energean, commented:",
+    "url": "https://www.investegate.co.uk/announcement/rns/energean--enog/trading-statement-operational-update/7884374",
+    "copia_wayback": "https://web.archive.org/web/20240103125907id_/https://www.investegate.co.uk/announcement/rns/energean--enog/trading-statement-operational-update/7884374"
+   },
+   {
+    "id": "L16-GB00BG12Y042-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Prior to setting up Energean, Mathios had over 20 years of investment banking and private equity experience.",
+    "url": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000094773/NI-000094773.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L26-GB00BG12Y042-F01",
+    "tipus": "fundació/fundador",
+    "cita": "He founded Energean in 2007 on the basis of Prinos, with $100 million that he raised from US investors.",
+    "url": "https://en.globes.co.il/en/article-energean-ceo-were-looking-at-new-drilling-near-tamar-1001416136",
+    "copia_wayback": ""
+   }
+  ]
+ },
+ {
+  "isin": "FR0010613471",
+  "any": "2017",
+  "empresa": "Suez S.A. Actions Port. EO 4",
+  "cites": [
+   {
+    "id": "L21-FR0010613471-F02",
+    "tipus": "fundació/fundador",
+    "cita": "Biographie : Jean‑Louis Chaussade, né le 2 décembre 1951, est Ingénieur ESTP (1976) et titulaire d’une maîtrise d’économie (Sorbonne, 1976).",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084409id_/https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf"
+   },
+   {
+    "id": "L23-FR0010613471-F03",
+    "tipus": "fundació/fundador",
+    "cita": "Dans le cadre de la fusion entre les sociétés SUEZ et Gaz de France, qui donne naissance à un groupe leader des secteurs du gaz et de l’électricité de dimension mondiale et à fort ancrage franco-belge, la société SUEZ parachève le regroupement de l’intégralité de ses activités liées à l’environnement au sein d’une nouvelle société, SUEZ ENVIRONNEMENT COMPANY.",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084409id_/https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf"
+   },
+   {
+    "id": "L23-FR0010613471-F04",
+    "tipus": "fundació/fundador",
+    "cita": "1880, CRÉATION DE LA SOCIÉTÉ LYONNAISE DES EAUX ET DE L’ÉCLAIRAGE",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084409id_/https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c06",
+    "tipus": "CEO",
+    "cita": "Il est proposé à l’Assemblée Générale du 17 mai 2018 (15e résolution) de voter sur les éléments suivants de la rémunération due ou attribuée au titre de l’exercice 2017 à Monsieur Jean-Louis Chaussade, Directeur Général :",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2018/D.18-0313/26D9D66866E032EB3F4EB771C57FFC00800C96EF342459F923D5A10212B97B9A.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084423id_/https://bdif.amf-france.org/back/api/v1/documents/2018/D.18-0313/26D9D66866E032EB3F4EB771C57FFC00800C96EF342459F923D5A10212B97B9A.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c07",
+    "tipus": "CEO",
+    "cita": "Monsieur Jean-Louis Chaussade, Directeur Général de SUEZ.",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2018/D.18-0313/26D9D66866E032EB3F4EB771C57FFC00800C96EF342459F923D5A10212B97B9A.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084423id_/https://bdif.amf-france.org/back/api/v1/documents/2018/D.18-0313/26D9D66866E032EB3F4EB771C57FFC00800C96EF342459F923D5A10212B97B9A.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c10",
+    "tipus": "CEO",
+    "cita": "Commentant les résultats à fin septembre 2017, Jean-Louis Chaussade, Directeur Général, a déclaré :",
+    "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2017/10/FCECO044955_20171027.pdf",
+    "copia_wayback": "https://web.archive.org/web/20210712112035id_/https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2017/10/FCECO044955_20171027.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c11",
+    "tipus": "CEO",
+    "cita": "« Dans la continuité des campagnes d’actionnariat salarié menées avec succès en 2011 et 2014, nous confirmons à travers SHARING 2017 notre volonté d’associer nos salariés à l’évolution du Groupe et à ses perspectives en faveur de l’économie circulaire et des ressources naturelles essentielles à notre avenir », commente Jean-Louis Chaussade, Directeur Général de SUEZ.",
+    "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2017/09/FCECO044571_20170914.pdf",
+    "copia_wayback": "https://web.archive.org/web/20210712112200id_/https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2017/09/FCECO044571_20170914.pdf"
+   },
+   {
+    "id": "L18-FR0010613471-F01",
+    "tipus": "fundació/fundador",
+    "cita": "1880, CRÉATION DE LA SOCIÉTÉ LYONNAISE DES EAUX ET DE L’ÉCLAIRAGE",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084409id_/https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf"
+   },
+   {
+    "id": "L18-FR0010613471-F04",
+    "tipus": "fundació/fundador",
+    "cita": "In Egypt, in 1858, Ferdinand de Lesseps founded the Compagnie Universelle du Canal Maritime de Suez, a visionary project opening a direct route to the Middle East and Asia.",
+    "url": "https://www.engie.com/en/about-engie/our-history/",
+    "copia_wayback": "https://web.archive.org/web/20261029111017id_/https://www.engie.com/en/about-engie/our-history/"
+   },
+   {
+    "id": "L23-FR0010613471-F01",
+    "tipus": "fundació/fundador",
+    "cita": "1880, CRÉATION DE LA SOCIÉTÉ LYONNAISE DES EAUX ET DE L’ÉCLAIRAGE",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084409id_/https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf"
+   },
+   {
+    "id": "L23-FR0010613471-F02",
+    "tipus": "fundació/fundador",
+    "cita": "1919, CRÉATION DE SITA",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L23-FR0010613471-F05",
+    "tipus": "fundació/fundador",
+    "cita": "In Egypt, in 1858, Ferdinand de Lesseps founded the Compagnie Universelle du Canal Maritime de Suez, a visionary project opening a direct route to the Middle East and Asia.",
+    "url": "https://www.engie.com/en/about-engie/our-history/",
+    "copia_wayback": "https://web.archive.org/web/20261029111017id_/https://www.engie.com/en/about-engie/our-history/"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c21",
+    "tipus": "fundació/fundador",
+    "cita": "La Société a été constituée le 9 novembre 2000 pour une durée de 99 ans.",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084409id_/https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c22",
+    "tipus": "fundació/fundador",
+    "cita": "Dans le cadre de la fusion entre les sociétés SUEZ et Gaz de France, qui donne naissance à un groupe leader des secteurs du gaz et de l’électricité de dimension mondiale et à fort ancrage franco-belge, la société SUEZ parachève le regroupement de l’intégralité de ses activités liées à l’environnement au sein d’une nouvelle société, SUEZ ENVIRONNEMENT COMPANY.",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084409id_/https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c23",
+    "tipus": "fundació/fundador",
+    "cita": "La société SUEZ lui apporte l’intégralité des actions de l’ancienne société SUEZ Environnement et distribue 65 % du capital de SUEZ ENVIRONNEMENT COMPANY aux actionnaires de la société SUEZ avant la fusion.",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084409id_/https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c24",
+    "tipus": "fundació/fundador",
+    "cita": "En 2003, les activités eau et déchets sont regroupées au sein de SUEZ Environnement, consécutivement à l’absorption de Sita par voie de fusion par Ondeo Services, qui prend le nom de SUEZ Environnement.",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084409id_/https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c25",
+    "tipus": "fundació/fundador",
+    "cita": "En 2001, SUEZ Lyonnaise des Eaux devient SUEZ et, par voie d’apport, procède au regroupement de toutes ses activités liées à l’eau au sein d’Ondeo, dans le cadre d’un processus de filialisation.",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084409id_/https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c26",
+    "tipus": "fundació/fundador",
+    "cita": "En 1997, Lyonnaise des Eaux fusionne avec la Compagnie Financière de SUEZ afin de créer le groupe SUEZ Lyonnaise des Eaux, premier groupe mondial de services de proximité.",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084409id_/https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c27",
+    "tipus": "fundació/fundador",
+    "cita": "1880, CRÉATION DE LA SOCIÉTÉ LYONNAISE DES EAUX ET DE L’ÉCLAIRAGE",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084409id_/https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c28",
+    "tipus": "fundació/fundador",
+    "cita": "Suivant cette même perspective de développement, la Lyonnaise des Eaux devient actionnaire majoritaire de Degrémont, une société de traitement des eaux installée à Paris depuis 1939.",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084409id_/https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c29",
+    "tipus": "fundació/fundador",
+    "cita": "La constitution du Groupe résulte de reclassements réalisés entre des holdings filiales de SUEZ S.A., sans que le contrôle par SUEZ S.A. des entités composant ce Groupe ne s’en trouve remis en cause.",
+    "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/MAN/2009/09/FCMAN130400_20090914.pdf",
+    "copia_wayback": "https://web.archive.org/web/20210712144059id_/https://echanges.dila.gouv.fr/OPENDATA/AMF/MAN/2009/09/FCMAN130400_20090914.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c30",
+    "tipus": "fundació/fundador",
+    "cita": "La société SUEZ Environnement Company (anciennement dénommée Houlival) n’avait pas d’activité en 2007.",
+    "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/MAN/2009/09/FCMAN130400_20090914.pdf",
+    "copia_wayback": "https://web.archive.org/web/20210712144059id_/https://echanges.dila.gouv.fr/OPENDATA/AMF/MAN/2009/09/FCMAN130400_20090914.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c31",
+    "tipus": "fundació/fundador",
+    "cita": "Le 22 juillet 2008, dans le cadre des opérations préalables à la fusion GDF SUEZ, SUEZ a apporté à la société SUEZ Environnement Company (ex Houlival) 100 % des actions composant le capital de la société SUEZ Environnement.",
+    "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/MAN/2009/09/FCMAN130400_20090914.pdf",
+    "copia_wayback": "https://web.archive.org/web/20210712144059id_/https://echanges.dila.gouv.fr/OPENDATA/AMF/MAN/2009/09/FCMAN130400_20090914.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c32",
+    "tipus": "fundació/fundador",
+    "cita": "Sa dénomination sociale antérieure était Houlival.",
+    "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/MAN/2009/09/FCMAN130400_20090914.pdf",
+    "copia_wayback": "https://web.archive.org/web/20210712144059id_/https://echanges.dila.gouv.fr/OPENDATA/AMF/MAN/2009/09/FCMAN130400_20090914.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c33",
+    "tipus": "fundació/fundador",
+    "cita": "Jean-Louis Chaussade, né le 2 décembre 1951, est Ingénieur ESTP (1976) et titulaire d’une maîtrise d’économie (Sorbonne, 1976).",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2018/D.18-0313/26D9D66866E032EB3F4EB771C57FFC00800C96EF342459F923D5A10212B97B9A.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084423id_/https://bdif.amf-france.org/back/api/v1/documents/2018/D.18-0313/26D9D66866E032EB3F4EB771C57FFC00800C96EF342459F923D5A10212B97B9A.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c34",
+    "tipus": "fundació/fundador",
+    "cita": "Il rejoint Degrémont en 1978 et est ensuite nommé Chief Operating Officer de Degrémont Espagne à Bilbao en 1989.",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2018/D.18-0313/26D9D66866E032EB3F4EB771C57FFC00800C96EF342459F923D5A10212B97B9A.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084423id_/https://bdif.amf-france.org/back/api/v1/documents/2018/D.18-0313/26D9D66866E032EB3F4EB771C57FFC00800C96EF342459F923D5A10212B97B9A.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c35",
+    "tipus": "fundació/fundador",
+    "cita": "L’entité fusionnée GDF SUEZ, devenue ENGIE, détient depuis cette distribution une participation stable, qui s’élève au 31 décembre 2016 à 32,6 % du capital de la Société.",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084409id_/https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c43",
+    "tipus": "fundació/fundador",
+    "cita": "En 2003, le groupe SUEZ (devenu ensuite GDF SUEZ puis ENGIE) a réuni l’ensemble des expertises déployées dans les domaines de la gestion de l’eau, de l’assainissement et de la gestion des déchets au sein de la société SUEZ Environnement.",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125084409id_/https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0330/0F1983B2642B302B92BD0C04962B856B244C576FA0865835113630E0D638E923.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c44",
+    "tipus": "fundació/fundador",
+    "cita": "Dans la mesure où SUEZ détient actuellement et détiendra à l’issue de l’Apport 99,99 % du capital de la Société (et que les titres reçus en rémunération de l’Apport représenteront au moins 99 % du capital de la Société), les modalités de rémunération de l’Apport ont été déterminées de manière conventionnelle.",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2008/08-0127/D55FAD0080C2C69D3AE47F6C853EF82C35E0B5CD44F3CB354F68949B513915EA.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261121144927id_/https://bdif.amf-france.org/back/api/v1/documents/2008/08-0127/D55FAD0080C2C69D3AE47F6C853EF82C35E0B5CD44F3CB354F68949B513915EA.pdf"
+   },
+   {
+    "id": "L3|FR0010613471|FR0010613471-c45",
+    "tipus": "fundació/fundador",
+    "cita": "Son objet principal est l’exploitation de tous services se rapportant à la protection de l’environnement, étant précisé que depuis sa création en novembre 2000, la société n’a pas exercé d’activité.",
+    "url": "https://bdif.amf-france.org/back/api/v1/documents/2008/08-0127/D55FAD0080C2C69D3AE47F6C853EF82C35E0B5CD44F3CB354F68949B513915EA.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261121144927id_/https://bdif.amf-france.org/back/api/v1/documents/2008/08-0127/D55FAD0080C2C69D3AE47F6C853EF82C35E0B5CD44F3CB354F68949B513915EA.pdf"
+   }
+  ]
+ },
+ {
+  "isin": "DE000ENER6Y0",
+  "any": "2022",
+  "empresa": "Siemens Energy AG Namens-Aktien o.N.",
+  "cites": [
+   {
+    "id": "L18-DE000ENER6Y0-F03",
+    "tipus": "fundació/fundador",
+    "cita": "Werner von Siemens laid the foundation for today’s Siemens AG in 1847 with his design for the pointer telegraph. Together with precision mechanic Johann Georg Halske, he established “Telegraphen-Bauanstalt von Siemens & Halske” to manufacture his new device.",
+    "url": "https://www.siemens.com/en-us/company/history-heritage/history-timeline/",
+    "copia_wayback": "https://web.archive.org/web/20261108184254id_/https://www.siemens.com/en-us/company/history-heritage/history-timeline/"
+   },
+   {
+    "id": "L27-DE000ENER6Y0-C01",
+    "tipus": "CEO",
+    "cita": "Dr. Christian Bruch – President and CEO (Appointed May 2020)",
+    "url": "https://assets.siemens-energy.com/dam/aacb6500-05f7-4223-95a7-b03500a83386/2020-12-07-Siemens-Energy-AG-Annual-Report-2020-pdf_Original%20file.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261021104413id_/https://assets.siemens-energy.com/dam/aacb6500-05f7-4223-95a7-b03500a83386/2020-12-07-Siemens-Energy-AG-Annual-Report-2020-pdf_Original%20file.pdf"
+   },
+   {
+    "id": "L27-DE000ENER6Y0-C02",
+    "tipus": "CEO",
+    "cita": "At its regular meeting on September 25, the Supervisory Board of Siemens Energy AG extended the contract of CEO Christian Bruch for a further five years until April 2030. The original term of the contract was until April 2025.",
+    "url": "https://www.siemens-energy.com/global/en/home/press-releases/supervisory-board-extends-contract-with-ceo-christian-bruch-.html",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L5-DE000ENER6Y0-C2",
+    "tipus": "CEO",
+    "cita": "extended the contract of CEO Christian Bruch for a further five years until April 2030.",
+    "url": "https://www.siemens-energy.com/global/en/home/press-releases/supervisory-board-extends-contract-with-ceo-christian-bruch-.html",
+    "copia_wayback": "https://web.archive.org/web/20241015005409id_/https://www.siemens-energy.com/global/en/home/press-releases/supervisory-board-extends-contract-with-ceo-christian-bruch-.html"
+   },
+   {
+    "id": "L5-DE000ENER6Y0-R13-C01",
+    "tipus": "CEO",
+    "cita": "Dr. Christian Bruch – President and CEO (Appointed May 2020)",
+    "url": "https://assets.siemens-energy.com/dam/aacb6500-05f7-4223-95a7-b03500a83386/2020-12-07-Siemens-Energy-AG-Annual-Report-2020-pdf_Original%20file.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261021104413id_/https://assets.siemens-energy.com/dam/aacb6500-05f7-4223-95a7-b03500a83386/2020-12-07-Siemens-Energy-AG-Annual-Report-2020-pdf_Original%20file.pdf"
+   },
+   {
+    "id": "L18-DE000ENER6Y0-F04",
+    "tipus": "fundació/fundador",
+    "cita": "55 % of the shares in Siemens Energy AG (\"Siemens Energy Shares\") are to be transferred to the shareholders of Siemens AG by way of a spin-off in accordance with the German Transformation Act (Umwandlungsgesetz, \"UmwG\").",
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:7f7157d6-3d30-4e40-b6d3-60122892d7c9/Joint-Spin-off-Report-Convenience-Translation-22-May-2020.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L5-DE000ENER6Y0-F1",
+    "tipus": "fundació/fundador",
+    "cita": "Following the spin-off from Siemens AG in 2020",
+    "url": "https://www.siemens-energy.com/global/en/home/company/omterra.html",
+    "copia_wayback": "https://web.archive.org/web/20261121191559id_/https://www.siemens-energy.com/global/en/home/company/omterra.html"
+   },
+   {
+    "id": "L5-DE000ENER6Y0-F2",
+    "tipus": "fundació/fundador",
+    "cita": "April 7, 1970",
+    "url": "https://assets.siemens-energy.com/dam/6974f976-432a-4ed9-ba61-b24301167dc8/A-Siemens-Energy-Annual-Report-2024-pdf_Original%20file.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261126170926id_/https://assets.siemens-energy.com/dam/6974f976-432a-4ed9-ba61-b24301167dc8/A-Siemens-Energy-Annual-Report-2024-pdf_Original%20file.pdf"
+   },
+   {
+    "id": "L5-DE000ENER6Y0-F3",
+    "tipus": "fundació/fundador",
+    "cita": "October 1, 1966, marked the founding of Siemens AG",
+    "url": "https://www.siemens.com/en-us/company/history-heritage/history-timeline/",
+    "copia_wayback": "https://web.archive.org/web/20261108184254id_/https://www.siemens.com/en-us/company/history-heritage/history-timeline/"
+   },
+   {
+    "id": "L18-DE000ENER6Y0-F01",
+    "tipus": "context",
+    "cita": "The present Siemens Energy AG was established with articles of association dated 27 July 2016 by Blitzstart Holding AG, with its registered office in Munich",
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:7f7157d6-3d30-4e40-b6d3-60122892d7c9/Joint-Spin-off-Report-Convenience-Translation-22-May-2020.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L18-DE000ENER6Y0-F02",
+    "tipus": "context",
+    "cita": "Preparations for spinning off the company’s energy activities began shortly thereafter. The spin-off was approved in July 2020 and Siemens Energy AG was listed on the stock exchange on September 28, 2020.",
+    "url": "https://www.siemens.com/en-us/company/history-heritage/history-timeline/",
+    "copia_wayback": ""
+   }
+  ]
+ },
+ {
+  "isin": "ES0143416115",
+  "any": "2022",
+  "empresa": "Siemens Gamesa Renew. En. S.A. Acciones",
+  "cites": [
+   {
+    "id": "L22-ES0143416115-F01",
+    "tipus": "fundació/fundador",
+    "cita": "La historia de Gamesa comenzó hace 42 años. Su constitución fue registrada como Grupo Auxiliar Metalúrgico el 28 de enero de 1976. Dos emprendedores vascos, Juan Luis Arregui y Joseba Mikel Grajales, pusieron en marcha un taller industrial en uno de los polígonos empresariales que rodean Vitoria.",
+    "url": "https://cincodias.elpais.com/cincodias/2018/03/19/extras/1521459599_710998.html",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L6-ES0143416115-C07",
+    "tipus": "CEO",
+    "cita": "said Siemens Gamesa’s CEO, Jochen Eickholt.",
+    "url": "https://www.siemensgamesa.com/global/en/home/press-releases/111022-siemens-gamesa-press-release-results-presentation-q4-fy2022.html",
+    "copia_wayback": "https://web.archive.org/web/20241012033412id_/https://www.siemensgamesa.com/global/en/home/press-releases/111022-siemens-gamesa-press-release-results-presentation-q4-fy2022.html"
+   },
+   {
+    "id": "L20-ES0143416115-F03",
+    "tipus": "fundació/fundador",
+    "cita": "Fue nombrado y desempeñó el cargo de CEO del negocio mundial de turbinas eólicas de Siemens de 2004 a 2010 y dirigió́ la integración de la empresa recién adquirida Bonus Energy A/S.",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=wNyVBe6SWCRoyZPBu%2bUtTtycG1PNvrqzUYzpjtQXXcQDAeVNxCRAwLPil3Xzyzk3",
+    "copia_wayback": "https://web.archive.org/web/20261129223340id_/https://www.cnmv.es/webservices/verdocumento/ver?e=wNyVBe6SWCRoyZPBu%2BUtTtycG1PNvrqzUYzpjtQXXcQDAeVNxCRAwLPil3Xzyzk3"
+   },
+   {
+    "id": "L20-ES0143416115-F06",
+    "tipus": "fundació/fundador",
+    "cita": "El Consejo de Administración de 23 de noviembre de 2021, de acuerdo con la comunicación de Otra Información Relevante (con número de registro 12864) remitida a la CNMV el 23 de noviembre de 2021, aprobó el nombramiento por cooptación, a propuesta de la Comisión de Nombramientos y Retribuciones, y con efectos el 1 de enero de 2022, de don Jochen Eickholt como Consejero dominical, e igualmente aprobó, la designación de don Jochen Eickholt como nuevo vocal de la Comisión Ejecutiva Delegada.",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=qPtJvoHCIZ4cWM4EmG0D%2bXGTUINg4IPKOFj5fxxXu7QDAeVNxCRAwLPil3Xzyzk3",
+    "copia_wayback": "https://web.archive.org/web/20261129223217id_/https://www.cnmv.es/webservices/verdocumento/ver?e=qPtJvoHCIZ4cWM4EmG0D%2BXGTUINg4IPKOFj5fxxXu7QDAeVNxCRAwLPil3Xzyzk3"
+   },
+   {
+    "id": "L20-ES0143416115-F07",
+    "tipus": "fundació/fundador",
+    "cita": "Ha desarrollado su carrera profesional en Siemens desde 1999, ocupando diversos puestos directivos a lo largo de su organización",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=qPtJvoHCIZ4cWM4EmG0D%2bXGTUINg4IPKOFj5fxxXu7QDAeVNxCRAwLPil3Xzyzk3",
+    "copia_wayback": "https://web.archive.org/web/20261129223217id_/https://www.cnmv.es/webservices/verdocumento/ver?e=qPtJvoHCIZ4cWM4EmG0D%2BXGTUINg4IPKOFj5fxxXu7QDAeVNxCRAwLPil3Xzyzk3"
+   },
+   {
+    "id": "L22-ES0143416115-F02",
+    "tipus": "fundació/fundador",
+    "cita": "La historia de Gamesa comenzó hace 42 años. Su constitución fue registrada como Grupo Auxiliar Metalúrgico el 28 de enero de 1976. Dos emprendedores vascos, Juan Luis Arregui y Joseba Mikel Grajales, pusieron en marcha un taller industrial en uno de los polígonos empresariales que rodean Vitoria.",
+    "url": "https://cincodias.elpais.com/cincodias/2018/03/19/extras/1521459599_710998.html",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L20-ES0143416115-X01",
+    "tipus": "context",
+    "cita": "El contrato se suscribió en el contexto de un proceso de combinación de los negocios de energía eólica de GAMESA y de SIEMENS AG a través de la fusión por absorción de Siemens Wind Holdco, S.L. (Sociedad Unipersonal) (“Siemens Wind Holdco”) por parte de GAMESA (la “Fusión”).",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=Z5RoGvkOGDqV5EgnFqQqhOVz3tETqRlae4Ws%2bwS57zkDAeVNxCRAwLPil3Xzyzk3",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L20-ES0143416115-X02",
+    "tipus": "context",
+    "cita": "SIEMENS AKTIENGESELLSCHAFT 205.178.132 196.696.463 59,00%",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=Z5RoGvkOGDqV5EgnFqQqhOVz3tETqRlae4Ws%2bwS57zkDAeVNxCRAwLPil3Xzyzk3",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L20-ES0143416115-X03",
+    "tipus": "context",
+    "cita": "se señala que don Markus Tacke ostentó el cargo de Director General Offshore de Siemens Gamesa desde la efectividad de la Fusión (3 de abril de 2017)",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=Z5RoGvkOGDqV5EgnFqQqhOVz3tETqRlae4Ws%2bwS57zkDAeVNxCRAwLPil3Xzyzk3",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L20-ES0143416115-X06",
+    "tipus": "context",
+    "cita": "Hasta febrero de 2022 fue asimismo miembro del Consejo de Administración de Siemens Energy AG y miembro del Consejo de Administración de Siemens Energy Management GmbH",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=qPtJvoHCIZ4cWM4EmG0D%2bXGTUINg4IPKOFj5fxxXu7QDAeVNxCRAwLPil3Xzyzk3",
+    "copia_wayback": "https://web.archive.org/web/20261129223217id_/https://www.cnmv.es/webservices/verdocumento/ver?e=qPtJvoHCIZ4cWM4EmG0D%2BXGTUINg4IPKOFj5fxxXu7QDAeVNxCRAwLPil3Xzyzk3"
+   },
+   {
+    "id": "L21-ES0143416115-F01",
+    "tipus": "context",
+    "cita": "El contrato se suscribió en el contexto de un proceso de combinación de los negocios de energía eólica de GAMESA y de SIEMENS AG a través de la fusión por absorción de Siemens Wind Holdco, S.L. (Sociedad Unipersonal) por parte de GAMESA (“Fusión”). El pacto parasocial regula, entre otros, la relación de las partes como futuros accionistas de GAMESA tras la Fusión, la cual devino efectiva el 3 de abril de 2017.",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=fLld2EWalUFEWiscY8nnid4k7oAQttduV17or%2fFGHPsDAeVNxCRAwLPil3Xzyzk3",
+    "copia_wayback": "https://web.archive.org/web/20261129223109id_/https://www.cnmv.es/webservices/verdocumento/ver?e=fLld2EWalUFEWiscY8nnid4k7oAQttduV17or%2FFGHPsDAeVNxCRAwLPil3Xzyzk3"
+   },
+   {
+    "id": "L21-ES0143416115-F02",
+    "tipus": "context",
+    "cita": "El accionista significativo SIEMENS AG es titular del 59% del capital social de SIEMENS GAMESA RENEWABLE ENERGY, S.A.",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=fLld2EWalUFEWiscY8nnid4k7oAQttduV17or%2fFGHPsDAeVNxCRAwLPil3Xzyzk3",
+    "copia_wayback": "https://web.archive.org/web/20261129223109id_/https://www.cnmv.es/webservices/verdocumento/ver?e=fLld2EWalUFEWiscY8nnid4k7oAQttduV17or%2FFGHPsDAeVNxCRAwLPil3Xzyzk3"
+   },
+   {
+    "id": "L6-ES0143416115-X02",
+    "tipus": "context",
+    "cita": "combinación de los negocios de energía eólica de GAMESA y de SIEMENS AG a través de la fusión por absorción de Siemens Wind Holdco, S.L. (Sociedad Unipersonal) por parte de GAMESA",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=fLld2EWalUFEWiscY8nnid4k7oAQttduV17or%2fFGHPsDAeVNxCRAwLPil3Xzyzk3",
+    "copia_wayback": "https://web.archive.org/web/20261129223109id_/https://www.cnmv.es/webservices/verdocumento/ver?e=fLld2EWalUFEWiscY8nnid4k7oAQttduV17or%2FFGHPsDAeVNxCRAwLPil3Xzyzk3"
+   }
+  ]
+ },
+ {
+  "isin": "BE0003851681",
+  "any": "2024",
+  "empresa": "Aedifica S.A. Actions au Port. o.N.",
+  "cites": [
+   {
+    "id": "L17-BE0003851681-C02",
+    "tipus": "CEO",
+    "cita": "Mr Stefaan Gielens, CEO of Aedifica",
+    "url": "https://aedifica.eu/wp-content/uploads/2025/03/AED_Annual-Report_2024_EN_-2025-03-24.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-BE0003851681-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Les transactions reprises ci-dessous ont été effectuées avec la Banque Degroof et la Société GVA Finance qui sont, à la fois, les fondateurs, des actionnaires et dans le cas de GVA Finance, membre du conseil d’administration d’Aedifica.",
+    "url": "https://aedifica.eu/wp-content/uploads/2020/08/AED_Annual-Report_2006_FR.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-BE0003851681-F02",
+    "tipus": "fundació/fundador",
+    "cita": "La société anonyme de droit belge Aedifica a été constituée par la Banque Degroof SA et la société GVA Finance SCA, par acte reçu en date du 7 novembre 2005, par Maître Bertrand Nerincx, notaire associé à Bruxelles, et publié aux Annexes du Moniteur belge le 23 novembre 2005 sous le numéro 20051123/05168061.",
+    "url": "https://aedifica.eu/wp-content/uploads/2020/08/AED_Annual-Report_2006_FR.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-BE0003851681-F03",
+    "tipus": "fundació/fundador",
+    "cita": "La société anonyme de droit belge Aedifica a été constituée par la Banque Degroof SA et la société GVA Finance SCA, par acte reçu en date du 7 novembre 2005, par Maître Bertrand Nerincx, notaire associé à Bruxelles, et publié aux Annexes du Moniteur belge le 23 novembre 2005 sous le numéro 20051123/05168061.",
+    "url": "https://aedifica.eu/wp-content/uploads/2020/08/AED_Annual-Report_2006_FR.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-BE0003851681-F04",
+    "tipus": "fundació/fundador",
+    "cita": "avec effet à compter du 3 février 2006. M. S. Gielens est désigné en qualité d’administrateur-délégué et M. G. Servotte en qualité d’administrateur directeur financier.",
+    "url": "https://aedifica.eu/wp-content/uploads/2020/08/AED_Annual-Report_2006_FR.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-BE0003851681-F05",
+    "tipus": "fundació/fundador",
+    "cita": "As Aedifica’s Chief Executive Officer, Stefaan Gielens (1965) not only oversees the general activities of the Group, he is also the driving force behind the strategy and internationalisation of the Group.",
+    "url": "https://aedifica.eu/wp-content/uploads/2020/08/AED_BoD_Curriculum_Stefaan-Gielens_EN_2026-06-17.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-BE0003851681-F06",
+    "tipus": "fundació/fundador",
+    "cita": "Degroof Petercam was founded in 1871 by visionary Franz Philippson, who was only 20 at the time.",
+    "url": "https://www.degroofpetercam.com/en-be/history",
+    "copia_wayback": ""
+   }
+  ]
+ },
+ {
+  "isin": "AT0000937503",
+  "any": "2021",
+  "empresa": "voestalpine AG Inhaber-Aktien o.N.",
+  "cites": [
+   {
+    "id": "L15-AT0000937503-C02",
+    "tipus": "CEO",
+    "cita": "Herbert Eibensteiner Vorsitzender des Vorstandes",
+    "url": "https://filings.xbrl.org/529900ZAXBMQDIWPNB72/2022-03-31/ESEF/AT/0/voestalpineag-2022-03-31-de/reports/voestalpineag-2022-03-31-de.xhtml",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L21-AT0000937503-F05",
+    "tipus": "fundació/fundador",
+    "cita": "The groundbreaking ceremony for a company named “Reichswerke Aktiengesellschaft für Erzbergbau und Eisenhütten ‘Hermann Göring’” (a subsidiary of the Berlin-based German industrial conglomerate, Reichswerke AG, which had been founded in 1937) takes place on May 13, 1938, in Linz-St. Peter.",
+    "url": "https://www.voestalpine.com/group/en/group/overview/history/1938-1945.html",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L21-AT0000937503-F18",
+    "tipus": "fundació/fundador",
+    "cita": "Wolfgang Eder geboren 1952 Vorsitzender des Aufsichtsrates (seit 01.04.2022) Erstbestellung: 03.07.2019 Ehemaliger Vorstandsvorsitzender der voestalpine AG, Linz, Österreich;",
+    "url": "https://filings.xbrl.org/529900ZAXBMQDIWPNB72/2022-03-31/ESEF/AT/0/voestalpineag-2022-03-31-de/reports/voestalpineag-2022-03-31-de.xhtml",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L21-AT0000937503-F01",
+    "tipus": "context",
+    "cita": "the Commander-in-Chief of the US Forces in Austria, Mark W. Clark, transfers VÖEST in trust to the Republic of Austria on July 16, 1946. VÖEST is subsequently nationalized on July 26, 1946, pursuant to the first Austrian Nationalization Act.",
+    "url": "https://www.voestalpine.com/group/en/group/overview/history/",
+    "copia_wayback": "https://web.archive.org/web/20261001052439id_/https://www.voestalpine.com/group/en/group/overview/history/"
+   },
+   {
+    "id": "L21-AT0000937503-F02",
+    "tipus": "context",
+    "cita": "On June 20, 1972 , Österreichische Industrieverwaltungs-Aktiengesellschaft (ÖIAG), the Austrian stock corporation tasked with managing the equity interests of the Republic of Austria, decides to merge the Linz-based operations of VÖEST and the Vienna-based operations of Österreichisch-Alpine Montangesellschaft with the aim of boosting the efficiency of the two organizations. The merger, which elicits a lot of opposition, is made retroactive to January 1, 1973, in accordance with the relevant Federal Act of February 15, 1973.",
+    "url": "https://www.voestalpine.com/group/en/group/overview/history/",
+    "copia_wayback": "https://web.archive.org/web/20261001052439id_/https://www.voestalpine.com/group/en/group/overview/history/"
+   },
+   {
+    "id": "L21-AT0000937503-F03",
+    "tipus": "context",
+    "cita": "The privatization of VOEST-ALPINE STAHL AG begins in October 1995 with the sale of 31.7 percent of the Republic of Austria’s shares on the stock exchange.",
+    "url": "https://www.voestalpine.com/group/en/group/overview/history/",
+    "copia_wayback": "https://web.archive.org/web/20261001052439id_/https://www.voestalpine.com/group/en/group/overview/history/"
+   },
+   {
+    "id": "L21-AT0000937503-F04",
+    "tipus": "context",
+    "cita": "VOEST-ALPINE STAHL AG, which had been created in connection with the restructuring, achieves the turnaround in almost all of its segments.",
+    "url": "https://www.voestalpine.com/group/en/group/overview/history/",
+    "copia_wayback": "https://web.archive.org/web/20261001052439id_/https://www.voestalpine.com/group/en/group/overview/history/"
+   }
+  ]
+ },
+ {
+  "isin": "BE0974349814",
+  "any": "2023",
+  "empresa": "Warehouses De Pauw N.V. Actions Nom. o.N.",
+  "cites": [
+   {
+    "id": "L15-BE0974349814-C07",
+    "tipus": "CEO",
+    "cita": "Joost Uwents CEO",
+    "url": "https://filings.xbrl.org/549300HWDYC5JXC85138/2023-12-31/ESEF/BE/0/549300HWDYC5JXC85138-2023-12-31-nl/reports/549300HWDYC5JXC85138-2023-12-31-nl.xhtml",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L15-BE0974349814-C08",
+    "tipus": "CEO",
+    "cita": "De Pauw | CEO",
+    "url": "https://filings.xbrl.org/549300HWDYC5JXC85138/2023-12-31/ESEF/BE/0/549300HWDYC5JXC85138-2023-12-31-nl/reports/549300HWDYC5JXC85138-2023-12-31-nl.xhtml",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L4|BE0974349814|7",
+    "tipus": "fundació/fundador",
+    "cita": "As the son of Jos De Pauw, founder of WDP, he grew up in an environment where entrepreneurship and family were intertwined. When WDP went public in 1999, Tony took over the baton.",
+    "url": "https://wdp.eu/en/actions/site-module/asset-download/download?id=252594",
+    "copia_wayback": "https://web.archive.org/web/20260810234038id_/https://wdp.eu/en/actions/site-module/asset-download/download?id=252594"
+   },
+   {
+    "id": "L4|BE0974349814|4",
+    "tipus": "CEO",
+    "cita": "He served as CEO from 1999 until 30 June 2024 and has since joined WDP as a special advisor.",
+    "url": "https://www.ibr-ire.be/docs/default-source/bas-documents/reports/2025/wdp-ir2024-eng.pdf?sfvrsn=26be10d9_3",
+    "copia_wayback": "https://web.archive.org/web/20251121050204id_/https://www.ibr-ire.be/docs/default-source/bas-documents/reports/2025/wdp-ir2024-eng.pdf?sfvrsn=26be10d9_3"
+   },
+   {
+    "id": "L4|BE0974349814|8",
+    "tipus": "fundació/fundador",
+    "cita": "Foundation of Rederij De Pauw, the company that manages Jos De Pauw’s property portfolio",
+    "url": "https://wdp.eu/en/discover-wdp/about-us/milestones",
+    "copia_wayback": "https://web.archive.org/web/20260719183435/https://wdp.eu/en/discover-wdp/about-us/milestones"
+   },
+   {
+    "id": "L4|BE0974349814|9",
+    "tipus": "fundació/fundador",
+    "cita": "Born, year: 1969",
+    "url": "https://www.catena.se/en/about-us/corporate-governance/board-of-directors/",
+    "copia_wayback": "https://web.archive.org/web/20260416144049/https://www.catena.se/en/about-us/corporate-governance/board-of-directors/"
+   }
+  ]
+ },
+ {
+  "isin": "GB00B2987V85",
+  "any": "2016",
+  "empresa": "Rightmove PLC (New) Registered Shares LS",
+  "cites": [
+   {
+    "id": "L12-GB00B2987V85-C01",
+    "tipus": "CEO",
+    "cita": "Chief Executive’s review Nick McKittrick Chief Executive Officer",
+    "url": "https://data.fca.org.uk/artefacts/NSM/data-migration/130928239.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261124043816id_/https://data.fca.org.uk/artefacts/NSM/data-migration/130928239.pdf"
+   },
+   {
+    "id": "L16-GB00B2987V85-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Nick McKittrick Chief Executive Officer Appointment to the Board 5 March 2004 Current external commitments None Previous roles and relevant experience Nick is one of the co-founding executives of Rightmove and became Chief Executive Officer in April 2013 having been Chief Operating Officer since 2005 and additionally Finance Director since 2009.",
+    "url": "https://data.fca.org.uk/artefacts/NSM/data-migration/130928239.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261124043816id_/https://data.fca.org.uk/artefacts/NSM/data-migration/130928239.pdf"
+   }
+  ]
+ },
+ {
+  "isin": "GB0003096442",
+  "any": "2021",
+  "empresa": "Electrocomponents PLC Registered Shares",
+  "cites": [
+   {
+    "id": "L15-GB0003096442-C04",
+    "tipus": "CEO",
+    "cita": "Ruth Lindsley Ruth Lindsley Ruth CEO",
+    "url": "https://filings.xbrl.org/549300KVXDURRKVW7R37/2022-03-31/ESEF/GB/0/549300KVXDURRKVW7R37-2022-03-31/reports/549300KVXDURRKVW7R37-2022-03-31-T01.xhtml",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L18-GB0003096442-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Founded in 1937, Electrocomponents plc is the world’s leading distributor of electronics and maintenance products.",
+    "url": "https://data.fca.org.uk/artefacts/NSM/data-migration/26972217.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L21-GB0003096442-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Since Lindsley Ruth was appointed Chief Executive Officer (CEO) in April 2015, our Company’s leadership, customer and supplier experience, employee engagement and financial performance have all been transformed.",
+    "url": "https://data.fca.org.uk/artefacts/NSM/data-migration/225225696.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L18-GB0003096442-F02",
+    "tipus": "context",
+    "cita": "On 30 March 2022 the Company announced its intention to change its name to \"RS Group plc\", as part of the Company's Journey to Greatness. The Company is pleased to confirm that this change has now taken effect.",
+    "url": "https://data.fca.org.uk/artefacts/NSM/RNS/4356976.html",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L18-GB0003096442-F03",
+    "tipus": "context",
+    "cita": "Having started life selling parts for radios from a small garage in London, Radiospares, now known as RS Components, offered 50 products in its six-page catalogue.",
+    "url": "https://data.fca.org.uk/artefacts/NSM/data-migration/53228350.pdf",
+    "copia_wayback": ""
+   }
+  ]
+ },
+ {
+  "isin": "NO0010081235",
+  "any": "2023",
+  "empresa": "NEL ASA Navne-Aksjer NK -,20",
+  "cites": [
+   {
+    "id": "L22-NO0010081235-F05",
+    "tipus": "fundació/fundador",
+    "cita": "12 years of Research and Development has transformed DiaGenic’s co-founders Praveen Sharma and Anders Lönneborg invention into commercial products which offer imminent help to improve quality of life for so many people.",
+    "url": "https://news.cision.com/nel-asa/r/norwegian-research-council-names-diagenic--most-innovative-company-of-the-year-,c452533",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L7-NO0010081235-C03",
+    "tipus": "CEO",
+    "cita": "Håkon Volldal, CEO",
+    "url": "https://nelhydrogen.com/wp-content/uploads/2024/02/549300G6XN5IXMRKEG37.html",
+    "copia_wayback": "https://web.archive.org/web/20251231131549id_/https://nelhydrogen.com/wp-content/uploads/2024/02/549300G6XN5IXMRKEG37.html"
+   },
+   {
+    "id": "L22-NO0010081235-F01",
+    "tipus": "fundació/fundador",
+    "cita": "We have a proud history, and have been committed to the development and continual improvement of hydrogen plants right back to our foundation in 1927.",
+    "url": "https://api3.oslo.oslobors.no/v1/newsreader/attachment?messageId=376848&attachmentId=45540",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-NO0010081235-F06",
+    "tipus": "fundació/fundador",
+    "cita": "Håkon Volldal (born 1976) was appointed CEO effective 1 July 2022. Mr. Volldal has previous experience as Executive Vice President at TOMRA, and later as President and CEO of Q-Free ASA, creating intelligent technology solutions for efficient, safe, and sustainable transportation.",
+    "url": "https://nelhydrogen.com/wp-content/uploads/2023/03/2022-Annual-Report.pdf",
+    "copia_wayback": "https://web.archive.org/web/20231202202501id_/https://nelhydrogen.com/wp-content/uploads/2023/03/2022-Annual-Report.pdf"
+   },
+   {
+    "id": "L22-NO0010081235-F07",
+    "tipus": "fundació/fundador",
+    "cita": "Håkon Volldal (born 1976) was appointed CEO effective 1 July 2022. Mr. Volldal has previous experience as Executive Vice President at TOMRA, and later as President and CEO of Q-Free ASA, creating intelligent technology solutions for efficient, safe, and sustainable transportation.",
+    "url": "https://nelhydrogen.com/wp-content/uploads/2023/03/2022-Annual-Report.pdf",
+    "copia_wayback": "https://web.archive.org/web/20231202202501id_/https://nelhydrogen.com/wp-content/uploads/2023/03/2022-Annual-Report.pdf"
+   },
+   {
+    "id": "L22-NO0010081235-F08",
+    "tipus": "fundació/fundador",
+    "cita": "Håkon Volldal (born 1976) was appointed CEO effective 1 July 2022. Mr. Volldal has previous experience as Executive Vice President at TOMRA, and later as President and CEO of Q-Free ASA, creating intelligent technology solutions for efficient, safe, and sustainable transportation.",
+    "url": "https://nelhydrogen.com/wp-content/uploads/2023/03/2022-Annual-Report.pdf",
+    "copia_wayback": "https://web.archive.org/web/20231202202501id_/https://nelhydrogen.com/wp-content/uploads/2023/03/2022-Annual-Report.pdf"
+   },
+   {
+    "id": "L7-NO0010081235-F02",
+    "tipus": "fundació/fundador",
+    "cita": "as CEO on 1 July 2022. Mr. Volldal served as CEO of the traffic technology company Q-Free ASA from 2016 to 2022.",
+    "url": "https://nelhydrogen.com/wp-content/uploads/2024/02/549300G6XN5IXMRKEG37.html",
+    "copia_wayback": "https://web.archive.org/web/20251231131549id_/https://nelhydrogen.com/wp-content/uploads/2024/02/549300G6XN5IXMRKEG37.html"
+   },
+   {
+    "id": "L7-NO0010081235-X01",
+    "tipus": "context",
+    "cita": "Nel’s core business dates back to 1927 when Norsk Hydro installed the first small electrolyser at Notodden.",
+    "url": "https://nelhydrogen.com/wp-content/uploads/2020/03/Nel-ASA-Prospectus-March-2020.pdf",
+    "copia_wayback": "https://web.archive.org/web/20200516070941id_/https://nelhydrogen.com/wp-content/uploads/2020/03/Nel-ASA-Prospectus-March-2020.pdf"
+   },
+   {
+    "id": "L7-NO0010081235-X02",
+    "tipus": "context",
+    "cita": "On 8 October 2014, the Company acquired 100% of the shares in New Nel Hydrogen Holding AS",
+    "url": "https://nelhydrogen.com/wp-content/uploads/2020/03/Nel-ASA-Prospectus-March-2020.pdf",
+    "copia_wayback": "https://web.archive.org/web/20200516070941id_/https://nelhydrogen.com/wp-content/uploads/2020/03/Nel-ASA-Prospectus-March-2020.pdf"
+   }
+  ]
+ },
+ {
+  "isin": "BE0003764785",
+  "any": "2024",
+  "empresa": "Ackermans & van Haaren N.V. Actions Nom.",
+  "cites": [
+   {
+    "id": "L18-BE0003764785-F03",
+    "tipus": "fundació/fundador",
+    "cita": "1876 First cooperation between Nicolaas van Haaren & Hendrik Willem Ackermans FOUNDERS Nicolaas van Haaren (°1835 – †1904) Hendrik Willem Ackermans (°1855 – †1945)",
+    "url": "https://www.avh.be/en/about/our-investment-history",
+    "copia_wayback": "https://web.archive.org/web/20261013005157id_/https://www.avh.be/en/about/our-investment-history"
+   },
+   {
+    "id": "L4|BE0003764785|22",
+    "tipus": "CEO",
+    "cita": "John-Eric Bertrand […] co-CEO - co-Chairman executive committee",
+    "url": "https://www.avh.be/~/media/Files/A/avh/corp/results-and-presentations/2024/avh-trading-update-q3-2024.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125105505id_/https://www.avh.be/~/media/Files/A/avh/corp/results-and-presentations/2024/avh-trading-update-q3-2024.pdf"
+   },
+   {
+    "id": "L4|BE0003764785|23",
+    "tipus": "CEO",
+    "cita": "Piet Dejonghe […] co-CEO - co-Chairman executive committee",
+    "url": "https://www.avh.be/~/media/Files/A/avh/corp/results-and-presentations/2024/avh-trading-update-q3-2024.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125105505id_/https://www.avh.be/~/media/Files/A/avh/corp/results-and-presentations/2024/avh-trading-update-q3-2024.pdf"
+   },
+   {
+    "id": "L4|BE0003764785|24",
+    "tipus": "CEO",
+    "cita": "John-Eric Bertrand […] co-CEO - co-Chairman executive committee",
+    "url": "https://www.avh.be/~/media/Files/A/avh/corp/results-and-presentations/2024/half-year-report-2024-en.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125105519id_/https://www.avh.be/~/media/Files/A/avh/corp/results-and-presentations/2024/half-year-report-2024-en.pdf"
+   },
+   {
+    "id": "L4|BE0003764785|25",
+    "tipus": "CEO",
+    "cita": "Piet Dejonghe […] co-CEO - co-Chairman executive committee",
+    "url": "https://www.avh.be/~/media/Files/A/avh/corp/results-and-presentations/2024/half-year-report-2024-en.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125105519id_/https://www.avh.be/~/media/Files/A/avh/corp/results-and-presentations/2024/half-year-report-2024-en.pdf"
+   },
+   {
+    "id": "L18-BE0003764785-F01",
+    "tipus": "fundació/fundador",
+    "cita": "The story of Ackermans & van Haaren began 150 years ago, in 1876, in the Dutch village of Kerkdriel. Two business partners with an entrepreneurial spirit would form the foundation for a company that holds family values in high regard and that continues to grow, evolve, and invest for the long term.",
+    "url": "https://www.avh.be/~/media/Files/A/avh/corp/annual-report-2025-UK/2025-AvH-annualreport_UK_A4.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125105345id_/https://www.avh.be/~/media/Files/A/avh/corp/annual-report-2025-UK/2025-AvH-annualreport_UK_A4.pdf"
+   },
+   {
+    "id": "L4|BE0003764785|30",
+    "tipus": "fundació/fundador",
+    "cita": "John-Eric Bertrand 1977 2008 (Deloitte, Roland Berger)",
+    "url": "https://www.avh.be/~/media/Files/A/avh/corp/results-and-presentations/archive/Update-3Q16.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261120141241id_/https://www.avh.be/~/media/Files/A/avh/corp/results-and-presentations/archive/Update-3Q16.pdf"
+   },
+   {
+    "id": "L4|BE0003764785|31",
+    "tipus": "fundació/fundador",
+    "cita": "Piet Dejonghe 1966 1995 (Allen & Overy - LCV, Boston Consulting Group)",
+    "url": "https://www.avh.be/~/media/Files/A/avh/corp/results-and-presentations/archive/Update-3Q16.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261120141241id_/https://www.avh.be/~/media/Files/A/avh/corp/results-and-presentations/archive/Update-3Q16.pdf"
+   },
+   {
+    "id": "L18-BE0003764785-F02",
+    "tipus": "context",
+    "cita": "Business gradually resumed after the turmoil, and by 1924, Ackermans & van Haaren was established as a public limited company under Belgian law.",
+    "url": "https://www.avh.be/~/media/Files/A/avh/corp/annual-report-2025-UK/2025-AvH-annualreport_UK_A4.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125105345id_/https://www.avh.be/~/media/Files/A/avh/corp/annual-report-2025-UK/2025-AvH-annualreport_UK_A4.pdf"
+   }
+  ]
+ },
+ {
+  "isin": "FR0000120503",
+  "any": "2023",
+  "empresa": "Bouygues S.A. Actions Port. EO 1",
+  "cites": [
+   {
+    "id": "L7-FR0000120503-C08",
+    "tipus": "CEO",
+    "cita": "Olivier Roussat, Chief Executive Officer, paid or awarded in respect of the 2023 financial year",
+    "url": "https://www.bouygues.com/app/uploads/2024/03/deu_bouygues_2023-va-2903.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260506213847id_/https://www.bouygues.com/app/uploads/2024/03/deu_bouygues_2023-va-2903.pdf"
+   },
+   {
+    "id": "L7-FR0000120503-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Born in 1952, Martin Bouygues is the youngest son of Francis Bouygues, who founded Bouygues the same year.",
+    "url": "https://www.bouygues.com/app/uploads/2017/12/board-of-directors-report-on-the-resolutions.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260606194917id_/https://www.bouygues.com/app/uploads/2017/12/board-of-directors-report-on-the-resolutions.pdf"
+   },
+   {
+    "id": "L18-FR0000120503-F02",
+    "tipus": "fundació/fundador",
+    "cita": "En 1952, diplômé de l’École Centrale de Paris, Francis Bouygues fonde, à l’âge de 29 ans, l’Entreprise Francis Bouygues, spécialisée dans les travaux industriels et le bâtiment en région parisienne.",
+    "url": "https://www.fondationfrancisbouygues.com/wp-content/uploads/2026/10/BYSA-FFB-RA-2026-17x24cm-8-HD-pap.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L7-FR0000120503-F02",
+    "tipus": "fundació/fundador",
+    "cita": "13 octobre 1964",
+    "url": "https://www.bouygues.com/gouvernance/olivier-roussat/",
+    "copia_wayback": "https://web.archive.org/web/20220316153150id_/https://www.bouygues.com/gouvernance/olivier-roussat/"
+   },
+   {
+    "id": "L18-FR0000120503-F01",
+    "tipus": "context",
+    "cita": "Forme Société anonyme Date de constitution 15 octobre 1956",
+    "url": "https://filings.xbrl.org/969500MOCLNQFNZN0D63/2023-12-31/ESEF/FR/0/969500MOCLNQFNZN0D63-2023-12-31AR/reports/969500MOCLNQFNZN0D63-2023-12-31AR.xhtml",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L7-FR0000120503-X01",
+    "tipus": "context",
+    "cita": "Francis Bouygues, aged 29, founded his construction company, Entreprise Francis Bouygues.",
+    "url": "https://www.bouygues.com/en/nearly-60-years-of-history/",
+    "copia_wayback": "https://web.archive.org/web/20250212080051id_/https://www.bouygues.com/en/nearly-60-years-of-history/"
+   }
+  ]
+ },
+ {
+  "isin": "FI0009007132",
+  "any": "2017",
+  "empresa": "Fortum Oyj Registered Shares EO 3,40",
+  "cites": [
+   {
+    "id": "L17-FI0009007132-C06",
+    "tipus": "CEO",
+    "cita": "Mr. Pekka Lundmark is the President and CEO of Fortum Corporation.",
+    "url": "https://mb.cision.com/Public/15253/2456819/847fa992e83aa85e.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-FI0009007132-F02",
+    "tipus": "fundació/fundador",
+    "cita": "President and Chief Executive Officer since 2015 Born 1963, nationality: Finnish",
+    "url": "https://mb.cision.com/Public/15253/2731029/810f7f2a7c77c8e6.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-FI0009007132-F05",
+    "tipus": "fundació/fundador",
+    "cita": "1948 Neste is founded to secure Finland’s oil supply",
+    "url": "https://www.neste.com/about-neste/who-we-are",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-FI0009007132-F01",
+    "tipus": "fundació/fundador",
+    "cita": "\"registeredEntries\":[{\"type\":\"1\",\"descriptions\":[{\"languageCode\":\"3\",\"description\":\"Registered\"},{\"languageCode\":\"2\",\"description\":\"Registrerad\"},{\"languageCode\":\"1\",\"description\":\"Rekisterissä\"}],\"registrationDate\":\"1932-07-05\",\"register\":\"1\",\"authority\":\"2\"}",
+    "url": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0109160-2",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-FI0009007132-F03",
+    "tipus": "fundació/fundador",
+    "cita": "Employed by Fortum since 2015 Fortum shareholding 31 Dec 2018: 67,166 Previous positions: President and CEO of Konecranes Plc in 2005–2015",
+    "url": "https://mb.cision.com/Public/15253/2731029/810f7f2a7c77c8e6.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-FI0009007132-F04",
+    "tipus": "fundació/fundador",
+    "cita": "Employed by Fortum since 2015 Fortum shareholding 31 Dec 2018: 67,166 Previous positions: President and CEO of Konecranes Plc in 2005–2015",
+    "url": "https://mb.cision.com/Public/15253/2731029/810f7f2a7c77c8e6.pdf",
+    "copia_wayback": ""
+   }
+  ]
+ },
+ {
+  "isin": "GB0033986497",
+  "any": "2020",
+  "empresa": "ITV PLC Registered Shares LS -,10",
+  "cites": [
+   {
+    "id": "L15-GB0033986497-C02",
+    "tipus": "CEO",
+    "cita": "Carolyn McCall Chief Executive",
+    "url": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000021957/NI-000021957.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-GB0033986497-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Incorporated on 11 July 1934",
+    "url": "https://find-and-update.company-information.service.gov.uk/company/00290076",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-GB0033986497-F04",
+    "tipus": "fundació/fundador",
+    "cita": "MCCALL, Carolyn Julia, Dame Correspondence address Itv White City, 201 Wood Lane, London, United Kingdom, W12 7RU Role Active Director Date of birth September 1961",
+    "url": "https://find-and-update.company-information.service.gov.uk/company/04967001/officers",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-GB0033986497-F05",
+    "tipus": "fundació/fundador",
+    "cita": "Previous experience: Chief Executive easyJet plc, Guardian Media Group plc and Guardian News and Media",
+    "url": "https://www.itvplc.com/~/media/Files/I/ITV-PLC-V2/documents/investors/result-centre/reports-and-results/annual-report-2018.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-GB0033986497-F06",
+    "tipus": "fundació/fundador",
+    "cita": "Following the departure of Adam Crozier, Carolyn McCall joined us as Chief Executive in January 2018.",
+    "url": "https://www.itvplc.com/~/media/Files/I/ITV-PLC-V2/documents/investors/result-centre/reports-and-results/annual-report-2018.pdf",
+    "copia_wayback": ""
+   }
+  ]
+ },
+ {
+  "isin": "GB0002652740",
+  "any": "2017",
+  "empresa": "Derwent London PLC Registered Shares LS",
+  "cites": [
+   {
+    "id": "L12-GB0002652740-C02",
+    "tipus": "CEO",
+    "cita": "For example, a 5% drop in our share price would result in a loss of value for our Chief Executive, John Burns, equivalent to approximately 160% of his base salary.",
+    "url": "https://www.derwentlondon.com/uploads/downloads/Investors/180418_Derwent_London_Annual_Report_2017.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L16-GB0002652740-F01",
+    "tipus": "fundació/fundador",
+    "cita": "John D. Burns, 72 Chief Executive Officer Appointed to the Board: 1984 Skills and expertise: A chartered surveyor and founder of Derwent Valley Holdings in 1984, John has overall responsibility for Group strategy, business development and day-to-day operations.",
+    "url": "https://www.derwentlondon.com/uploads/downloads/Investors/Derwent_London_Annual_Report_2016_170412.pdf",
+    "copia_wayback": ""
+   }
+  ]
+ },
+ {
+  "isin": "IT0004764699",
+  "any": "2024",
+  "empresa": "Brunello Cucinelli S.P.A. Azioni nom.",
+  "cites": [
+   {
+    "id": "L18-IT0004764699-F02",
+    "tipus": "fundació/fundador",
+    "cita": "Brunello Cucinelli was born to a peasant family in Castel Rigone, a small 13th-century hamlet in the province of Perugia, in 1953. Having graduated as a surveyor, he enrolled in the faculty of Engineering, but soon dropped out. In 1978 he set up a small company and impressed the market with his idea of dyeing cashmere.",
+    "url": "https://investor.brunellocucinelli.com/en/governance/board-of-directors",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L7-IT0004764699-C02",
+    "tipus": "CEO",
+    "cita": "Riccardo Stefanelli Managing Director and CEO Luca Lisandroni Managing Director and CEO",
+    "url": "https://investor.brunellocucinelli.com/yep-content/media/Consolidated_Financial_Statements_2024_including_Consolidated_Sustainability_Report..pdf",
+    "copia_wayback": "https://web.archive.org/web/20261129080944id_/https://investor.brunellocucinelli.com/yep-content/media/Consolidated_Financial_Statements_2024_including_Consolidated_Sustainability_Report..pdf"
+   },
+   {
+    "id": "L18-IT0004764699-F03",
+    "tipus": "fundació/fundador",
+    "cita": "Brunello Cucinelli nasce nel 1953 a Castel Rigone, piccolo borgo del XIII secolo in provincia di Perugia, da una famiglia contadina. Diplomato geometra, si iscrive alla facoltà di Ingegneria, ma interrompe gli studi. Nel 1978 fonda una piccola impresa e stupisce il mercato con l’idea di colorare il cashmere.",
+    "url": "https://investor.brunellocucinelli.com/it/governo-societario/consiglio-di-amministrazione",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L7-IT0004764699-F01",
+    "tipus": "fundació/fundador",
+    "cita": "In 1978 he set up a small company",
+    "url": "https://investor.brunellocucinelli.com/en/governance/board-of-directors",
+    "copia_wayback": "https://web.archive.org/web/20260809040959id_/https://investor.brunellocucinelli.com/en/governance/board-of-directors"
+   },
+   {
+    "id": "L7-IT0004764699-F02",
+    "tipus": "fundació/fundador",
+    "cita": "Born in Treia (Macerata), on 16 November 1978.",
+    "url": "https://investor.brunellocucinelli.com/en/governance/board-of-directors",
+    "copia_wayback": "https://web.archive.org/web/20260809040959id_/https://investor.brunellocucinelli.com/en/governance/board-of-directors"
+   },
+   {
+    "id": "L7-IT0004764699-F03",
+    "tipus": "fundació/fundador",
+    "cita": "Born in Perugia in 1981",
+    "url": "https://investor.brunellocucinelli.com/en/governance/board-of-directors",
+    "copia_wayback": "https://web.archive.org/web/20260809040959id_/https://investor.brunellocucinelli.com/en/governance/board-of-directors"
+   },
+   {
+    "id": "L18-IT0004764699-F01",
+    "tipus": "context",
+    "cita": "In 2020 he became CEO, with delegated powers for Product and Operations. He is a member of the Council for Human Sustainability and Humanistic Capitalism, headed by the founder of the Solomeo-based compnay, aimed at preserving and cultivating the indispensable ethical values that inspire the model of life and work promoted by the Solomeo enterprise.",
+    "url": "https://investor.brunellocucinelli.com/en/governance/board-of-directors",
+    "copia_wayback": ""
+   }
+  ]
+ },
+ {
+  "isin": "DE0007472060",
+  "any": "2017",
+  "empresa": "Wirecard AG Inhaber-Aktien o.N.2)",
+  "cites": [
+   {
+    "id": "L24-DE0007472060-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Er hat den Namen erfunden, er ist der Gründer der Wire Card AG. Hoppenrath war es, der den langjährigen Vorstandschef Markus Braun engagiert und auch Vorstand Jan Marsalek entdeckt hat.",
+    "url": "https://content.e-bookshelf.de/media/reading/L-14286788-1eaf18b2c1.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L5-DE0007472060-C17",
+    "tipus": "CEO",
+    "cita": "Dr. Markus Braun, CEO, CTO",
+    "url": "https://wirecard.com/wp-content/uploads/2020/12/Annual-Report-2017.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260711115144id_/https://wirecard.com/wp-content/uploads/2020/12/Annual-Report-2017.pdf"
+   },
+   {
+    "id": "L21-DE0007472060-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Disclosures relating to the Company and the measurement principles applied 1.1 Business activities and legal background Wirecard AG, Einsteinring 35, 85609 Aschheim (hereafter referred to as “Wirecard”, the “Group” or the “Company”) was founded on 6 May 1999.",
+    "url": "https://wirecard.com/wp-content/uploads/2020/12/Annual-Report-2016.pdf",
+    "copia_wayback": "https://web.archive.org/web/20220513154748id_/https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2016.pdf"
+   },
+   {
+    "id": "L21-DE0007472060-F02",
+    "tipus": "fundació/fundador",
+    "cita": "Disclosures relating to the Company and the valuation principles applied 1.1 Business activities and legal background Wirecard AG, Einsteinring 35, 85609 Aschheim (hereafter also referred to as the “Company”, “Wirecard” or the “Group”) was founded on 6 May 1999.",
+    "url": "https://wirecard.com/wp-content/uploads/2020/12/Annual-Report-2017.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260711115144id_/https://wirecard.com/wp-content/uploads/2020/12/Annual-Report-2017.pdf"
+   },
+   {
+    "id": "L22-DE0007472060-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Dr. Braun war von Januar 2002 bis zum 19. Juni 2020 Vorstandsvorsitzender der Wirecard AG.",
+    "url": "https://dserver.bundestag.de/btd/19/309/1930900.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-DE0007472060-F02",
+    "tipus": "fundació/fundador",
+    "cita": "Vor seiner Tätigkeit für die Wirecard AG war er bis zum Jahr 2001 bei der Wirtschaftsprüfungsgesellschaft KPMG beschäftigt.",
+    "url": "https://dserver.bundestag.de/btd/19/309/1930900.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L24-DE0007472060-F02",
+    "tipus": "fundació/fundador",
+    "cita": "Unter diesen Kontakten finden sich zahlreiche bekannte Namen etwa aus Investorenkreisen wie Christian Angermayer und Oliver Samwer oder der Gründer der EBS, der Rechtsvorgängerin der Wirecard AG, Paul Bauer-Schlichtegroll.",
+    "url": "https://dserver.bundestag.de/btd/19/309/1930900.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L24-DE0007472060-F03",
+    "tipus": "fundació/fundador",
+    "cita": "Dr. Braun war von Januar 2002 bis zum 19. Juni 2020 Vorstandsvorsitzender der Wirecard AG.",
+    "url": "https://dserver.bundestag.de/btd/19/309/1930900.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L24-DE0007472060-F04",
+    "tipus": "fundació/fundador",
+    "cita": "Vor seiner Tätigkeit für die Wirecard AG war er bis zum Jahr 2001 bei der Wirtschaftsprüfungsgesellschaft KPMG beschäftigt.",
+    "url": "https://dserver.bundestag.de/btd/19/309/1930900.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L24-DE0007472060-F05",
+    "tipus": "fundació/fundador",
+    "cita": "Wirecard-Gründer: Paul Bauer-Schlichtegroll Detlev Hoppenrath",
+    "url": "https://www.m-vg.de/mediafiles/Leseprobe/9783959724159.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L24-DE0007472060-F06",
+    "tipus": "fundació/fundador",
+    "cita": "Wirecard AG, Einsteinring 35, 85609 Aschheim (hereafter referred to as “Wirecard”, the “Group” or the “Company”) was founded on 6 May 1999. The name of the Company was changed from InfoGenie Europe AG to Wire Card AG when it was entered in the commercial register on 14 March 2005 and to Wirecard AG when it was entered in the commercial register on 19 June 2006.",
+    "url": "https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2016.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L24-DE0007472060-X01",
+    "tipus": "context",
+    "cita": "Der Vorstandschef engagiert die Unternehmensberater von KPMG, die im Oktober 2000 einen 30-jährigen Österreicher als Krisenmanager entsenden: Er heißt Markus Braun.",
+    "url": "https://content.e-bookshelf.de/media/reading/L-14286788-1eaf18b2c1.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L24-DE0007472060-X02",
+    "tipus": "context",
+    "cita": "Im Dezember 2004 erfolgte die Übernahme der Wire Card AG durch die InfoGenie AG, ein E-Payment Anbieter, und die Umbenennung des gemeinsamen Unternehmens in Wirecard AG. Auf diesem Weg wurde Wirecard im Rahmen eines Reverse-IPO an der Deutschen Börse in Frankfurt notiert.",
+    "url": "https://dserver.bundestag.de/btd/19/309/1930900.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L24-DE0007472060-X03",
+    "tipus": "context",
+    "cita": "Zudem hielt er mit der MB Beteiligungsgesellschaft mbH sieben Prozent der Aktien der Gesellschaft.",
+    "url": "https://dserver.bundestag.de/btd/19/309/1930900.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L24-DE0007472060-X04",
+    "tipus": "context",
+    "cita": "2005/2006 habe Wirecard dann die Xcom-Bank übernommen und diese in Wirecard-Bank umbenannt. Durch diese Übernahme Banklizenz habe Wirecard eine Banklizenz und in der Folge auch Lizenzen von Mastercard und Visa erlangt.",
+    "url": "https://dserver.bundestag.de/btd/19/309/1930900.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L24-DE0007472060-X05",
+    "tipus": "context",
+    "cita": "Hervorzuheben ist in diesem Zusammenhang selbstverständlich die Rolle des langjährigen Vorstandsvorsitzenden Markus Braun, der seit 2002 die Geschicke der späteren Wirecard AG leitete.",
+    "url": "https://dserver.bundestag.de/btd/19/309/1930900.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L24-DE0007472060-X06",
+    "tipus": "context",
+    "cita": "1999: Wirecard is founded in Munich. 2002: Markus Braun, previously a KPMG consultant, takes over as chief executive.",
+    "url": "https://interaksyon.philstar.com/business/2022/12/08/236692/timeline-the-rise-and-fall-of-wirecard/",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L24-DE0007472060-X07",
+    "tipus": "context",
+    "cita": "In total, the members of the Management Board directly or indirectly held a 7.0 percent equity interest in the company as of 31 December 2016.",
+    "url": "https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2016.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L24-DE0007472060-X08",
+    "tipus": "context",
+    "cita": "According to the notifications of voting rights received by the company as of 31 December 2016 in accordance with Sections 21 and 22 of the WpHG, there are no direct or indirect shareholdings in the company that exceed 10 percent of the voting rights.",
+    "url": "https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2016.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L24-DE0007472060-X09",
+    "tipus": "context",
+    "cita": "Announcement on voting rights from 7 December 2005: MB Beteiligungsgesellschaft mbH: 8.04 percent",
+    "url": "https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2016.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L5-DE0007472060-F01",
+    "tipus": "context",
+    "cita": "was founded on 6 May 1999.",
+    "url": "https://wirecard.com/wp-content/uploads/2020/12/Annual-Report-2016.pdf",
+    "copia_wayback": "https://web.archive.org/web/20220513154748id_/https://www.wirecard.com/wp-content/uploads/2020/12/Annual-Report-2016.pdf"
+   },
+   {
+    "id": "L5-DE0007472060-F02",
+    "tipus": "context",
+    "cita": "Dr. Markus Braun, Commercial Computer Scientist, Member of the Management Board since 1 October 2004",
+    "url": "https://www.wirecard.com/wp-content/uploads/2020/12/Half-yearly-financial-report-2016.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260711112201id_/https://wirecard.com/wp-content/uploads/2020/12/Half-yearly-financial-report-2016.pdf"
+   },
+   {
+    "id": "L5-DE0007472060-F03",
+    "tipus": "context",
+    "cita": "Die ebs Holding GmbH hat die Wire Card Technologies AG als Sacheinlage gegen 42.135.788 Aktien in die Wire Card AG eingebracht.",
+    "url": "https://erscontent.deutsche-boerse.com/erscontentXML/bericht?datei=516475&id=20054&isin=DE0007472060&language=DE",
+    "copia_wayback": "https://web.archive.org/web/20240912133946id_/http://erscontent.deutsche-boerse.com/erscontentXML/bericht?isin=DE0007472060&id=20054&language=DE&datei=516475"
+   },
+   {
+    "id": "L5-DE0007472060-F04",
+    "tipus": "context",
+    "cita": "EUR 42.135.788,00 auf EUR 52.669.735,00 durch Ausgabe von 42.135.788",
+    "url": "https://erscontent.deutsche-boerse.com/erscontentXML/bericht?datei=516475&id=20054&isin=DE0007472060&language=DE",
+    "copia_wayback": "https://web.archive.org/web/20240912133946id_/http://erscontent.deutsche-boerse.com/erscontentXML/bericht?isin=DE0007472060&id=20054&language=DE&datei=516475"
+   }
+  ]
+ },
+ {
+  "isin": "LU1072616219",
+  "any": "2020",
+  "empresa": "B & M Europ.Value Retail S.A. Actions",
+  "cites": [
+   {
+    "id": "DF-PR6-BM",
+    "tipus": "fundació/fundador",
+    "cita": "In the time since our last policy review, Alex Russo was appointed CEO and there has been a seamless transition from an entrepreneurial founder to a professional manager.",
+    "url": "https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2024/bmstores-annual-report-and-accounts-2024.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260310223001id_/https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2024/bmstores-annual-report-and-accounts-2024.pdf"
+   },
+   {
+    "id": "L3|LU1072616219|L3-BM14",
+    "tipus": "fundació/fundador",
+    "cita": "Simon ARORA Filter appointments Filter appointments, selecting an input will reload the page. Current appointments Total number of appointments 11 Date of birth November 1969",
+    "url": "https://find-and-update.company-information.service.gov.uk/officers/0UHPDh6qiuM-U6VMTUbmiXkJkRU/appointments",
+    "copia_wayback": "https://web.archive.org/web/20261125094807id_/https://find-and-update.company-information.service.gov.uk/officers/0UHPDh6qiuM-U6VMTUbmiXkJkRU/appointments"
+   },
+   {
+    "id": "L3|LU1072616219|L3-BM16",
+    "tipus": "fundació/fundador",
+    "cita": "Incorporated on 14 March 1978",
+    "url": "https://find-and-update.company-information.service.gov.uk/company/01357507",
+    "copia_wayback": "https://web.archive.org/web/20260711212835id_/https://find-and-update.company-information.service.gov.uk/company/01357507"
+   },
+   {
+    "id": "L3|LU1072616219|L3-BM18",
+    "tipus": "fundació/fundador",
+    "cita": "Simon is also a member of the Nomination Committee of B&M. Age 46.",
+    "url": "https://bandmretail-ar2016.html.investis.com/publication/contents/pdfweb.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261121162058id_/https://bandmretail-ar2016.html.investis.com/publication/contents/pdfweb.pdf"
+   },
+   {
+    "id": "L3|LU1072616219|L3-BM9",
+    "tipus": "CEO",
+    "cita": "Simon Arora, as the Group CEO, is responsible for the day-to-day management of the Group and implementation of strategy approved by the Board and other Board decisions.",
+    "url": "https://staticcontents.investis.com/html/b/bandmretail/annual-report-and-accounts-2021/publication/contents/pdfweb.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261125103414id_/https://staticcontents.investis.com/html/b/bandmretail/annual-report-and-accounts-2021/publication/contents/pdfweb.pdf"
+   },
+   {
+    "id": "L3|LU1072616219|L3V-BM1",
+    "tipus": "fundació/fundador",
+    "cita": "Following the change in ownership, the Arora family significantly re-invented the Group’s business model, in effect founding a new business.",
+    "url": "https://data.fca.org.uk/artefacts/NSM/data-migration/67400563.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261121162118id_/https://data.fca.org.uk/artefacts/NSM/data-migration/67400563.pdf"
+   },
+   {
+    "id": "L3|LU1072616219|L3V-BM10",
+    "tipus": "fundació/fundador",
+    "cita": "B&M was a regional chain of only 21 stores when it was acquired by Simon and Bobby Arora in December 2004.",
+    "url": "https://data.fca.org.uk/artefacts/NSM/RNS/4345061.html",
+    "copia_wayback": "https://web.archive.org/web/20261121161932id_/https://data.fca.org.uk/artefacts/NSM/RNS/4345061.html"
+   },
+   {
+    "id": "L3|LU1072616219|L3V-BM2",
+    "tipus": "fundació/fundador",
+    "cita": "In December 2004, the Group was acquired by the Aroras, and Simon Arora became the Chief Executive Officer with Bobby Arora becoming the Trading Director.",
+    "url": "https://data.fca.org.uk/artefacts/NSM/data-migration/67400563.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261121162118id_/https://data.fca.org.uk/artefacts/NSM/data-migration/67400563.pdf"
+   },
+   {
+    "id": "L3|LU1072616219|L3V-BM4",
+    "tipus": "fundació/fundador",
+    "cita": "The first B&M store was opened in Blackpool, Lancashire in 1976.",
+    "url": "https://data.fca.org.uk/artefacts/NSM/data-migration/67400563.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261121162118id_/https://data.fca.org.uk/artefacts/NSM/data-migration/67400563.pdf"
+   },
+   {
+    "id": "L3|LU1072616219|L3V-BM6",
+    "tipus": "fundació/fundador",
+    "cita": "On incorporation the authorised share capital of the Company was £300,000,000 divided into 3,000,000,000 ordinary shares having the nominal value of 10 pence each, issued for and on behalf of CD&R European Value Retail Investment S.à r.l., the founding shareholder of the Company.",
+    "url": "https://data.fca.org.uk/artefacts/NSM/data-migration/67400563.pdf",
+    "copia_wayback": "https://web.archive.org/web/20261121162118id_/https://data.fca.org.uk/artefacts/NSM/data-migration/67400563.pdf"
+   },
+   {
+    "id": "L3|LU1072616219|L3V-BM7",
+    "tipus": "fundació/fundador",
+    "cita": "B&M founder Simon Arora has defended a £44 million payout to his family trust after the value retailer posted a 121 per cent rise in half-year pretax profits.",
+    "url": "https://www.retailgazette.co.uk/blog/2020/11/bm-founder-defends-44m-payout-to-family-trust-after-sales-boom/",
+    "copia_wayback": "https://web.archive.org/web/20211204111713id_/https://www.retailgazette.co.uk/blog/2020/11/bm-founder-defends-44m-payout-to-family-trust-after-sales-boom/"
+   },
+   {
+    "id": "L3|LU1072616219|L3V-BM8",
+    "tipus": "fundació/fundador",
+    "cita": "The retailer’s performance prompted the founder and chief executive of B&M, Simon Arora, to hand himself another massive payout of £30 million via a special dividend of 20p-a-share for shareholders.",
+    "url": "https://www.retailgazette.co.uk/blog/2021/01/bm-christmas-revenue-grows-26-as-it-welcomes-16-new-stores/",
+    "copia_wayback": "https://web.archive.org/web/20220702104054id_/https://www.retailgazette.co.uk/blog/2021/01/bm-christmas-revenue-grows-26-as-it-welcomes-16-new-stores/"
+   },
+   {
+    "id": "L3|LU1072616219|L3V-BM9",
+    "tipus": "fundació/fundador",
+    "cita": "Arora has led the discount retailer since he acquired the business with his brother Bobby in December 2004.",
+    "url": "https://www.retailgazette.co.uk/blog/2022/04/bm-boss-simon-arora-to-retire/",
+    "copia_wayback": "https://web.archive.org/web/20250723005033id_/https://www.retailgazette.co.uk/blog/2022/04/bm-boss-simon-arora-to-retire/"
+   },
+   {
+    "id": "L3|LU1072616219|ND1-BM2",
+    "tipus": "fundació/fundador",
+    "cita": "B&M was acquired by Simon and Bobby Arora in December 2004 from Phildrew Investments, at which time the Company traded from just 21 stores.",
+    "url": "https://www.bandmretail.com/about-us/our-history",
+    "copia_wayback": "https://web.archive.org/web/20251206084922id_/https://www.bandmretail.com/about-us/our-history"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM1",
+    "tipus": "fundació/fundador",
+    "cita": "Simon Arora, who founded the business and has a 15% stake through Luxembourg-based SSA Investments, revealed a special dividend of 25p per share for investors and increased an interim dividend by 59% to 4.3p a share.",
+    "url": "https://www.lbc.co.uk/article/83821d15e06e40efa5ace5ecbef7f8bb-DWym4h_2/",
+    "copia_wayback": "https://web.archive.org/web/20260315054127id_/https://www.lbc.co.uk/article/83821d15e06e40efa5ace5ecbef7f8bb-DWym4h_2/"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM10",
+    "tipus": "fundació/fundador",
+    "cita": "The B&M group was founded in 1978 and listed on the London Stock Exchange in June 2014.",
+    "url": "https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2016/announcement-of-2015-16-full-year-results.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260310212705id_/https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2016/announcement-of-2015-16-full-year-results.pdf"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM12",
+    "tipus": "fundació/fundador",
+    "cita": "B&M has demonstrated remarkable growth over the last 20 years, since the Arora family acquired 21 stores in the North West of England.",
+    "url": "https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2024/bmstores-annual-report-and-accounts-2024.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260310223001id_/https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2024/bmstores-annual-report-and-accounts-2024.pdf"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM14",
+    "tipus": "fundació/fundador",
+    "cita": "In the time since our last policy review, Alex Russo was appointed CEO and there has been a seamless transition from an entrepreneurial founder to a professional manager.",
+    "url": "https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2024/bmstores-annual-report-and-accounts-2024.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260310223001id_/https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2024/bmstores-annual-report-and-accounts-2024.pdf"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM14",
+    "tipus": "fundació/fundador",
+    "cita": "In the time since our last policy review, Alex Russo was appointed CEO and there has been a seamless transition from an entrepreneurial founder to a professional manager.",
+    "url": "https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2024/bmstores-annual-report-and-accounts-2024.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260310223001id_/https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2024/bmstores-annual-report-and-accounts-2024.pdf"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM17",
+    "tipus": "fundació/fundador",
+    "cita": "The B&M group was founded in 1978 and listed on the London Stock Exchange in June 2014.",
+    "url": "https://data.fca.org.uk/artefacts/NSM/data-migration/LSE20140728070007_012030889.html",
+    "copia_wayback": "https://web.archive.org/web/20261121162319id_/https://data.fca.org.uk/artefacts/NSM/data-migration/LSE20140728070007_012030889.html"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM2",
+    "tipus": "fundació/fundador",
+    "cita": "Founder and chief executive Simon Arora revealed a new special dividend of 20p-a-share would be handed out to shareholders.",
+    "url": "https://www.lbc.co.uk/article/98e0a2ee9435435bb80958dc754599aa-DWyp8t_2/",
+    "copia_wayback": "https://web.archive.org/web/20260421012636id_/https://www.lbc.co.uk/article/98e0a2ee9435435bb80958dc754599aa-DWyp8t_2/"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM22",
+    "tipus": "fundació/fundador",
+    "cita": "The B&M Group was founded in 1978 and listed on the London Stock Exchange in June 2014.",
+    "url": "https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2020/h1-fy21-announcement.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260310211825id_/https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2020/h1-fy21-announcement.pdf"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM24",
+    "tipus": "fundació/fundador",
+    "cita": "From a purchase price of £525,000 in December 2004 to becoming a constituent of the FTSE100 index in September 2020.",
+    "url": "https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2022/fy22-prelims-announcement.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260310211347id_/https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2022/fy22-prelims-announcement.pdf"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM27",
+    "tipus": "fundació/fundador",
+    "cita": "He and his brother Bobby took over B&M in 2004 and together they have developed a business with powerful customer proposition and a simple, but robust, business model.",
+    "url": "https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2023/bmstores-annual-report-and-accounts-2023.pdf",
+    "copia_wayback": "https://web.archive.org/web/20260310212002id_/https://www.bandmretail.com/~/media/Files/B/Bmstores-Corp/documents/investors/reports-and-presentations/2023/bmstores-annual-report-and-accounts-2023.pdf"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM3",
+    "tipus": "fundació/fundador",
+    "cita": "Founder and chief executive Simon Arora revealed a new special dividend of 20p-a-share would be handed out to shareholders.",
+    "url": "https://uk.news.yahoo.com/b-m-founder-pays-another-091724603.html",
+    "copia_wayback": "https://web.archive.org/web/20210120163046id_/https://uk.news.yahoo.com/b-m-founder-pays-another-091724603.html"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM4",
+    "tipus": "fundació/fundador",
+    "cita": "The Arora brothers bought what was then a struggling local supermarket chain in 2004 and transformed it. It had been founded in 1978, but never expanded hugely until the brothers took over.",
+    "url": "https://www.lbc.co.uk/article/0fcea1706faf48a599259aeddc693c76-DWz7TM_2/",
+    "copia_wayback": "https://web.archive.org/web/20261121162246id_/https://www.lbc.co.uk/article/0fcea1706faf48a599259aeddc693c76-DWz7TM_2/"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM5",
+    "tipus": "fundació/fundador",
+    "cita": "During his time running B&M, which he bought with his brother Bobby in 2004, the businessman has turned the discount retailer into a FTSE 100 giant, with 1,100 stores across the UK and France.",
+    "url": "https://www.lbc.co.uk/article/7850d41150d748ad91a794007972e8e8-DWzCdT_2/",
+    "copia_wayback": "https://web.archive.org/web/20251206100901id_/https://www.lbc.co.uk/article/7850d41150d748ad91a794007972e8e8-DWzCdT_2/"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM6",
+    "tipus": "fundació/fundador",
+    "cita": "B&M was a regional chain of 21 stores when it was acquired by Simon and Bobby Arora in December 2004.",
+    "url": "https://uk.finance.yahoo.com/news/uk-discounter-b-m-says-064026398.html",
+    "copia_wayback": "https://web.archive.org/web/20220516204357id_/https://uk.finance.yahoo.com/news/uk-discounter-b-m-says-064026398.html"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM7",
+    "tipus": "fundació/fundador",
+    "cita": "Arora bought the discounting chain with brother Bobby in 2004, turning it from a struggling regional brand into a retail Goliath.",
+    "url": "https://uk.finance.yahoo.com/news/b-m-shares-slide-ceo-095600857.html",
+    "copia_wayback": "https://web.archive.org/web/20220701150342id_/https://uk.finance.yahoo.com/news/b-m-shares-slide-ceo-095600857.html"
+   },
+   {
+    "id": "L3|LU1072616219|PB-BM8",
+    "tipus": "fundació/fundador",
+    "cita": "Alongside his brother Bobby, Arora snapped up B&M when its estate boasted 21 stores in 2004.",
+    "url": "https://www.cityam.com/bm-boss-simon-arora-to-step-down-after-17-years-leading-retailer/",
+    "copia_wayback": "https://web.archive.org/web/20250810132643id_/https://www.cityam.com/bm-boss-simon-arora-to-step-down-after-17-years-leading-retailer/"
+   }
+  ]
+ },
+ {
+  "isin": "NO0010063308",
+  "any": "2019",
+  "empresa": "Telenor ASA Navne-Aksjer NK 6",
+  "cites": [
+   {
+    "id": "L17-NO0010063308-C01",
+    "tipus": "CEO",
+    "cita": "Sigve Brekke President and Chief Executive Officer (P&CEO) Full year",
+    "url": "https://www.telenor.com/binaries/investors/reports-and-information/annual/2201011-Annual-Report-2019-Q-a97d1b270234873cebe5901dfe14e8c2-1.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-NO0010063308-F03",
+    "tipus": "fundació/fundador",
+    "cita": "From the first establishment of the Norwegian Telegraph Administration in 1855, it soon became clear to the government that the telephone would have considerable importance for society as a whole. Steps were taken to ensure that the state would run all telephone activities in the following years.",
+    "url": "https://www.telenor.com/who-we-are/history/telenors-history-and-heritage/",
+    "copia_wayback": "https://web.archive.org/web/20260715104414id_/https://www.telenor.com/who-we-are/history/telenors-history-and-heritage/"
+   },
+   {
+    "id": "L22-NO0010063308-F01",
+    "tipus": "fundació/fundador",
+    "cita": "Snart skal styreleder Svein Aaser (68) fortelle de ansatte ved Telenors hovedkontor at Sigve Brekke (55) overtar som ny konsernsjef i midten av august.",
+    "url": "https://www.dn.no/telekom/telenor/ledelse/jon-fredrik-baksaas/feiret-ny-jobb-med-selfie/1-1-5376574",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L22-NO0010063308-F02",
+    "tipus": "fundació/fundador",
+    "cita": "From the first establishment of the Norwegian Telegraph Administration in 1855, it soon became clear to the government that the telephone would have considerable importance for society as a whole. Steps were taken to ensure that the state would run all telephone activities in the following years.",
+    "url": "https://www.telenor.com/who-we-are/history/telenors-history-and-heritage/",
+    "copia_wayback": "https://web.archive.org/web/20260715104414id_/https://www.telenor.com/who-we-are/history/telenors-history-and-heritage/"
+   },
+   {
+    "id": "L18-NO0010063308-F01",
+    "tipus": "context",
+    "cita": "Telenor has solid roots in its home market that can be traced back to 1855. In 1994 the Norwegian Telecom was converted to the limited company Telenor AS, and the company was listed in 2000 as Telenor ASA.",
+    "url": "https://www.telenor.com/binaries/investors/reports-and-information/annual/ar_rapport_2000.pdf",
+    "copia_wayback": ""
+   },
+   {
+    "id": "L18-NO0010063308-F02",
+    "tipus": "context",
+    "cita": "When Telenor AS was established as a public company on October 31 , 1 994, assets and liabilities were transferred at their carrying values as recorded in the final records of the Norwegian State Administration, except for required adjustments to comply with Norwegian generally accepted accounting principles (Norwegian GAAP).",
+    "url": "https://www.telenor.com/binaries/investors/reports-and-information/annual/ar_rapport_2000.pdf",
+    "copia_wayback": ""
+   }
+  ]
+ }
+]

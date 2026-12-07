@@ -54,3 +54,9 @@ No consten pendències específiques d'aquesta empresa als fitxers d'origen d'aq
 ## Lot 26 · segona_font
 
 - **L26-GB00BYYTFB60-F01** · fundador · 2018-2022 · [V] · `D37`. «HomeServe was founded by Richard Harpin, our CEO, 25 years ago in the UK.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/174462304.pdf).
+
+## Lot 31 · reparacio_auditoria_final
+
+- **L31-GB00BYYTFB60-C01** · ceo · 2021 · [V] · `R1`. «The day to day running of the business rests with the Group Chief Executive, Richard Harpin.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000027328/NI-000027328.pdf).
+- **L31-GB00BYYTFB60-C02** · ceo · 2021 · [V] · `R1`. «By order of the Board Richard Harpin Founder and Group Chief Executive David Bower Chief Financial Officer 16 November 2021» [Font original](https://data.fca.org.uk/artefacts/NSM/RNS/4178840.html).
+- **L31-GB00BYYTFB60-F01** · fundador · 2021 · [V] · `D37`. «Richard Harpin, Founder and Group Chief Executive, HomeServe plc, commented:» [Font original](https://data.fca.org.uk/artefacts/NSM/RNS/4178840.html).
