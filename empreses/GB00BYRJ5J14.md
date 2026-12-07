@@ -70,3 +70,8 @@ Entitat rellevant: Primary Health Properties PLC (negoci fundat el 1994) · orig
 Canvis aplicats a `dades/base_isin_any_v8r3.csv` amb l'OK de Jordi. Detall a `lots/` i a `docs/REGISTRE_CANVIS.csv`.
 
 - **CO2-457** · 2020 · `marques`: «de_facto;D37;r3_managing_director» → «de_facto;D37;r3_managing_director;gestio_externa». Primary Health 2020: gestionada per l'Adviser fins a la internalització del 5/1/2021
+
+## Lot 31 · reparacio_auditoria_final
+
+- **L31-GB00BYRJ5J14-F01** · fundador · 2020-2022 · [V] · `D37`. «Harry Hyman founded the Company in 1996 and has served on the Board as Managing Director from that time. On completion of the internalisation on 5 January 2021, Harry Hyman was appointed as Chief Executive Officer.» [Font original](https://www.phpgroup.co.uk/media/fxclk44o/primary_health_properties_plc_annual_report_2022.pdf).
+- **L31-GB00BYRJ5J14-F02** · fundador · 2020-2022 · [V] · `D37`. «This accolade is down to the sound governance framework we have in place and the excellent work, investment discipline and dedication of our highly experienced management team, led by the CEO and founder, Harry Hyman, in delivering high quality, modern medical centres for GPs and other primary care professionals in the UK and Ireland.» [Font original](https://www.phpgroup.co.uk/media/fxclk44o/primary_health_properties_plc_annual_report_2022.pdf).

@@ -68,3 +68,7 @@ No consten pendències específiques d'aquesta empresa als fitxers d'origen d'aq
 - **L22-GB00BM8PJY71-F01** · fundador · 2022-2025 · [V] · `b`. «This bank was formed in 1959 by the merger of Commercial Bank of Scotland and National Bank of Scotland, both of Edinburgh.» [Font original](https://www.natwestgroup.com/heritage/companies/national-commercial-bank-of-scotland-ltd.html).
 - **L22-GB00BM8PJY71-F02** · fundador · 2022-2025 · [V] · `b`. «The Royal Bank of Scotland was founded as a corporation by royal charter in Edinburgh in 1727.» [Font original](https://www.natwestgroup.com/heritage/companies/the-royal-bank-of-scotland-plc.html).
 - **L22-GB00BM8PJY71-F03** · fundador · 2022-2025 · [V] · `b`. «In 1969 the Royal Bank of Scotland merged with National Commercial Bank of Scotland. Under the arrangements for this merger, a new holding company called National & Commercial Banking Group (later the Royal Bank of Scotland Group and, from 2020, NatWest Group), was created to own the Royal Bank of Scotland and its other constituents.» [Font original](https://www.natwestgroup.com/heritage/companies/the-royal-bank-of-scotland-plc.html).
+
+## Lot 30 · revisio_cites_copia
+
+- **L30-GB00BM8PJY71-C01** · ceo · 2022 · [V] · `R1`. «Alison Rose-Slade DBE Group Chief Executive Officer» [Font original](https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/17022023/nwg-annual-report-and-accounts.pdf).

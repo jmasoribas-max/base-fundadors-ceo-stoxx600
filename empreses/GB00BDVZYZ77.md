@@ -99,3 +99,13 @@ Entitat rellevant: Royal Mail (servei postal de la Corona des de 1516; servei po
 
 - **L27-GB00BDVZYZ77-C01** · 2016 · [V] · `evidencia_ceo` (`R1`). «Moya Greene Chief Executive» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/134930019.pdf).
 - **L27-GB00BDVZYZ77-C02** · 2017 · [V] · `evidencia_ceo` (`R1`). «Moya Greene Chief Executive» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/175109114.pdf).
+
+## Lot 30 · revisio_cites_copia
+
+- **L30-GB00BDVZYZ77-F01** · fundador · 2016-2017,2020,2023-2024 · [V] · `e`. «THE NEW AUTHORITY FOR THE CONDUCT OF POSTAL AND TELEGRAPHIC BUSINESS The Post Office 6.-(1) There shall be established a public authority» [Font original](https://www.legislation.gov.uk/ukpga/1969/48/pdfs/ukpga_19690048_en.pdf).
+
+## Lot 31 · reparacio_auditoria_final
+
+- **L31-GB00BDVZYZ77-X01** · context · 2021-2022 · [V] · `context`. «The primary objective of this internal restructure is to align the legal entity structure with the Group’s new governance structure – two separate CEOs for the UK and GLS businesses, who each run their own respective group and report to the Royal Mail plc Board.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000053626/NI-000053626.pdf).
+- **L31-GB00BDVZYZ77-X02** · context · 2021-2022 · [V] · `context`. «The CEO pay ratio for 2019 and 2020 is based on the remuneration of the former Group CEO. Since 2021 it has been based on the remuneration of the CEO Royal Mail.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000077446/NI-000077446.pdf).
+- **L31-GB00BDVZYZ77-X03** · context · 2022 · [V] · `context`. «The total remuneration figure for the Group CEO and/or CEO Royal Mail over the last ten years is shown in the table below.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000077446/NI-000077446.pdf).

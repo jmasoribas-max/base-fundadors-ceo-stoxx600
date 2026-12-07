@@ -74,3 +74,9 @@ Entitat rellevant: Man Group (negoci de corretatge i boteria de sucre de James M
 - **L27-JE00BJ1DLW90-C02** · 2022 · [V] · `evidencia_ceo` (`R1`). «Luke Ellis CEO» [Font original](https://filings.xbrl.org/2549003YWC1DW6LALB09/2022-12-31/ESEF/GB/0/2549003YWC1DW6LALB09-2022-12-31/reports/2549003YWC1DW6LALB09-2022-12-31-T01.xhtml).
 - **L27-JE00BJ1DLW90-C03** · 2023 · [V] · `evidencia_ceo` (`R1`). «Robyn Grew CEO» [Font original](https://filings.xbrl.org/2549003YWC1DW6LALB09/2023-12-31/ESEF/GB/0/2549003YWC1DW6LALB09-2023-12-31/reports/2549003YWC1DW6LALB09-2023-12-31-T01.xhtml).
 - **L27-JE00BJ1DLW90-C04** · 2024 · [V] · `evidencia_ceo` (`R1`). «Robyn Grew CEO» [Font original](https://filings.xbrl.org/2549003YWC1DW6LALB09/2024-12-31/ESEF/GB/0/2549003YWC1DW6LALB09-2024-12-31/reports/2549003YWC1DW6LALB09-2024-12-31-T01.xhtml).
+
+## Lot 30 · revisio_cites_copia
+
+- **L30-JE00BJ1DLW90-C01** · ceo · 2020 · [V] · `R1`. «Luke Ellis, Chief Executive Officer of Man Group, said: "Last year was an exceptionally difficult time for much of the world, with COVID-19 fundamentally changing our day-to-day lives» [Font original](https://www.investegate.co.uk/announcement/rns/man-group--emg/final-results/6490370).
+- **L30-JE00BJ1DLW90-C02** · ceo · 2022 · [V] · `R1`. «Luke Ellis, Chief Executive Officer of Man Group, said: “The first half of 2022 was yet another strong period for Man Group.» [Font original](https://www.man.com/news-centre/half-year-results-for-the-six-months-ended-30-june-2022).
+- **L30-JE00BJ1DLW90-C03** · ceo · 2022 · [V] · `R1`. «Luke Ellis, Chief Executive Officer of Man Group, said: "2022 was another strong period of growth for Man Group, demonstrating the ability of our talent and technology to deliver for our clients» [Font original](https://www.man.com/news-centre/results-for-the-financial-year-ended-31-december-2022).

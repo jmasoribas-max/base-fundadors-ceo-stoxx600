@@ -79,3 +79,8 @@ No consten pendències específiques d'aquesta empresa als fitxers d'origen d'aq
 
 - **L27-GB00BKFB1C65-C01** · 2020 · [V] · `evidencia_ceo` (`R1`). «John Foley Chief Executive» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000021987/NI-000021987.pdf).
 - **L27-GB00BKFB1C65-C02** · 2021 · [V] · `evidencia_ceo` (`R1`). «John Foley Chief Executive» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000045628/NI-000045628.pdf).
+
+## Lot 31 · reparacio_auditoria_final
+
+- **L31-GB00BKFB1C65-C01** · ceo · 2024 · [V] · `R1`. «Approved by the Board of Directors and signed on their behalf by Andrea Rossi Group Chief Executive Officer 18 March 2025» [Font original](https://filings.xbrl.org/254900TWUJUQ44TQJY84/2024-12-31/ESEF/GB/0/254900TWUJUQ44TQJY84-2024-12-31/reports/254900TWUJUQ44TQJY84-2024-12-31-T01.html).
+- **L31-GB00BKFB1C65-F01** · fundador · 2022-2025 · [V] · `d`. «Andrea Rossi was appointed Group Chief Executive Officer in October 2022. He has more than 25 years of experience in financial services, in particular in the global asset management and insurance sectors. He was CEO of AXA Investment Managers and a member of the AXA Group Executive Committee for six years.» [Font original](https://filings.xbrl.org/254900TWUJUQ44TQJY84/2024-12-31/ESEF/GB/0/254900TWUJUQ44TQJY84-2024-12-31/reports/254900TWUJUQ44TQJY84-2024-12-31-T01.html).
