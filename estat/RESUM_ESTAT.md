@@ -4,8 +4,8 @@ Fitxer generat per `estat/estat_files.py`. No l'editis a mà. Definicions a [`es
 
 Entrades llegides:
 
-- `dades/base_isin_any_v8r3.csv` SHA-256 `0b969dec106a31be4dbd4a55789aac38042e3f03c4d3690c48dab7c0ee1370d8`
-- `docs/REGISTRE_CANVIS.csv` SHA-256 `bb180bc6e2cac83d29cd3aa2abc1f9bf8764727631f9600456d87a3f8734454e` (19.798 entrades)
+- `dades/base_isin_any_v8r3.csv` SHA-256 `0e35a69a099c5988e70ff33b8af911388e0d7e155ca36e91f515ad06ae070439`
+- `docs/REGISTRE_CANVIS.csv` SHA-256 `43a36d40626951635cbe3598c74b570cebd28377381ba8bee873371711ecf084` (19.870 entrades)
 - `PENDENTS.md` SHA-256 `923f2d5261bb7eb1e63464a375488a6bed135b23921c1175594acfe6bc0cd684`
 - `estat/dubtes_tancats.csv` SHA-256 `e008555e34a8de5f201564d6386a0e238e52e434227fd9cbc672872b9c366215`
 
@@ -52,7 +52,7 @@ Una fila pot tenir més d'una mancança.
 
 | Valor de `c2_fundador` | Files |
 |---|---:|
-| `ok_prova_b` | 2.123 |
+| `ok_prova_b` | 2.122 |
 | `ok_prova_a` | 1.851 |
 | `ok_prova_d` | 805 |
 | `ok_prova_e` | 653 |
@@ -60,7 +60,7 @@ Una fila pot tenir més d'una mancança.
 | `ok_prova_c` | 120 |
 | `prova_incompleta` | 35 |
 | `rsc_documentat` | 31 |
-| `ok_prova_b|b` | 24 |
+| `ok_prova_b|b` | 25 |
 | `ok_columna_antiga` | 10 |
 | `cerca_documentada` | 8 |
 | `ok_prova_d|d` | 6 |
@@ -121,5 +121,5 @@ Decisió de Jordi del 24/11/2026 (opció b): un 0 només compta com a documentat
 
 ## Avisos (no bloquegen)
 
-- `carrec_no_detectat_a_la_cita`: 102 files
+- `carrec_no_detectat_a_la_cita`: 100 files
 - `prova_C2_diferent_de_regles`: 3194 files

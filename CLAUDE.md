@@ -265,6 +265,16 @@ Paraules de Jordi a la sessió de Claude del 26/11/2026: «estic d'acord amb tot
 - **Rubis 2024-2025:** Jacques Riou surt de `ceos` (Q11). L'emissor no l'anomena Gérant aquests anys; només «Président d'Agena, société co-Gérante».
 - **Tritax Big Box 2021:** R-SC per la Q12, com el 2018-2020. L'informe anual 2021 no designa cap CEO de la cotitzada i declara que no té consellers executius ni empleats.
 
+## Decisions de Jordi del 7/12/2026
+
+Paraules de Jordi a la sessió de Claude del 7/12/2026: «d'acord amb les tres recomanacions», sobre la comprovació de la Q11 a les SCA (Michelin, Hermès, Lagardère i Elior) i KBC Ancora. Aplicat al lot de correcció 7.
+
+- **Michelin 2018:** Florent Menegaux és co-CEO amb Jean-Dominique Senard. Tots dos són Gérants associés commandités el 31/10/2018 (Q11).
+- **Michelin 2018-2025, Yves Chapot (Gérant non commandité):** Yves Chapot no compta com a CEO cap any. L'emissor diu que «n'est pas le premier dirigeant mandataire social exécutif», que està subordinat al Président de la Gérance i que la seva posició s'assimila a la d'un DGD (regla única, punt 5).
+- **Lagardère 2016-2019:** Pierre Leroy i Thierry Funck-Brentano són co-CEO amb Arnaud Lagardère. Són representants legals de la societat Gérante, i l'emissor els anomena «Co-gérants de Lagardère SCA» amb el mateix estatus de dirigeant mandataire social exécutif (Q11).
+- **KBC Ancora 2025:** es manté Frederik Vandepitte per R1, perquè un comunicat de l'emissor li dona el títol de CEO. La frase de l'informe anual sobre el comitè col·legiat queda com a context.
+- **Hermès i Elior:** sense canvi. El representant d'Émile Hermès no surt anomenat Gérant de la cotitzada, i Elior ja no era una SCA.
+
 ## Metodologia vigent
 
 La metodologia vigent per a aquest treball és només la del repositori: aquestes instruccions (`AGENTS.md` / `CLAUDE.md`, amb el mateix contingut normatiu) i els documents del repositori als quals remeten. El text complet vigent és `docs/METODOLOGIA_3_Articles_v0.10.10.md` (SHA-256 `61112829dce1cbcebafc5ebcf9e04eb738566934369931cec597aeac2e14ec07`), afegit al repositori el 23/11/2026; `docs/METODOLOGIA.md` n'és la porta d'entrada. No la busquis a Google Drive, Gmail, Slack ni cap altra font. Si hi trobes versions antigues de la metodologia (per exemple, al Drive), no s'apliquen.
@@ -286,3 +296,5 @@ Actualitzat el 23/11/2026 per Claude, amb l'OK de Jordi (PR #21 i PR #24): flux 
 Actualitzat el 25/11/2026 per Claude (PR #49), perquè Jordi el revisi i el fusioni: decisions de Jordi del 25/11/2026 (Dassault, BillerudKorsnäs, Covivio, Wirecard, robustesa de la llista d'una predecessora i segona font per als fundadors-CEO).
 
 Actualitzat el 26/11/2026 per Claude (lot de correcció 6), perquè Jordi el revisi i el fusioni: decisions de Jordi del 26/11/2026 (EssilorLuxottica, ACS, Rubis i Tritax Big Box).
+
+Actualitzat el 7/12/2026 per Claude (lot de correcció 7), perquè Jordi el revisi i el fusioni: decisions de Jordi del 7/12/2026 (Michelin, Lagardère i KBC Ancora).
