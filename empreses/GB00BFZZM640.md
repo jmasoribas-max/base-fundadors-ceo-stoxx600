@@ -52,3 +52,7 @@ Cap entrada prèvia del registre per als anys d’aquest ISIN inclosos al lot.
 ## Lot 26 · segona_font
 
 - **L26-GB00BFZZM640-F01** · fundador · 2021 · [V] · `D37`. «As the founder of the Group, Sir Martin Sorrell has been issued with a B Share which provides him with enhanced control rights.» [Font original](https://www.s4capital.com/annualreport21/pdf/s4capital-annual-report-and-accounts-2021.pdf).
+
+## Lot 33 · revisio_fundadors_i_sense_ceo
+
+- **L33-GB00BFZZM640-X01** · context · 2021 · [V] · `context`. «The changes in issued share capital, share premium, merger reserves and treasury shares of S4Capital plc (formerly Derriston Capital plc) is summarised in the consolidated statement of changes in equity on page 112.» [Font original](https://www.s4capital.com/annualreport21/pdf/s4capital-annual-report-and-accounts-2021.pdf).

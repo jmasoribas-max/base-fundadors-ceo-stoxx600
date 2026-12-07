@@ -61,3 +61,7 @@ Cap entrada anterior al registre per als anys del lot.
 ## Lot 26 · segona_font
 
 - **L26-JE00BYVQYS01-F01** · fundador · 2017,2019-2021 · [V] · `D37`. «Chief Executive Officer and founder, Mark is one of Europe’s best known entrepreneurs. Since founding the Regus Group in Brussels, Belgium in 1989, he has achieved a formidable reputation for leadership and innovation.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000000583.pdf).
+
+## Lot 33 · revisio_fundadors_i_sense_ceo
+
+- **L33-JE00BYVQYS01-X01** · context · 2017,2019-2021 · [V] · `context`. «On 19 December 2016, under a Scheme of Arrangement between Regus plc, the former holding company of the Group, and its shareholders, under Article 125 of the Companies (Jersey) Law 1991, and as sanctioned by The Royal Court of Jersey, all the issued shares in Regus plc were cancelled and an equivalent number of new shares in Regus plc were issued to IWG plc in consideration for the allotment to shareholders of one ordinary share in IWG plc for each ordinary share in Regus plc that they held on the record date 18 December 2016.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000000583.pdf).

@@ -52,3 +52,7 @@ No consten pendències específiques d'aquesta empresa als fitxers d'origen d'aq
 
 - **L26-GB00BNR5MZ78-X01** · context · 2021-2022 · [V] · `context`. «Simon Peckham, Chief Executive, is standing for re-election as Director due to his deep understanding of the Melrose business model, having joined the Company initially in 2003 as Chief Operating Officer.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000022636/NI-000022636.pdf).
 - **L26-GB00BNR5MZ78-F01** · fundador · 2021-2022 · [V] · `D37`. «Simon Peckham, Chief Executive, co-founder of Melrose, is standing for re-election as Director due to his deep understanding of the Melrose business model, having joined the Company initially in 2003 as Chief Operating Officer, and having been appointed as Chief Executive in 2012.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000073592/NI-000073592.pdf).
+
+## Lot 33 · revisio_fundadors_i_sense_ceo
+
+- **L33-GB00BNR5MZ78-X01** · context · 2021-2022 · [V] · `context`. «Mr. Peckham has a deep understanding of the Melrose business model, having joined Melrose in 2003 as Chief Operating Officer, and having been appointed as Chief Executive in 2012.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/272359457.pdf).

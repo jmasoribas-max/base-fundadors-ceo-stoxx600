@@ -61,3 +61,8 @@ Cap entrada anterior al registre per als anys del lot.
 
 - **L26-GB00BNYK8G86-X01** · context · 2021-2022 · [V] · `context`. «Ms. Gustafsson joined the Group as an employee with effect from November 2014, was appointed as a Director of Darktrace Holdings Limited on 11 May 2020, and was appointed to the Board of the Company on 1 April 2021 and has served as the CEO of the Group since 2016.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000024950/NI-000024950.pdf).
 - **L26-GB00BNYK8G86-F01** · fundador · 2021-2022 · [V] · `cita_fundador`. «Gustafsson, who co-founded the firm in 2013 with backing from the late billionaire Mike Lynch, will be replaced by the company’s chief operating officer Jil Popelka , she said on LinkedIn.» [Font original](https://www.cityam.com/darktrace-boss-poppy-gustafsson-to-depart-after-private-equity-takeover/).
+
+## Lot 33 · revisio_fundadors_i_sense_ceo
+
+- **L33-GB00BNYK8G86-X01** · context · 2021-2022 · [V] · `context`. «Darktrace was founded in Cambridge in 2013 out of a collaboration of cyber experts from various government intelligence backgrounds and mathematicians who were experts in machine learning.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000024950/NI-000024950.pdf).
+- **L33-GB00BNYK8G86-F01** · fundador · 2021-2022 · [V] · `D37`. «Poppy was part of the team of mathematicians, business people and intelligence experts who founded Darktrace in 2013 and brought its AI-powered cybersecurity solutions to market.» [Font original](https://data.fca.org.uk/artefacts/NSM/RNS/5338039.html).
