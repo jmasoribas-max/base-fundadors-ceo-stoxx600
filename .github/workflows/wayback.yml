@@ -20,7 +20,7 @@ on:
         default: "700"
       limit_verifica:
         description: "Màxim d'URL a verificar en aquesta execució"
-        default: "400"
+        default: "1500"
       mostra_control:
         description: "Parells cita_ok a tornar a comprovar amb el codi independent (0 = cap)"
         default: "0"
@@ -38,7 +38,7 @@ jobs:
     env:
       TE_CLAUS: ${{ secrets.IA_S3_ACCESS != '' && secrets.IA_S3_SECRET != '' }}
       LIMIT_ARXIU: ${{ github.event.inputs.limit_arxiu || '700' }}
-      LIMIT_VERIFICA: ${{ github.event.inputs.limit_verifica || '400' }}
+      LIMIT_VERIFICA: ${{ github.event.inputs.limit_verifica || '1500' }}
       MOSTRA_CONTROL: ${{ github.event.inputs.mostra_control || '0' }}
     steps:
       - uses: actions/checkout@v4
@@ -79,7 +79,7 @@ jobs:
       - name: Arxiva a Wayback
         if: env.TE_CLAUS == 'true'
         continue-on-error: true
-        timeout-minutes: 200
+        timeout-minutes: 100
         env:
           IA_S3_ACCESS: ${{ secrets.IA_S3_ACCESS }}
           IA_S3_SECRET: ${{ secrets.IA_S3_SECRET }}
@@ -89,7 +89,7 @@ jobs:
         run: echo "No hi ha els secrets IA_S3_ACCESS i IA_S3_SECRET; només es verifiquen les URL que ja tenen captura."
       - name: Verifica les cites a la captura
         continue-on-error: true
-        timeout-minutes: 120
+        timeout-minutes: 195
         run: >
           python scripts/wayback/verifica_cites.py
           --base dades/base_isin_any_v8r3.csv
@@ -102,7 +102,7 @@ jobs:
           --limit-urls "$LIMIT_VERIFICA"
       - name: Segona comprovació (altres captures i comparació flexible)
         continue-on-error: true
-        timeout-minutes: 90
+        timeout-minutes: 40
         run: >
           python scripts/wayback/verifica_flexible.py
           --verificacio treball/verificacio_cites.csv
