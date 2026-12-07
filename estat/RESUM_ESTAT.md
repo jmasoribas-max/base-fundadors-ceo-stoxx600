@@ -5,7 +5,7 @@ Fitxer generat per `estat/estat_files.py`. No l'editis a mà. Definicions a [`es
 Entrades llegides:
 
 - `dades/base_isin_any_v8r3.csv` SHA-256 `cfa1200458a16d951a39eb45a02fea26e10ac6ff80a0665ca41ec62ef703d99d`
-- `docs/REGISTRE_CANVIS.csv` SHA-256 `b178ae8a8d82f895730943149a3c2fcb0be31231434c87d3dbedee4cd755e62b` (20.902 entrades)
+- `docs/REGISTRE_CANVIS.csv` SHA-256 `6e310fb8a29fb3166c0acc5d206e1022b74a72b908aac8625b428a18e83751a4` (20.902 entrades)
 - `PENDENTS.md` SHA-256 `923f2d5261bb7eb1e63464a375488a6bed135b23921c1175594acfe6bc0cd684`
 - `estat/dubtes_tancats.csv` SHA-256 `e008555e34a8de5f201564d6386a0e238e52e434227fd9cbc672872b9c366215`
 
