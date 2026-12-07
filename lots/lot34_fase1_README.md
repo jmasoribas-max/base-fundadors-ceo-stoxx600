@@ -33,7 +33,7 @@ Cada cita nova s'ha tornat a baixar i comprovar amb `traspas/importa_entrades.py
 - **Entrades noves al registre:** 599 (`L34-…`), de 211 empreses: 265 de CEO, 263 de fundador i 71 de context.
   - 589 són `[V]`: el script les ha trobades literalment en tornar a baixar el document.
   - 10 són `[NV]`: 8 `no_valida` (el script no ha trobat la frase seguida; 5 són d'un informe d'Infineon amb el text en columnes) i 2 `pendent_arxiu` (la pàgina no es deixa baixar).
-- **Entrades antigues:** 179 passen a `[NV]` `no_valida` (fragments que no anomenen ningú, cites amb «[…]», text barrejat per columnes, o cites que donen una edat i no l'any que etiqueten). 8 més tenen el mateix defecte, però es queden amb una nota perquè el comptador de la fila encara en depèn (vegeu Pendents). 33 reben la nota que parlen d'una altra persona o d'un altre any.
+- **Entrades antigues:** 179 passen a `[NV]` `no_valida` (fragments que no anomenen ningú, cites amb «[…]», text barrejat per columnes, o cites que donen una edat i no l'any que etiqueten). 8 més tenen el mateix defecte, però es queden amb una nota perquè el comptador de la fila encara en depèn (vegeu Pendents).
 
 ### Efecte sobre l'estat de les files
 
