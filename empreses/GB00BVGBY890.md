@@ -42,3 +42,8 @@ Aquesta empresa no té entrades al registre de canvis de la v8 r1 (el registre c
 ## Lot 26 · segona_font
 
 - **L26-GB00BVGBY890-F01** · fundador · 2025 · [V] · `D37`. «‘‘Founder Directors’’ or ‘‘Executive Directors’’ means Eamonn O’Hare and Robert Samuelson;» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/97667708.pdf).
+
+## Lot 33 · revisio_fundadors_i_sense_ceo
+
+- **L33-GB00BVGBY890-X01** · context · 2025 · [V] · `context`. «Zegona was established in 2015 with the objective of investing in businesses in the European TMT sector and improving their performance to deliver attractive shareholder returns.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000085725/NI-000085725.pdf).
+- **L33-GB00BVGBY890-F01** · fundador · 2025 · [V] · `D37`. «Eamonn O’Hare Founder, Chairman and Chief Executive Officer» [Font original](https://zegona.com/about-us/directors-and-management/).

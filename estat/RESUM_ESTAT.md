@@ -5,7 +5,7 @@ Fitxer generat per `estat/estat_files.py`. No l'editis a mà. Definicions a [`es
 Entrades llegides:
 
 - `dades/base_isin_any_v8r3.csv` SHA-256 `9c3b4a838f8443cf3183945457dbad25df2dcaad4df5b17fdc7c9a8a0512248b`
-- `docs/REGISTRE_CANVIS.csv` SHA-256 `644df59934300899160bb74684f18ab27d8f6d5d09bdfe3769b752019e3d478b` (20.124 entrades)
+- `docs/REGISTRE_CANVIS.csv` SHA-256 `96e0cd6bc0b6d944774062912d897f444a8c3f9ba8d8df1888c5416fca88ccfd` (20.295 entrades)
 - `PENDENTS.md` SHA-256 `923f2d5261bb7eb1e63464a375488a6bed135b23921c1175594acfe6bc0cd684`
 - `estat/dubtes_tancats.csv` SHA-256 `e008555e34a8de5f201564d6386a0e238e52e434227fd9cbc672872b9c366215`
 
@@ -13,20 +13,20 @@ Entrades llegides:
 
 | Etiqueta | Files | C1 CEO | C2 fundador | C1 i C2 | C4 coherent i sense dubtes | C3 arxiu | **Acabades** |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| F (`1`) | 359 | 359 (100,0 %) | 357 (99,4 %) | 357 (99,4 %) | 359 (100,0 %) | 199 (55,4 %) | **199 (55,4 %)** |
+| F (`1`) | 359 | 359 (100,0 %) | 359 (100,0 %) | 359 (100,0 %) | 359 (100,0 %) | 195 (54,3 %) | **195 (54,3 %)** |
 | P (`0`) | 5.621 | 5.604 (99,7 %) | 5.586 (99,4 %) | 5.571 (99,1 %) | 5.619 (100,0 %) | 1.809 (32,2 %) | **1.807 (32,1 %)** |
 | NA | 32 | 32 (100,0 %) | 32 (100,0 %) | 32 (100,0 %) | 32 (100,0 %) | 22 (68,8 %) | **22 (68,8 %)** |
 | ND | 0 | 0 | 0 | 0 | 0 | 0 | **0** |
-| **Total** | 6.012 | 5.995 (99,7 %) | 5.975 (99,4 %) | 5.960 (99,1 %) | 6.010 (100,0 %) | 2.030 (33,8 %) | **2.028 (33,7 %)** |
+| **Total** | 6.012 | 5.995 (99,7 %) | 5.977 (99,4 %) | 5.962 (99,2 %) | 6.010 (100,0 %) | 2.026 (33,7 %) | **2.024 (33,7 %)** |
 
 ## Embut
 
 | Pas | Files |
 |---|---:|
 | Panell | 6.012 |
-| Amb evidència de CEO i de fundador (C1 i C2) | 5.960 (99,1 %) |
-| … i coherents, sense dubtes oberts (C4) | 5.958 (99,1 %) |
-| … i arxivades a Wayback amb la cita verificada (C3): **acabades** | 2.028 (33,7 %) |
+| Amb evidència de CEO i de fundador (C1 i C2) | 5.962 (99,2 %) |
+| … i coherents, sense dubtes oberts (C4) | 5.960 (99,1 %) |
+| … i arxivades a Wayback amb la cita verificada (C3): **acabades** | 2.024 (33,7 %) |
 
 ## Què falta, per condició
 
@@ -35,10 +35,10 @@ Una fila pot tenir més d'una mancança.
 | Mancança | F | P | NA | ND | Total |
 |---|---:|---:|---:|---:|---:|
 | `falta_ceo` | 0 | 17 | 0 | 0 | 17 |
-| `falta_fundador` | 2 | 35 | 0 | 0 | 37 |
+| `falta_fundador` | 0 | 35 | 0 | 0 | 35 |
 | `incoherent` | 0 | 2 | 0 | 0 | 2 |
 | `dubte_obert` | 0 | 0 | 0 | 0 | 0 |
-| `falta_arxiu` | 160 | 3.812 | 10 | 0 | 3.982 |
+| `falta_arxiu` | 164 | 3.812 | 10 | 0 | 3.986 |
 
 ## Detall de C1 (CEO) i C2 (fundador)
 
@@ -55,14 +55,12 @@ Una fila pot tenir més d'una mancança.
 | `ok_prova_a` | 1.851 |
 | `ok_prova_d` | 805 |
 | `ok_prova_e` | 663 |
-| `ok_registre` | 350 |
+| `ok_registre` | 359 |
 | `ok_prova_c` | 112 |
 | `prova_incompleta` | 35 |
 | `rsc_documentat` | 32 |
 | `ok_prova_b|b` | 25 |
-| `ok_columna_antiga` | 7 |
 | `ok_prova_d|d` | 6 |
-| `falta` | 2 |
 | `ok_prova_b|b|b|d|b` | 2 |
 | `ok_prova_d|b` | 1 |
 | `ok_prova_b|d` | 1 |
@@ -86,28 +84,27 @@ Decisió de Jordi del 24/11/2026 (opció b): un 0 només compta com a documentat
 
 | Valor de `c3_arxiu` | Files |
 |---|---:|
-| `falta_fundador` | 2.244 |
-| `ok` | 2.030 |
+| `falta_fundador` | 2.255 |
+| `ok` | 2.026 |
 | `falta_ceo+fundador` | 1.345 |
 | `falta_ceo` | 336 |
-| `sense_evidencia` | 52 |
-| `falta_fundador_columna_antiga` | 5 |
+| `sense_evidencia` | 50 |
 
 ## Segons l'estat de certificació antic (`sim_estat_certificacio`)
 
 | Estat antic | Files | C1 i C2 | Acabades |
 |---|---:|---:|---:|
-| `certificada` | 1.773 | 1.758 (99,2 %) | 198 (11,2 %) |
+| `certificada` | 1.773 | 1.758 (99,2 %) | 194 (10,9 %) |
 | `certificada_ceo_pendent` | 108 | 108 (100,0 %) | 56 (51,9 %) |
 | `no_certificada` | 241 | 241 (100,0 %) | 192 (79,7 %) |
-| `fora_mostra_auditoria` | 3.890 | 3.853 (99,0 %) | 1.582 (40,7 %) |
+| `fora_mostra_auditoria` | 3.890 | 3.855 (99,1 %) | 1.582 (40,7 %) |
 
 ## Per empresa (ISIN)
 
 | | Totes les files amb C1 i C2 | Totes les files acabades | Total |
 |---|---:|---:|---:|
-| Empreses amb almenys un any F | 90 | 35 | 91 |
-| Totes les empreses | 1.020 | 288 | 1.040 |
+| Empreses amb almenys un any F | 91 | 35 | 91 |
+| Totes les empreses | 1.021 | 288 | 1.040 |
 
 ## Incoherències del CSV (2 files)
 

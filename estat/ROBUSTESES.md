@@ -15,7 +15,7 @@ Mostra principal (`a_mostra_principal`=1): 5.967 files. 357 F (5.98 %).
 | `founderceo_rob_r25_p8` | 634 | 357 | 4976 | 634 | 0 | 6.69 % |
 | `founderceo_rob_sense_interval` | 52 | 349 | 5566 | 52 | 0 | 5.90 % |
 | `founderceo_rob_conflicte_fonts` | 7 | 364 | 5603 | 0 | 0 | 6.10 % |
-| `founderceo_rob_dues_fonts` | 21 | 337 | 5610 | 20 | 0 | 5.67 % |
+| `founderceo_rob_dues_fonts` | 11 | 347 | 5610 | 10 | 0 | 5.83 % |
 | `founderceo_rob_sense_gestio_externa` | 12 | 350 | 5609 | 0 | 8 | 5.87 % |
 | `founderceo_rob_sense_titol_funcional` | 11 | 353 | 5607 | 0 | 7 | 5.92 % |
 | `founderceo_rob_c_com_nd` | 117 | 351 | 5499 | 117 | 0 | 6.00 % |
