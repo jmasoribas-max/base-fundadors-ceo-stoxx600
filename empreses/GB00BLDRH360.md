@@ -61,3 +61,7 @@ Entitat rellevant: OneSavings Bank (negoci de la Kent Reliance Building Society,
 
 - **L22-GB00BLDRH360-F01** · fundador · 2022 · [V] · `b`. «The Kent and Canterbury Building Society was established in 1847 as a traditional building society and grew through a series of mergers with the Chatham Reliance (established 1898), Dover District (established 1861) and Herne Bay (established 1888) to form the Kent Reliance Building Society.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/67068436.pdf).
 - **L22-GB00BLDRH360-F02** · fundador · 2022 · [V] · `b`. «GOLDING, Andrew John Correspondence address Osb House, Quayside, Chatham Maritime, Chatham, United Kingdom, ME4 4QZ Role Resigned Director Date of birth January 1969» [Font original](https://find-and-update.company-information.service.gov.uk/company/11976839/officers).
+
+## Lot 34 · revisio_empreses_fase1
+
+- **L34-GB00BLDRH360-X01** · context · 2022 · [V] · `context`. «The Group is authorised by the PRA, part of the Bank of England, and regulated by the FCA and the PRA and began trading as a bank on 1 February 2011 when the trade and assets of Kent Reliance Building Society were transferred to the Company.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/67068436.pdf).

@@ -76,3 +76,8 @@ Entitat rellevant: Jerónimo Martins (botiga del Chiado, Lisboa, 1792), avui Jer
 - **L18-PTJMT0AE0001-F01** · [V] · `b`. «In 1792, a young Galician with a strong entrepreneurial spirit opened a modest store in Chiado. More than 230 years later, his name lives on through a food specialist with a presence in six countries across three continents.» [Font original](https://www.jeronimomartins.com/en/about-us/who-we-are/our-history/).
 - **L18-PTJMT0AE0001-F02** · [V] · `context`. «In 1989, the opening of Jerónimo Martins to the capital markets would pave the way for a remarkable growth in the following decades.» [Font original](https://www.jeronimomartins.com/en/investors/30-years-stock-exchange/).
 - **L18-PTJMT0AE0001-F03** · [V] · `a`. «It was in the Chiado of the 18th century that the history of Jerónimo Martins and of Bertrand first crossed paths. In 1732, the French bookseller Pedro Faure opened a bookshop in Rua Direita do Loreto. Sixty years later, it was Jerónimo Martins’ turn to open his small store.» [Font original](https://www.jeronimomartins.com/en/230-years-of-history/).
+
+## Lot 34 · revisio_empreses_fase1
+
+- **L34-PTJMT0AE0001-X01** · context · 2016-2024 · [V] · `context`. «Chief Executive Officer since April 2010» [Font original](https://reports.jeronimomartins.com/annual-report/2024/_assets/downloads/entire-jeronimomartins-ar24.pdf?h=-sb8wExq).
+- **L34-PTJMT0AE0001-F01** · fundador · 2016-2025 · [V] · `b`. «Pedro Soares dos Santos Born on 7 March 1960 Chairman of the Board of Directors and Chief Executive Officer» [Font original](https://reports.jeronimomartins.com/annual-report/2024/_assets/downloads/entire-jeronimomartins-ar24.pdf?h=-sb8wExq).

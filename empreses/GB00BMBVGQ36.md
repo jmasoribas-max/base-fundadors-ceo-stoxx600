@@ -85,3 +85,8 @@ Entitat rellevant: Chrysaor (Chrysaor Holdings Limited, 2007), adquirent comptab
 ## Lot 23 · pas3b_cerca
 
 - **L23-GB00BMBVGQ36-R01** · revisio_font · 2022-2023 · [V] · `context`. «2014 Harbour Energy was founded by private equity firm EIG Global Energy Partners with a goal to build a new global, independent oil and gas company by acquisition.» [Font original](https://www.harbourenergy.com/who-we-are/our-history/).
+
+## Lot 34 · revisio_empreses_fase1
+
+- **L34-GB00BMBVGQ36-C01** · ceo · 2023 · [V] · `R1`. «Linda Z Cook, Chief Executive Officer» [Font original](https://www.harbourenergy.com/news-and-media/announcements-and-latest-news/harbour-energy-full-year-results-2023/).
+- **L34-GB00BMBVGQ36-F01** · fundador · 2022-2023 · [V] · `d`. «Since 2017, Linda has also served as the Non-Executive Chairman of Chrysaor Holdings Limited.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000016286.pdf).
