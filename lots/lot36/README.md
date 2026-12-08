@@ -47,7 +47,7 @@ A més, el segon lector ha identificat cinc hereus entre les parelles pendents (
 
 | Cas | Files | Control | Transformació | Recomanació |
 |---|---|---|---|---|
-| **Naouri, Casino** | 2016, 2017 i 2019 | Majoria dels vots. L'emissor: «il fonde la société Euris, laquelle devient l'actionnaire de contrôle de Rallye à partir de 1991 puis de Casino en 1998» | Només premsa (Le Temps), en termes genèrics | **Compleix la presa de control i el càrrec.** Abans de decidir, buscar una cita millor de la transformació. Si es troba, 1 (FT tipus c) |
+| **Naouri, Casino** | 2016, 2017 i 2019 | Majoria dels vots. L'emissor: «il fonde la société Euris, laquelle devient l'actionnaire de contrôle de Rallye à partir de 1991 puis de Casino en 1998». President-director general del 2005 al 2024 | Cerca específica (`cerca_naouri_casino.md`). Emissor, missatge del president del 2005: «Le profil du Groupe en sera modifié en profondeur». Llibre de referència (font B): «Naouri also set in place a new expansion drive for Casino», amb les compres de Franprix i Leader Price | **1 (FT tipus c)**, amb dues reserves: bona part de l'expansió es va fer quan era accionista de control i president del consell, abans de ser-ne el primer executiu; i els documents del 2016-2019 no li atribueixen els canvis pel nom |
 | **Leitner, Andritz** | 2016-2021 | 31,5 %, primer accionista individual. Hi va entrar el 1999 amb un 25 %, en una compra amb fons | Fonts de l'emissor: l'estratègia d'adquisicions (unes 80) se li atribueix | **1 (FT tipus c)**, amb la nota que és una compra per la direcció i que ja n'era CEO des del 1994. És tan sòlid com Moncler o ACS |
 | **Greidinger, Cineworld** | 2018-2019 | 28 % d'un fideïcomís familiar, rebut quan Cineworld va comprar el negoci de la família el 2014 | Cap font la hi atribueix | **0.** És la família de la part comprada (Q1), no hi ha transformació atribuïda |
 | **Lindquist, NIBE** | 2016-2025 | 8 % dels vots; no és el primer accionista. Compra col·lectiva de 18 empleats el 1989 | Premsa, compartida amb els altres inversors | **0.** No pren el control. Els dos lectors no coincideixen (un diu candidat, l'altre directiu) |
@@ -85,4 +85,5 @@ Una incoherència a resoldre: a l'etapa 2, Sawiris (OCI 2016) surt com a hereu s
 | `etapa1_cribratge_propietat.csv` | 1.777 parelles: resposta final, participació, titular, cita, enllaç i qui l'ha llegit |
 | `etapa2_veredictes.csv` | 85 parelles: veredicte, nivell de control i les cites de cada punt |
 | `etapa3_validacio_a_cegues.csv` | Els 100 negatius, amb la resposta dels dos lectors |
+| `cerca_naouri_casino.md` | Cerca específica de la transformació de Casino atribuïda a Naouri |
 | `instruccions_etapa1.md`, `instruccions_etapa1b.md`, `instruccions_etapa2.md` | Les instruccions que han rebut els lectors |
