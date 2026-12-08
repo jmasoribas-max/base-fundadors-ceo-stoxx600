@@ -280,6 +280,17 @@ Paraules de Jordi a la sessió de Claude del 7/12/2026: «d'acord amb les tres r
 - **Heineken Holding i Dino Polska:** es mantenen sense CEO (R-SC). L'emissor descriu una direcció conjunta sense primer executiu, i no es llegeix com a co-CEO.
 - **Evraz 2018-2020: es manté a 1** (confirmat per Jordi el 7/12/2026, després de fusionar el PR #67). La proposta de passar-lo a 0 partia que l'emissor donava una prova d completa, i no és així: Frolov entra el 1994 i la fundació és del 1992, dos anys, i la prova d en demana tres o més. Tampoc no tanquen la a ni la b. Sense una prova A completa, la P6 manté l'1 per `si_font_B`, amb la robustesa com a ND.
 
+## Decisions de Jordi del 8/12/2026
+
+Paraules de Jordi a la sessió de Claude del 8/12/2026: «d'acord amb totes les recomanacions», sobre les decisions del lot 34 (`lots/lot34_fase3_README.md`). Aplicat al lot de correcció 10.
+
+- **1&1 Drillisch 2018:** de 0 a 1 (Ralph Dommermuth), amb `dubte_D1`. L'emissor descriu l'operació del 2017 com una «reverse acquisition» i United Internet té el 73,29 %. Per la J1, la part on era el CEO és 1&1, que ve de la societat que ell va fundar. És el raonament d'EssilorLuxottica. Lectura alternativa: 0 per la forma jurídica (Q1).
+- **Wise 2023:** el CEO a 31/10/2023 és Kristo Käärmann, i la fila passa a 1. Feia un permís sabàtic pagat de setembre a desembre del 2023 i Harsh Sinha el substituïa «in the interim» (Q13). Marca `ceo_de_baixa_substitut` i robustesa amb el substitut (0).
+- **Stadler Rail 2020 i Moncler 2016-2025:** de 0 a 1 per fundador transformador (Q7, tipus c), amb `ft`, `tipus_ft` i 0 a `founderceo_rob_sense_ft`. Peter Spuhler compra Stadler el 1989, n'és Group CEO del 1989 al 2018 i en té el 42,3 %. Remo Ruffini «rileva Moncler nel 2003», n'és el primer accionista (26,75 %) i l'emissor li atribueix el reposicionament de la marca. En cap dels dos casos l'emissor els anomena fundadors.
+- **Hereu que transforma l'empresa (criteri nou).** Un hereu que rep el control per successió i transforma l'empresa **no** és fundador transformador: la Q7 s'aplica a qui pren el control d'una empresa des de fora. Bolloré 2016-2018 (Vincent Bolloré) i OCI 2016 (Nassef Sawiris) es mantenen a 0, amb la marca `hereu_transformador` i la robustesa `founderceo_rob_hereu_transformador_com_1`.
+- **Dos consellers amb el càrrec legal (precisió de la regla única de la Q8b).** Si l'emissor designa un primer executiu, el CEO és aquesta persona, encara que un altre conseller tingui el mateix càrrec legal (consejero delegado, amministratore delegato) o un títol de CEO. Bankia 2016 (José Sevilla sol), Moncler 2019-2024 (Ruffini sol), Lottomatica 2025 (Angelozzi sol) i Viscofan 2016-2018 i 2020 (Ampuero, president executiu, amb `ceo_president_exec`). Marca `ceo_lectura_alternativa`; l'etiqueta no canvia en cap cas.
+- **Aedifica 2019-2025 i Lundin Petroleum 2016-2020:** es mantenen a 0. Aedifica porta la marca `e_matriu_personal`.
+
 ## Metodologia vigent
 
 La metodologia vigent per a aquest treball és només la del repositori: aquestes instruccions (`AGENTS.md` / `CLAUDE.md`, amb el mateix contingut normatiu) i els documents del repositori als quals remeten. El text complet vigent és `docs/METODOLOGIA_3_Articles_v0.10.10.md` (SHA-256 `61112829dce1cbcebafc5ebcf9e04eb738566934369931cec597aeac2e14ec07`), afegit al repositori el 23/11/2026; `docs/METODOLOGIA.md` n'és la porta d'entrada. No la busquis a Google Drive, Gmail, Slack ni cap altra font. Si hi trobes versions antigues de la metodologia (per exemple, al Drive), no s'apliquen.
@@ -309,3 +320,5 @@ Actualitzat el 7/12/2026 per Claude (lot de correcció 8), perquè Jordi el revi
 Actualitzat el 7/12/2026 per Claude (lot de correcció 9), perquè Jordi el revisi i el fusioni: decisions de Jordi del 7/12/2026 sobre el lot 33 (Howden, Heineken Holding i Dino Polska; Evraz, pendent).
 
 Actualitzat el 7/12/2026 per Claude (lot 34, fase 1), perquè Jordi el revisi i el fusioni: Evraz es manté a 1 (confirmació de Jordi del 7/12/2026).
+
+Actualitzat el 8/12/2026 per Claude (lot de correcció 10), perquè Jordi el revisi i el fusioni: decisions de Jordi del 8/12/2026 sobre el lot 34 (1&1 Drillisch, Wise, Stadler, Moncler, hereu transformador, dos consellers amb el càrrec legal).

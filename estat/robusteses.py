@@ -27,6 +27,11 @@ Cada columna copia FounderCEO, llevat de les files que tenen el tret que tracta.
 - founderceo_rob_c_com_nd: recalcul de la columna existent amb la dependència de la prova c de `c2_depen`.
 - founderceo_rob_0_documentat (opció b del 24/11/2026 i A.4): les files P sense la prova completa per parts,
   com a ND.
+- founderceo_rob_hereu_transformador_com_1 (decisió de Jordi del 8/12/2026): les files amb la marca
+  `hereu_transformador` (un hereu que rep el control per successió i transforma l'empresa; a l'anàlisi
+  principal no és fundador transformador i val 0) passen a 1.
+- founderceo_rob_substitut_per_baixa (Q13): les files amb la marca `ceo_de_baixa_substitut` (el CEO és de baixa
+  i hi ha un substitut formal en funcions) prenen el valor del substitut, que és l'altre (1 ↔ 0).
 - founderceo_rob_llista_predecessora_nd (decisió de Jordi del 25/11/2026): les files P tancades només amb
   la llista de fundadors d'una predecessora, com a ND (la llista pot no cobrir totes les parts d'una fusió).
 
@@ -56,7 +61,7 @@ COLS = ["founderceo_rob_regla25_nd", "founderceo_rob_r25_p1p2", "founderceo_rob_
         "founderceo_rob_r25_p6", "founderceo_rob_r25_p7", "founderceo_rob_r25_p8", "founderceo_rob_sense_interval",
         "founderceo_rob_conflicte_fonts", "founderceo_rob_dues_fonts", "founderceo_rob_sense_gestio_externa",
         "founderceo_rob_sense_titol_funcional", "founderceo_rob_c_com_nd", "founderceo_rob_llista_predecessora_nd",
-        "founderceo_rob_0_documentat"]
+        "founderceo_rob_0_documentat", "founderceo_rob_hereu_transformador_com_1", "founderceo_rob_substitut_per_baixa"]
 
 
 def main() -> int:
@@ -137,6 +142,9 @@ def main() -> int:
         val["founderceo_rob_llista_predecessora_nd"] = nd_si(es_p_parts and "llista_predecessora" in dep)
         # Opció b (24/11/2026): un 0 sense totes les parts de la prova no és un 0 documentat (A.4)
         val["founderceo_rob_0_documentat"] = nd_si(fc == "0" and not es_p_parts)
+        # Decisions del 8/12/2026: hereu que transforma l'empresa (0 → 1) i CEO de baixa amb substitut formal (Q13)
+        val["founderceo_rob_hereu_transformador_com_1"] = "1" if ("hereu_transformador" in m and fc == "0") else fc
+        val["founderceo_rob_substitut_per_baixa"] = alt if "ceo_de_baixa_substitut" in m else fc
 
         out.append({"isin": r["isin"], "any": r["any"], "FounderCEO": fc,
                     "a_mostra_principal": r.get("a_mostra_principal", ""), **val})
@@ -164,7 +172,9 @@ def main() -> int:
         pct = f"{100 * F / (F + P):.2f} %" if F + P else "—"
         L.append(f"| `{c}` | {canvien} | {F} | {P} | {cnt.get(ND, 0)} | {altres} | {pct} |")
     L += ["", "`founderceo_rob_llista_predecessora_nd` i la cerca d'una segona font per a les files F amb una sola "
-          "font: decisió de Jordi del 25/11/2026."]
+          "font: decisió de Jordi del 25/11/2026.",
+          "", "`founderceo_rob_hereu_transformador_com_1` i `founderceo_rob_substitut_per_baixa`: decisions de Jordi del 8/12/2026 "
+          "(lot de correcció 10)."]
     INFORME.write_text("\n".join(L) + "\n", encoding="utf-8")
     print(f"Escrit {SORTIDA.relative_to(ROOT)} ({len(out)} files) i {INFORME.relative_to(ROOT)}.")
     return 0
