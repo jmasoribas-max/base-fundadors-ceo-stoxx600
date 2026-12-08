@@ -75,3 +75,12 @@ Entitat rellevant: GlaxoSmithKline plc (fusio de Glaxo Wellcome plc i SmithKline
 ## Lot 34 · revisio_empreses_fase2
 
 - **L34-GB00BN7SWP63-C01** · ceo · 2022 · [NV] · `R1`. «Dame Emma Walmsley Skills and experience Chief Executive Officer Prior to her appointment as GSK’s CEO, Emma was the CEO of GSK Consumer Healthcare» [Font original](https://gsk.com/media/ryjnw2s3/annual-report-2022.pdf).
+
+## Lot 34 · revisio_empreses_fase3
+
+- **L34-GB00BN7SWP63-C02** · ceo · 2023 · [V] · `R1`. «Emma Walmsley, Chief Executive Officer, GSK:» [Font original](https://data.fca.org.uk/artefacts/NSM/RNS/4954804.html).
+- **L34-GB00BN7SWP63-C03** · ceo · 2024 · [V] · `R1`. «Emma Walmsley, Chief Executive Officer, GSK:» [Font original](https://data.fca.org.uk/artefacts/NSM/RNS/5408657.html).
+- **L34-GB00BN7SWP63-C04** · ceo · 2025 · [V] · `R1`. «Emma Walmsley, Chief Executive Officer, GSK:» [Font original](https://data.fca.org.uk/artefacts/NSM/RNS/5879382.html).
+- **L34-GB00BN7SWP63-X01** · context · 2025 · [V] · `context`. «He will assume full responsibilities as CEO and join the Board on 1 st January 2026.» [Font original](https://data.fca.org.uk/artefacts/NSM/RNS/5838586.html).
+- **L34-GB00BN7SWP63-F01** · fundador · 2022-2025 · [V] · `d`. «Emma joined GSK in 2010 from L’Oreal, having worked for 17 years in a variety of roles in Paris, London, New York and Shanghai.» [Font original](https://gsk.com/media/ryjnw2s3/annual-report-2022.pdf).
+- **L34-GB00BN7SWP63-F02** · fundador · 2022-2025 · [V] · `d`. «Emma joined GSK in 2010 from L’Oreal, having worked for 17 years in a variety of roles in Paris, London, New York and Shanghai.» [Font original](https://gsk.com/media/ryjnw2s3/annual-report-2022.pdf).

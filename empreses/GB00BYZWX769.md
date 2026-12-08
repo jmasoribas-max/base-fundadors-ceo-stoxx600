@@ -56,3 +56,11 @@ Entitat rellevant: Croda (Rawcliffe Bridge, Yorkshire, 1925); Croda Internationa
 - **L18-GB00BYZWX769-F02** · [V] · `a`. «Our business was founded in 1925 by an entrepreneur, Mr Crowe, and a chemist, Mr Dawe. Our name is taken from their surnames.» [Font original](https://www.croda.com/en-gb/about-us/our-heritage).
 - **L18-GB00BYZWX769-F03** · [V] · `a`. «Croda was founded in 1925 by Mr Crowe and Mr Dawe at a disused waterworks in Yorkshire, UK. They combined the first letters of their surnames to create our name.» [Font original](https://www.croda.com/en-gb/about-us/our-heritage/our-centenary).
 - **L18-GB00BYZWX769-F04** · [V] · `a`. «Founded by Mr Crowe and Mr Dawe at Rawcliffe Bridge, England to make lanolin, a unique wax obtained from refining sheep’s wool. ‘Croda’ comes from combining of the first few letters of our founders’ surnames.» [Font original](https://www.croda.com/en-gb/about-us/our-heritage/our-timeline).
+
+## Lot 34 · revisio_empreses_fase3
+
+- **L34-GB00BYZWX769-C01** · ceo · 2016 · [V] · `R1`. «Steve Foots Group Chief Executive» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/129749359.pdf).
+- **L34-GB00BYZWX769-C02** · ceo · 2017 · [V] · `R1`. «Steve Foots Group Chief Executive» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/165887476.pdf).
+- **L34-GB00BYZWX769-C03** · ceo · 2018 · [V] · `R1`. «Steve Foots Group Chief Executive» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/214948201.pdf).
+- **L34-GB00BYZWX769-F01** · fundador · 2016-2018 · [V] · `b`. «Company type Public limited Company Incorporated on 22 May 1925» [Font original](https://find-and-update.company-information.service.gov.uk/company/00206132).
+- **L34-GB00BYZWX769-F02** · fundador · 2016-2018 · [V] · `b`. «FOOTS, Stephen Edward Correspondence address Cowick Hall, Snaith, Goole, East Yorkshire, DN14 9AA Role Active Director Date of birth September 1968» [Font original](https://find-and-update.company-information.service.gov.uk/company/00206132/officers).

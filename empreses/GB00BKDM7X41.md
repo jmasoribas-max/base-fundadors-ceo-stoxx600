@@ -64,3 +64,7 @@ Entitat rellevant: BBA (obrador de corretges industrials fundat a Escocia el 187
 ## Lot 22 · pas3_cerca
 
 - **L22-GB00BKDM7X41-F01** · fundador · 2020 · [V] · `b`. «JOHNSTONE, Mark Robin Correspondence address 105 Wigmore Street, London, W1U 1QY Role Resigned Director Date of birth September 1968» [Font original](https://find-and-update.company-information.service.gov.uk/company/00053688/officers).
+
+## Lot 34 · revisio_empreses_fase3
+
+- **L34-GB00BKDM7X41-C01** · ceo · 2020 · [V] · `R1`. «Mark Johnstone, Signature Aviation Group Chief Executive, commented:» [Font original](https://data.fca.org.uk/artefacts/NSM/RNS/3896073.html).
