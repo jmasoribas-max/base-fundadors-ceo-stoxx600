@@ -80,3 +80,8 @@ Entitat rellevant: Man Group (negoci de corretatge i boteria de sucre de James M
 - **L30-JE00BJ1DLW90-C01** · ceo · 2020 · [V] · `R1`. «Luke Ellis, Chief Executive Officer of Man Group, said: "Last year was an exceptionally difficult time for much of the world, with COVID-19 fundamentally changing our day-to-day lives» [Font original](https://www.investegate.co.uk/announcement/rns/man-group--emg/final-results/6490370).
 - **L30-JE00BJ1DLW90-C02** · ceo · 2022 · [V] · `R1`. «Luke Ellis, Chief Executive Officer of Man Group, said: “The first half of 2022 was yet another strong period for Man Group.» [Font original](https://www.man.com/news-centre/half-year-results-for-the-six-months-ended-30-june-2022).
 - **L30-JE00BJ1DLW90-C03** · ceo · 2022 · [V] · `R1`. «Luke Ellis, Chief Executive Officer of Man Group, said: "2022 was another strong period of growth for Man Group, demonstrating the ability of our talent and technology to deliver for our clients» [Font original](https://www.man.com/news-centre/results-for-the-financial-year-ended-31-december-2022).
+
+## Lot 34 · revisio_empreses_fase1
+
+- **L34-JE00BJ1DLW90-C01** · ceo · 2021 · [V] · `R1`. «Luke Ellis, Chief Executive Officer of Man Group, said:» [Font original](https://www.man.com/news-centre/results-for-the-financial-year-ended-31-december-2021).
+- **L34-JE00BJ1DLW90-X01** · context · 2019 · [V] · `context`. «When I became CEO in 2016, we faced structural challenges, including the transition away from legacy guaranteed products.» [Font original](https://www.investegate.co.uk/announcement/rns/man-group--emg/final-results/6490370).

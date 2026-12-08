@@ -88,3 +88,9 @@ Entitat rellevant: ConvaTec (negoci creat el 1978 com a divisio d E.R. Squibb & 
 - **L23-GB00BD3VFW73-F02** · fundador · 2018 · [V] · `d`. «Rick Anderson Non-Executive Director, 57 Date of appointment October 2016 Skills and experience Rick was previously Group Chairman of Johnson & Johnson and Worldwide Franchise Chairman of Cordis Corporation.» [Font original](https://www.convatecgroup.com/globalassets/global-assets/pdf/convatec_ar17_interactive.pdf).
 - **L23-GB00BD3VFW73-F03** · fundador · 2019-2024 · [V] · `b`. «Total number of appointments 2 Date of birth February 1965 CONVATEC GROUP PLC (10361298)» [Font original](https://find-and-update.company-information.service.gov.uk/officers/O7roRNOzd_G697R_BWlm2U3dd0U/appointments).
 - **L23-GB00BD3VFW73-F04** · fundador · 2025 · [V] · `b`. «Total number of appointments 4 Date of birth May 1964 CONVATEC GROUP PLC (10361298)» [Font original](https://find-and-update.company-information.service.gov.uk/officers/Yz-Jspr4so3Egd5R06yKHKL4twM/appointments).
+
+## Lot 34 · revisio_empreses_fase1
+
+- **L34-GB00BD3VFW73-C01** · ceo · 2019 · [V] · `R1`. «Karim Bitar (from 30 September 2019)1 CEO single figure» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000021795/NI-000021795.pdf).
+- **L34-GB00BD3VFW73-C02** · ceo · 2022-2024 · [V] · `ceo_interval`. «Karim Bitar (from 30 September 2019)1 CEO single figure» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000021795/NI-000021795.pdf).
+- **L34-GB00BD3VFW73-C03** · ceo · 2022-2024 · [V] · `ceo_interval`. «Other adjusting items reduced by $3m to $13m and included payments made to Karim Bitar’s estate following his death in service (refer to page 115 of the Directors’ Remuneration Report for further details) and the settlement of a historic legal claim.» [Font original](https://www.convatecgroup.com/siteassets/investors/ec1372707_convatec-ar-2025_aw_interactive.pdf).

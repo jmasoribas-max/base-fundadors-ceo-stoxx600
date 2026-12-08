@@ -94,3 +94,8 @@ No consten pendències específiques d'aquesta empresa als fitxers d'origen d'aq
 - **L27-GB00BH4HKS39-C04** · 2023 · [V] · `evidencia_ceo` (`R2`). «Margherita Della Valle Group Chief» [Font original](https://filings.xbrl.org/213800TB53ELEUKM7Q61/2024-03-31/ESEF/GB/0/213800TB53ELEUKM7Q61-2024-03-31/reports/213800TB53ELEUKM7Q61-2024-03-31-T01.html).
 - **L27-GB00BH4HKS39-C05** · 2024 · [V] · `evidencia_ceo` (`R2`). «Margherita Della Valle Group Chief» [Font original](https://filings.xbrl.org/213800TB53ELEUKM7Q61/2025-03-31/ESEF/GB/0/213800TB53ELEUKM7Q61-2025-03-31/reports/213800TB53ELEUKM7Q61-2025-03-31-T01.html).
 - **L27-GB00BH4HKS39-C06** · 2025 · [V] · `evidencia_ceo` (`R2`). «Margherita Della Valle Group Chief» [Font original](https://filings.xbrl.org/213800TB53ELEUKM7Q61/2026-03-31/ESEF/GB/0/213800TB53ELEUKM7Q61-2026-03-31/reports/213800TB53ELEUKM7Q61-2026-03-31-T01.html).
+
+## Lot 34 · revisio_empreses_fase1
+
+- **L34-GB00BH4HKS39-X01** · context · 2023 · [V] · `context`. «Margherita became permanent Group Chief Executive on 27 April 2023.» [Font original](https://www.vodafone.com/~/media/Files/V/vodafone/corp/documents/performance/financial-results/2025/form-20-f-2025.pdf).
+- **L34-GB00BH4HKS39-F01** · fundador · 2016-2025 · [V] · `e`. «Raymond Brown and Calder Cunningham founded Racal as a two-man consulting firm in 1950.» [Font original](https://www.encyclopedia.com/books/politics-and-business-magazines/racal-electronics-plc).

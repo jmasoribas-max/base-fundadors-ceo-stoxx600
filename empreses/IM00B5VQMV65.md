@@ -110,3 +110,7 @@ No consten pendències específiques d'aquesta empresa als fitxers d'origen d'aq
 ## Lot 30 · revisio_cites_copia
 
 - **L30-IM00B5VQMV65-F01** · fundador · 2024 · [V] · `d`. «Gavin has over 25 years of experience across the global sports betting, gaming and lottery industries. His broad leadership experience has been built through previous roles within companies including Scientific Games Corporation, DraftKings Inc, SB Tech, Bally Technologies Inc, and Aristocrat Technologies.» [Font original](https://www.entaingroup.com/news-insights/latest-news/2024/appointment-of-chief-executive-officer/).
+
+## Lot 34 · revisio_empreses_fase1
+
+- **L34-IM00B5VQMV65-C01** · ceo · 2025 · [V] · `R1`. «Entain plc (LSE: ENT), the global sports betting and gaming group, announces that Stella David has been appointed as permanent Chief Executive Officer ("CEO"), effective immediately.» [Font original](https://data.fca.org.uk/artefacts/NSM/RNS/5632629.html).

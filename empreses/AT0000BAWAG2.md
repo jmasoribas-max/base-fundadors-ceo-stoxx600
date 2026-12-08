@@ -107,3 +107,7 @@ Entitat rellevant: Bank für Arbeit und Wirtschaft AG (Arbeiterbank, 1922), nego
 - **L27-AT0000BAWAG2-C02** · 2021 · [V] · `evidencia_ceo` (`R1`). «Februar 2022 Anas Abuzaakouk CEO» [Font original](https://filings.xbrl.org/529900S9YO2JHTIIDG38/2021-12-31/ESEF/AT/1/bawaggroup-2021-12-31-de/reports/bawaggroup-2021-12-31-de.xhtml).
 - **L27-AT0000BAWAG2-C03** · 2023 · [V] · `evidencia_ceo` (`R1`). «Februar 2024 Anas Abuzaakouk CEO» [Font original](https://filings.xbrl.org/529900S9YO2JHTIIDG38/2023-12-31/ESEF/AT/0/bawaggroupag-2023-12-31-de/reports/bawaggroupag-2023-12-31-de.xhtml).
 - **L27-AT0000BAWAG2-C04** · 2024 · [V] · `evidencia_ceo` (`R1`). «Februar 2025 Anas Abuzaakouk CEO» [Font original](https://filings.xbrl.org/529900S9YO2JHTIIDG38/2024-12-31/ESEF/AT/0/bawaggroupag-2024-12-31-0-de/reports/bawaggroupag-2024-12-31-0-de.xhtml).
+
+## Lot 34 · revisio_empreses_fase1
+
+- **L34-AT0000BAWAG2-F01** · fundador · 2020-2025 · [V] · `b`. «Anas ABUZAAKOUK Chairperson 1977 19.08.2017 31.03.2026» [Font original](https://www.bawaggroup.com/resource/blob/45634/55321dcfeea7a576db67ff8d513f837e/20230310-consolidated-annual-report-2022-bawag-group-data.pdf).

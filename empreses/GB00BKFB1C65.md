@@ -84,3 +84,7 @@ No consten pendències específiques d'aquesta empresa als fitxers d'origen d'aq
 
 - **L31-GB00BKFB1C65-C01** · ceo · 2024 · [V] · `R1`. «Approved by the Board of Directors and signed on their behalf by Andrea Rossi Group Chief Executive Officer 18 March 2025» [Font original](https://filings.xbrl.org/254900TWUJUQ44TQJY84/2024-12-31/ESEF/GB/0/254900TWUJUQ44TQJY84-2024-12-31/reports/254900TWUJUQ44TQJY84-2024-12-31-T01.html).
 - **L31-GB00BKFB1C65-F01** · fundador · 2022-2025 · [V] · `d`. «Andrea Rossi was appointed Group Chief Executive Officer in October 2022. He has more than 25 years of experience in financial services, in particular in the global asset management and insurance sectors. He was CEO of AXA Investment Managers and a member of the AXA Group Executive Committee for six years.» [Font original](https://filings.xbrl.org/254900TWUJUQ44TQJY84/2024-12-31/ESEF/GB/0/254900TWUJUQ44TQJY84-2024-12-31/reports/254900TWUJUQ44TQJY84-2024-12-31-T01.html).
+
+## Lot 34 · revisio_empreses_fase1
+
+- **L34-GB00BKFB1C65-C01** · ceo · 2022 · [V] · `ceo_interval`. «Andrea Rossi was appointed Group Chief Executive Officer in October 2022.» [Font original](https://www.mandg.com/~/media/Files/M/MandG-Plc/documents/investors/2024/mgplc-ara23-interactive-4-4-24.pdf).

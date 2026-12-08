@@ -58,3 +58,7 @@ Entitat rellevant: Przedsiębiorstwo Państwowe PGNiG (empresa estatal creada l 
 - **L31-PLPGNIG00014-X01** · context · 2019 · [V] · `context`. «Rozporządzenie Prezesa Rady Ministrów z dnia 30 września 1996 r. w sprawie przekształcenia państwowego przedsiębiorstwa użyteczności publicznej "Polskie Górnictwo Naftowe i Gazownictwo" z siedzibą w Warszawie w jednoosobową spółkę Skarbu Państwa.» [Font original](https://eli.gov.pl/eli/DU/1996/553/ogl).
 - **L31-PLPGNIG00014-F01** · fundador · 2019 · [V] · `e`. «The Company has been created through the commercialisation of a state-owned enterprise under the name of “Polskie Górnictwo Naftowe i Gazownictwo w Warszawie”.» [Font original](https://pap-mediaroom.pl/sites/default/files/attachments/201801/DOC.20180111.29381919.PGNiG_Report_2018_1_EN.pdf).
 - **L31-PLPGNIG00014-F02** · fundador · 2019 · [V] · `e`. «adopted by the Minister of State Treasury in the Deed of Transformation of a State-Owned Enterprise into a Joint-Stock Company, contained in a Notarial Deed of October 21st 1996 (Rep. A No. 18871/96).» [Font original](https://pap-mediaroom.pl/sites/default/files/attachments/201801/DOC.20180111.29381919.PGNiG_Report_2018_1_EN.pdf).
+
+## Lot 34 · revisio_empreses_fase1
+
+- **L34-PLPGNIG00014-C01** · ceo · 2019 · [V] · `R1`. «Composition of the Management Board as at December 31st 2019:  Piotr Woźniak − President of the Management Board» [Font original](https://pap-mediaroom.pl/sites/default/files/attachments/202003/DOC.20200312.35548430.EN_5_Directors_Report_PGNiG_Group_2019.pdf).

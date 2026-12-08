@@ -79,3 +79,8 @@ Fonts incorporades en aquesta revisió.
 ## Lot 23 · pas3b_cerca
 
 - **L23-DE000A2AADD2-F01** · fundador · 2017-2018 · [V] · `e`. «It all began in April 1898 with the founding of the Rheinisch-Westfälische Elektrizitätswerk as a public company in Essen, Germany.» [Font original](https://www.rwe.com/en/the-group/history/).
+
+## Lot 34 · revisio_empreses_fase1
+
+- **L34-DE000A2AADD2-F01** · fundador · 2017 · [V] · `e`. «Peter Terium Chairman of the Executive Board and Chief Executive Officer Born in 1963 in Nederweert, Netherlands, trained as a chartered accountant at Nederlands Institut voor Registeraccountants;» [Font original](https://www.rwe.com/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/hauptversammlung-2016-2017/hv-en/RWE-Annual-Report-2015.pdf).
+- **L34-DE000A2AADD2-F02** · fundador · 2018 · [V] · `e`. «Uwe Tigges Chief HR Officer and Labour Director Born in 1960 in Bochum; trained as a telecommunications technician and master electrical engineer, studied business administration;» [Font original](https://www.rwe.com/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/hauptversammlung-2016-2017/hv-en/RWE-Annual-Report-2015.pdf).

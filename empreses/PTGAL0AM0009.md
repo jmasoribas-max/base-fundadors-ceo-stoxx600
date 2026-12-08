@@ -74,3 +74,8 @@ No consten pendències específiques d'aquesta empresa als fitxers d'origen d'aq
 - **L17-PTGAL0AM0009-C02** · 2016 · [V] · `R1`. «Chairman: Carlos Gomes da Silva (CEO)» [Font original](https://www.galp.com/corp/Portals/0/Recursos/Investidores/SharedResources/Relatorios/EN/2016RA/Annual-Report-and-Accounts-2016-en.pdf).
 - **L17-PTGAL0AM0009-C03** · 2019 · [V] · `R1`. «Carlos Gomes da Silva (CEO, Vice-Chairman)» [Font original](https://www.galp.com/corp/Portals/0/Recursos/Investidores/SharedResources/Relatorios/EN/2019/Galp_PartII_GovernanceReport_2019_ENG.pdf).
 - **L17-PTGAL0AM0009-C04** · 2020 · [V] · `R1`. «Carlos Gomes da Silva (CEO)» [Font original](https://www.galp.com/corp/Portals/0/Recursos/Investidores/SharedResources/Relatorios/EN/2020/GalpRC20corporategovernancereport.pdf).
+
+## Lot 34 · revisio_empreses_fase1
+
+- **L34-PTGAL0AM0009-X01** · context · 2016-2025 · [V] · `context`. «Petrogal is formed following the merger of the four nationalised companies (SACOR, CIDLA, SONAP and PETROSUL).» [Font original](https://www.galp.com/corp/en/about-us/galp/our-roots).
+- **L34-PTGAL0AM0009-F01** · fundador · 2016-2022 · [V] · `e`. «Galp Energia, wholly owned by the Portuguese State, is incorporated to aggregate the business of Petrogal and GDP, and is the vehicle for restructuring the oil and natural gas sectors in Portugal.» [Font original](https://www.galp.com/corp/en/about-us/galp/our-roots).

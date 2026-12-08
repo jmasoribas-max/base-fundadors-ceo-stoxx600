@@ -90,3 +90,9 @@ Canvis aplicats a `dades/base_isin_any_v8r3.csv` amb l'OK de Jordi. Detall a `lo
 - **L22-GB00BKX5CN86-F02** · fundador · 2016 · [V] · `d`. «Mr. Buttress joined JUST EAT in March 2006 to launch its UK business. Mr. Buttress started his career with Coca-Cola Enterprises at the start of 1998.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/64921358.pdf).
 - **L22-GB00BKX5CN86-F03** · fundador · 2017-2018 · [V] · `d`. «Peter's most recent role was Chief Executive Officer of Moneysupermarket.com Group PLC, a position he held from February 2009 until he stepped down in May 2017.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/166149259.pdf).
 - **L22-GB00BKX5CN86-F04** · fundador · 2019 · [V] · `d`. «Appointed Chief Customer Officer of Just Eat in June 2018, joining the Group from easyJet PLC, where he held a number of senior roles including Chief Commercial Officer.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/215797710.pdf).
+
+## Lot 34 · revisio_empreses_fase1
+
+- **L34-GB00BKX5CN86-C01** · ceo · 2016 · [V] · `R1`. «In February, David Buttress, our then CEO, notified the Board that he was to step down from that role at the end of March to deal with urgent family matters.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/166149259.pdf).
+- **L34-GB00BKX5CN86-C02** · ceo · 2019 · [V] · `R2`. «The Directors and their respective roles are as follows: Mike Evans Independent Non-Executive Chair Peter Duffy Interim Chief Executive Officer Paul Harrison Chief Financial Officer» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/252790574.pdf).
+- **L34-GB00BKX5CN86-X01** · context · 2016 · [V] · `context`. «Since 2009, the original founders of JUST EAT have not been involved in its operations and, after 2011, have held no ownership interests in JUST EAT.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/64921358.pdf).

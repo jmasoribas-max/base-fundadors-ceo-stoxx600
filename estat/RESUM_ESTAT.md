@@ -5,7 +5,7 @@ Fitxer generat per `estat/estat_files.py`. No l'editis a mà. Definicions a [`es
 Entrades llegides:
 
 - `dades/base_isin_any_v8r3.csv` SHA-256 `cfa1200458a16d951a39eb45a02fea26e10ac6ff80a0665ca41ec62ef703d99d`
-- `docs/REGISTRE_CANVIS.csv` SHA-256 `c367e3e0a42bb484436a370c4bfe02ed1263f04206c13cb2a987f74738f0ca70` (20.303 entrades)
+- `docs/REGISTRE_CANVIS.csv` SHA-256 `6e310fb8a29fb3166c0acc5d206e1022b74a72b908aac8625b428a18e83751a4` (20.902 entrades)
 - `PENDENTS.md` SHA-256 `923f2d5261bb7eb1e63464a375488a6bed135b23921c1175594acfe6bc0cd684`
 - `estat/dubtes_tancats.csv` SHA-256 `e008555e34a8de5f201564d6386a0e238e52e434227fd9cbc672872b9c366215`
 
@@ -14,19 +14,19 @@ Entrades llegides:
 | Etiqueta | Files | C1 CEO | C2 fundador | C1 i C2 | C4 coherent i sense dubtes | C3 arxiu | **Acabades** |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | F (`1`) | 359 | 359 (100,0 %) | 359 (100,0 %) | 359 (100,0 %) | 359 (100,0 %) | 195 (54,3 %) | **195 (54,3 %)** |
-| P (`0`) | 5.621 | 5.604 (99,7 %) | 5.586 (99,4 %) | 5.571 (99,1 %) | 5.619 (100,0 %) | 1.809 (32,2 %) | **1.807 (32,1 %)** |
+| P (`0`) | 5.621 | 5.618 (99,9 %) | 5.587 (99,4 %) | 5.584 (99,3 %) | 5.619 (100,0 %) | 1.759 (31,3 %) | **1.757 (31,3 %)** |
 | NA | 32 | 32 (100,0 %) | 32 (100,0 %) | 32 (100,0 %) | 32 (100,0 %) | 22 (68,8 %) | **22 (68,8 %)** |
 | ND | 0 | 0 | 0 | 0 | 0 | 0 | **0** |
-| **Total** | 6.012 | 5.995 (99,7 %) | 5.977 (99,4 %) | 5.962 (99,2 %) | 6.010 (100,0 %) | 2.026 (33,7 %) | **2.024 (33,7 %)** |
+| **Total** | 6.012 | 6.009 (100,0 %) | 5.978 (99,4 %) | 5.975 (99,4 %) | 6.010 (100,0 %) | 1.976 (32,9 %) | **1.974 (32,8 %)** |
 
 ## Embut
 
 | Pas | Files |
 |---|---:|
 | Panell | 6.012 |
-| Amb evidència de CEO i de fundador (C1 i C2) | 5.962 (99,2 %) |
-| … i coherents, sense dubtes oberts (C4) | 5.960 (99,1 %) |
-| … i arxivades a Wayback amb la cita verificada (C3): **acabades** | 2.024 (33,7 %) |
+| Amb evidència de CEO i de fundador (C1 i C2) | 5.975 (99,4 %) |
+| … i coherents, sense dubtes oberts (C4) | 5.973 (99,4 %) |
+| … i arxivades a Wayback amb la cita verificada (C3): **acabades** | 1.974 (32,8 %) |
 
 ## Què falta, per condició
 
@@ -34,30 +34,29 @@ Una fila pot tenir més d'una mancança.
 
 | Mancança | F | P | NA | ND | Total |
 |---|---:|---:|---:|---:|---:|
-| `falta_ceo` | 0 | 17 | 0 | 0 | 17 |
-| `falta_fundador` | 0 | 35 | 0 | 0 | 35 |
+| `falta_ceo` | 0 | 3 | 0 | 0 | 3 |
+| `falta_fundador` | 0 | 34 | 0 | 0 | 34 |
 | `incoherent` | 0 | 2 | 0 | 0 | 2 |
 | `dubte_obert` | 0 | 0 | 0 | 0 | 0 |
-| `falta_arxiu` | 164 | 3.812 | 10 | 0 | 3.986 |
+| `falta_arxiu` | 164 | 3.862 | 10 | 0 | 4.036 |
 
 ## Detall de C1 (CEO) i C2 (fundador)
 
 | Valor de `c1_ceo` | Files |
 |---|---:|
-| `ok` | 5.963 |
+| `ok` | 5.977 |
 | `rsc_documentat` | 32 |
-| `co_ceo_parcial` | 9 |
-| `falta` | 8 |
+| `falta` | 3 |
 
 | Valor de `c2_fundador` | Files |
 |---|---:|
-| `ok_prova_b` | 2.120 |
-| `ok_prova_a` | 1.851 |
-| `ok_prova_d` | 805 |
-| `ok_prova_e` | 663 |
+| `ok_prova_b` | 2.137 |
+| `ok_prova_a` | 1.821 |
+| `ok_prova_d` | 865 |
+| `ok_prova_e` | 680 |
 | `ok_registre` | 359 |
-| `ok_prova_c` | 112 |
-| `prova_incompleta` | 35 |
+| `ok_prova_c` | 49 |
+| `prova_incompleta` | 34 |
 | `rsc_documentat` | 32 |
 | `ok_prova_b|b` | 25 |
 | `ok_prova_d|d` | 6 |
@@ -71,40 +70,40 @@ Decisió de Jordi del 24/11/2026 (opció b): un 0 només compta com a documentat
 
 | | Files P |
 |---|---:|
-| Amb alguna cita de fundador (criteri anterior al 24/11) | 5.563 (99,0 %) |
-| Amb una prova completa per parts (criteri vigent) | 5.586 (99,4 %) |
-| … prova a (per a tots els CEO de la fila o, amb co-CEO, per a algun) | 1.851 |
-| … prova e (per a tots els CEO de la fila o, amb co-CEO, per a algun) | 663 |
-| … prova b (per a tots els CEO de la fila o, amb co-CEO, per a algun) | 2.149 |
-| … prova d (per a tots els CEO de la fila o, amb co-CEO, per a algun) | 815 |
-| … prova c (per a tots els CEO de la fila o, amb co-CEO, per a algun) | 112 |
+| Amb alguna cita de fundador (criteri anterior al 24/11) | 5.597 (99,6 %) |
+| Amb una prova completa per parts (criteri vigent) | 5.587 (99,4 %) |
+| … prova a (per a tots els CEO de la fila o, amb co-CEO, per a algun) | 1.821 |
+| … prova e (per a tots els CEO de la fila o, amb co-CEO, per a algun) | 680 |
+| … prova b (per a tots els CEO de la fila o, amb co-CEO, per a algun) | 2.166 |
+| … prova d (per a tots els CEO de la fila o, amb co-CEO, per a algun) | 875 |
+| … prova c (per a tots els CEO de la fila o, amb co-CEO, per a algun) | 49 |
 | Cita que diu que el CEO és fundador (contradicció, a revisar) | 0 |
-| Amb alguna part però sense cap prova completa | 35 |
+| Amb alguna part però sense cap prova completa | 34 |
 | Sense cap part documentada | 0 |
 
 | Valor de `c3_arxiu` | Files |
 |---|---:|
-| `falta_fundador` | 2.255 |
-| `ok` | 2.026 |
-| `falta_ceo+fundador` | 1.345 |
-| `falta_ceo` | 336 |
-| `sense_evidencia` | 50 |
+| `falta_fundador` | 2.305 |
+| `ok` | 1.976 |
+| `falta_ceo+fundador` | 1.357 |
+| `falta_ceo` | 337 |
+| `sense_evidencia` | 37 |
 
 ## Segons l'estat de certificació antic (`sim_estat_certificacio`)
 
 | Estat antic | Files | C1 i C2 | Acabades |
 |---|---:|---:|---:|
-| `certificada` | 1.773 | 1.758 (99,2 %) | 194 (10,9 %) |
-| `certificada_ceo_pendent` | 108 | 108 (100,0 %) | 56 (51,9 %) |
-| `no_certificada` | 241 | 241 (100,0 %) | 192 (79,7 %) |
-| `fora_mostra_auditoria` | 3.890 | 3.855 (99,1 %) | 1.582 (40,7 %) |
+| `certificada` | 1.773 | 1.760 (99,3 %) | 193 (10,9 %) |
+| `certificada_ceo_pendent` | 108 | 108 (100,0 %) | 55 (50,9 %) |
+| `no_certificada` | 241 | 241 (100,0 %) | 177 (73,4 %) |
+| `fora_mostra_auditoria` | 3.890 | 3.866 (99,4 %) | 1.549 (39,8 %) |
 
 ## Per empresa (ISIN)
 
 | | Totes les files amb C1 i C2 | Totes les files acabades | Total |
 |---|---:|---:|---:|
 | Empreses amb almenys un any F | 91 | 35 | 91 |
-| Totes les empreses | 1.021 | 288 | 1.040 |
+| Totes les empreses | 1.027 | 282 | 1.040 |
 
 ## Incoherències del CSV (2 files)
 
@@ -115,5 +114,5 @@ Decisió de Jordi del 24/11/2026 (opció b): un 0 només compta com a documentat
 
 ## Avisos (no bloquegen)
 
-- `carrec_no_detectat_a_la_cita`: 99 files
-- `prova_C2_diferent_de_regles`: 3196 files
+- `carrec_no_detectat_a_la_cita`: 101 files
+- `prova_C2_diferent_de_regles`: 3176 files

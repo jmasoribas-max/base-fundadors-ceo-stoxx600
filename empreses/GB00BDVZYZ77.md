@@ -117,3 +117,7 @@ Entitat rellevant: Royal Mail (servei postal de la Corona des de 1516; servei po
 - **L33-GB00BDVZYZ77-X03** · context · 2022 · [V] · `context`. «Executive Management includes the Group CFO, the Group Company Secretary, the CEO Royal Mail and the CEO GLS. This cohort aligns with the FCA’s Listing Rules definition of Executive Management.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000077446/NI-000077446.pdf).
 - **L33-GB00BDVZYZ77-X04** · context · 2022 · [V] · `context`. «Responsible for the executive leadership and day-to-day management of Royal Mail.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000077446/NI-000077446.pdf).
 - **L33-GB00BDVZYZ77-X05** · context · 2022 · [V] · `context`. «Responsible for the executive leadership and day-to-day management of GLS.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000077446/NI-000077446.pdf).
+
+## Lot 34 · revisio_empreses_fase1
+
+- **L34-GB00BDVZYZ77-X01** · context · 2018-2019 · [V] · `context`. «A founding member of German Parcel in 1989, which Royal Mail acquired in 1999, Rico has been a Royal Mail Group executive and CEO of GLS for almost 20 years.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/225698683.pdf).
