@@ -1,0 +1,579 @@
+<!doctype html><html lang="ca"><head><meta charset="utf-8"><title>Article 1: disseny i dades</title><style>
+  @page { size: A4; margin: 17mm 16mm 18mm 16mm; }
+  :root { --ink:#1b1f24; --muted:#5a6470; --line:#d5dae0; --soft:#f3f5f7; --accent:#1f4e79; --accent-soft:#e8eff6; --warn:#8a5a00; --warn-soft:#fbf3e0; --ok:#1e6b3a; --ok-soft:#e7f3ea; }
+  * { box-sizing: border-box; }
+  body { font-family: Inter, "DejaVu Sans", sans-serif; font-size: 9.6pt; line-height: 1.42; color: var(--ink); margin: 0; }
+  h1 { font-size: 21pt; line-height: 1.15; margin: 0 0 4pt; letter-spacing: -0.01em; }
+  h2 { font-size: 13.5pt; margin: 20pt 0 6pt; padding-bottom: 3pt; border-bottom: 1.5pt solid var(--accent); color: var(--accent); break-after: avoid; }
+  h3 { font-size: 10.8pt; margin: 12pt 0 4pt; break-after: avoid; }
+  h4 { font-size: 9.6pt; margin: 9pt 0 2pt; break-after: avoid; }
+  p { margin: 0 0 6pt; }
+  ul, ol { margin: 0 0 6pt; padding-left: 15pt; }
+  li { margin-bottom: 2.2pt; }
+  .sub { font-size: 11pt; color: var(--muted); margin-bottom: 10pt; }
+  .meta { font-size: 8.4pt; color: var(--muted); border-top: 0.6pt solid var(--line); padding-top: 5pt; margin-bottom: 12pt; }
+  table { width: 100%; border-collapse: collapse; margin: 4pt 0 9pt; font-size: 8.7pt; }
+  th { text-align: left; font-weight: 600; border-bottom: 1pt solid var(--ink); padding: 3pt 5pt 3pt 0; vertical-align: bottom; }
+  td { border-bottom: 0.5pt solid var(--line); padding: 3pt 5pt 3pt 0; vertical-align: top; }
+  td.n, th.n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  tr { break-inside: avoid; }
+  .box { border: 0.8pt solid var(--line); background: var(--soft); border-radius: 4pt; padding: 8pt 10pt; margin: 6pt 0 10pt; break-inside: avoid; }
+  .box.key { background: var(--accent-soft); border-color: #b9cde0; }
+  .box.warn { background: var(--warn-soft); border-color: #e6cf94; }
+  .box.ok { background: var(--ok-soft); border-color: #b7d8c0; }
+  .box h4 { margin-top: 0; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7pt; margin: 8pt 0 10pt; }
+  .kpi { border: 0.8pt solid var(--line); border-radius: 4pt; padding: 7pt 8pt; }
+  .kpi .v { font-size: 17pt; font-weight: 650; line-height: 1.1; letter-spacing: -0.01em; }
+  .kpi .l { font-size: 8pt; color: var(--muted); margin-top: 2pt; }
+  .bar { display: inline-block; height: 7pt; background: var(--accent); border-radius: 0 2pt 2pt 0; vertical-align: middle; }
+  .tag { display: inline-block; font-size: 7.6pt; font-weight: 600; padding: 0.5pt 4.5pt; border-radius: 8pt; border: 0.6pt solid var(--line); white-space: nowrap; }
+  .tag.fet { background: var(--ok-soft); border-color: #b7d8c0; color: var(--ok); }
+  .tag.pend { background: var(--warn-soft); border-color: #e6cf94; color: var(--warn); }
+  .tag.tu { background: var(--accent-soft); border-color: #b9cde0; color: var(--accent); }
+  .step { border-left: 2.2pt solid var(--accent); padding: 1pt 0 1pt 9pt; margin: 8pt 0 10pt; break-inside: avoid; }
+  .step .t { font-weight: 650; font-size: 10pt; }
+  .step .m { font-size: 8.3pt; color: var(--muted); margin: 1pt 0 3pt; }
+  .d2 { background: var(--soft); border-radius: 3pt; padding: 4pt 7pt; margin-top: 3pt; font-size: 8.8pt; }
+  .d2 b { color: var(--accent); }
+  .small { font-size: 8.3pt; color: var(--muted); }
+  code { font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace; font-size: 8.2pt; background: var(--soft); padding: 0 2pt; border-radius: 2pt; }
+  .pb { break-before: page; }
+  a { color: var(--accent); text-decoration: none; }
+  .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12pt; break-inside: avoid; }
+  .keep { break-inside: avoid; } table.keep { break-inside: avoid; }
+  h3 + table, h3 + p { break-before: avoid; }
+</style></head><body><h1>Article 1 · Fundadors-CEO i rendibilitat borsària a Europa</h1>
+<div class="sub">Disseny de la recerca i sol·licitud de dades a LSEG</div>
+<div class="meta">Document de treball per a Jordi i la directora · 8 de desembre de 2026 · Preparat per Claude · Parteix del disseny ja aprovat a <code>docs/METODOLOGIA_3_Articles_v0.10.10.md</code> (secció 4, A1) i de la base de fundadors-CEO a <code>main</code> (commit <code>d8febde</code>). El que és nou respecte d'aquell disseny està marcat com a <span class="tag tu">proposta</span>.</div>
+
+<p class="small" style="margin-bottom:8pt"><b>Contingut.</b> 1 Resum · 2 Pregunta i hipòtesis · 3 Mostra i calendari · 4 Estratègia empírica · 5 Potència · 6 Resultats possibles · 7 Què dirà un revisor · 8 Estructura de l'article · <b>9 Sol·licitud de dades a LSEG</b> · 10 Dades que no són de LSEG · 11 Format i volum · 12 Flux de treball · <b>13 Decisions per a divendres</b> · Annexos A (variables), B (filtres), C (mètodes) i D (referències). <b>Amb deu minuts:</b> seccions 1, 9.1 i 13.</p>
+<h2 style="margin-top:6pt">1. Resum</h2>
+<div class="box key">
+<p><b>Pregunta.</b> Les empreses de l'STOXX Europe 600 dirigides pel seu fundador donen més rendibilitat, ajustada per risc, que les altres? Dit d'una altra manera: el mercat posa bé el preu a una informació que és pública?</p>
+<p><b>Com es respon.</b> Cada 31 d'octubre, del 2016 al 2025, es formen dues carteres amb les empreses de l'índex: les que tenen el fundador de CEO i la resta. Se'n segueix la rendibilitat total els dotze mesos següents (120 mesos, de novembre del 2016 a octubre del 2026) i es mira si la diferència s'explica pels factors de risc coneguts. El resultat es comprova amb regressions empresa a empresa, amb una referència construïda dins del mateix índex i amb proves que separen el fundador del propietari i de l'hereu.</p>
+<p style="margin:0"><b>Què es demana a LSEG.</b> Set blocs de dades per als 1.040 ISIN del panell: identificació, preus i rendibilitats, comptes anuals, analistes, propietat i governança, operacions corporatives, i índexs i tipus (secció 9). La llista cobreix també els articles 2 i 3, perquè només es podrà demanar una vegada.</p>
+</div>
+
+<div class="box warn">
+<p style="margin:0"><b>Una regla que condiciona tot el flux.</b> La metodologia (annex A.5) estableix que les dades de LSEG no poden passar mai per cap IA. Per tant, jo escric els programes i tu els executes al teu ordinador amb els fitxers de LSEG; jo no veig mai les dades. Per això la sol·licitud ha de fixar ara el format exacte dels fitxers (secció 11).</p>
+</div>
+
+<h3>Les quatre decisions principals per a la directora</h3>
+<table>
+<tr><th style="width:4%"></th><th>Decisió</th><th style="width:42%">Recomanació</th></tr>
+<tr><td>1</td><td><b>Calendari de les carteres.</b> La metodologia aplica el CEO del 31/10 a tot l'any natural (gener a desembre)</td><td>Passar a la finestra de novembre a octubre com a especificació principal. Amb l'any natural, de gener a octubre es fan servir empreses triades per una informació que encara no existia (secció 3.2)</td></tr>
+<tr><td>2</td><td><b>Dues hipòtesis noves</b> (H4, canal d'expectatives; H5, fundador o propietari)</td><td>Afegir-les com a secundàries. Necessiten dades d'analistes i de propietat, que s'han de demanar ara</td></tr>
+<tr><td>3</td><td><b>Pre-registre</b> a OSF abans de baixar les rendibilitats</td><td>Mantenir-lo, com preveu la metodologia. És el que més protegeix l'article si el resultat no és significatiu</td></tr>
+<tr><td>4</td><td><b>Abast de la sol·licitud</b></td><td>Demanar-ho tot d'una vegada per als tres articles, encara que l'article 1 no ho faci servir tot</td></tr>
+</table>
+
+<h2>2. Pregunta, contribució i hipòtesis</h2>
+
+<h3>2.1 Per què val la pena</h3>
+<ul>
+<li><b>No hem trobat cap estudi de rendibilitat dels fundadors-CEO amb una mostra paneuropea.</b> L'únic europeu que hem pogut llegir és suís (Eugster i Isakov, 2019): té unes cinc empreses de fundador-CEO per any i no hi troba res significatiu. Cap estudi desa la font de cada observació (informe de comparació de bases, 8/12/2026).</li>
+<li><b>L'evidència de referència és dels Estats Units.</b> Fahlenbrach (2009), amb unes 150 empreses de fundador per any entre el 1993 i el 2002, troba per a la cartera de fundadors un alfa de quatre factors de 0,69 punts al mes (ponderació per igual) i de 0,89 (per capitalització). No se sap si aguanta a Europa, en un altre període i en empreses grans.</li>
+<li><b>Hi ha un competidor directe recent, i és dels Estats Units.</b> Lauterbach (2025, <i>Journal of Family Business Strategy</i>) proposa el fundador-CEO com a factor de risc. Segons els extractes que hem vist, la mostra és l'S&amp;P 1500 fins al 2012. <b>Només n'hem pogut verificar el resum; l'article és d'accés obert i l'has de llegir abans de divendres</b> (annex D). Si es confirma, el nostre article és la prova fora de mostra: una altra regió i una altra dècada.</li>
+<li><b>La base permet separar coses que la literatura barreja:</b> fundador, fundador transformador, hereu i CEO propietari. Cada grup està identificat amb la seva font.</li>
+<li><b>La pregunta té lectura pràctica.</b> Hi ha índexs i fons «founder-led». Saber si la prima existeix, i si és risc o error de valoració, interessa a qui hi inverteix.</li>
+</ul>
+
+<h3>2.2 Hipòtesis</h3>
+<table>
+<tr><th style="width:7%"></th><th>Hipòtesi</th><th style="width:38%">Com es contrasta</th><th style="width:13%">Estat</th></tr>
+<tr><td><b>H1</b></td><td>Les empreses amb fundador-CEO obtenen un alfa positiu respecte de la resta</td><td>Carteres en temps calendari i regressions de secció creuada (blocs B, C i D)</td><td>Aprovada</td></tr>
+<tr><td><b>H2</b></td><td>L'efecte és més fort en sectors de creixement o intensius en R+D</td><td>Interacció i submostres per sector i per intensitat d'R+D (bloc E)</td><td>Aprovada</td></tr>
+<tr><td><b>H3</b></td><td>L'efecte és més fort a les empreses més petites de l'índex</td><td>Interacció i submostres per terços de capitalització (bloc E)</td><td>Aprovada</td></tr>
+<tr><td><b>H4</b></td><td>Si la prima és un error de valoració, es concentra al voltant dels anuncis de resultats i va acompanyada de sorpreses positives respecte de les previsions dels analistes</td><td>Rendibilitat anormal de tres dies als anuncis i errors de previsió (bloc F)</td><td><span class="tag tu">proposta</span></td></tr>
+<tr><td><b>H5</b></td><td>La prima és del fundador, i no de qualsevol CEO amb una participació gran ni de les empreses familiars en general</td><td>Regressions amb fundador, CEO propietari i hereu alhora (bloc G)</td><td><span class="tag tu">proposta</span></td></tr>
+</table>
+<p><b>El que l'article no afirma.</b> No diu que tenir un fundador de CEO <i>causi</i> més rendibilitat. Diu si un inversor que conegués aquesta dada pública hauria guanyat més del que el risc justifica. La part causal (successions) és secundària i es presenta amb les seves limitacions.</p>
+
+<h2>3. Mostra, tractament i calendari</h2>
+
+<h3>3.1 El que ja està fet</h3>
+<table>
+<tr><th style="width:26%">Element</th><th>Definició</th><th style="width:26%">Xifra</th></tr>
+<tr><td>Univers</td><td>Empreses a la cartera de l'ETF iShares STOXX Europe 600 (DE0002635307) cada 31/10, del 2016 al 2025</td><td>6.012 empresa-anys; 1.040 ISIN</td></tr>
+<tr><td>Tractament</td><td>El CEO del 31/10 és fundador de l'empresa (o d'una predecessora), amb cita literal i font arxivada</td><td>370 empresa-anys de 92 empreses a la mostra principal (6,20 %)</td></tr>
+<tr><td>Control</td><td>El CEO del 31/10 no és fundador, amb prova positiva</td><td>5.597 empresa-anys</td></tr>
+<tr><td>Fora de la mostra principal</td><td>Empresa-anys sense CEO individual el 31/10, i altres exclusions</td><td>45 empresa-anys</td></tr>
+<tr><td>Canvis de fundador a no fundador dins el panell</td><td>Per a l'estudi de successions (bloc I)</td><td>21 casos</td></tr>
+</table>
+<p>Per any, la cartera de fundadors té entre 28 i 55 empreses. Per sectors, on més n'hi ha és a immobiliari, consum, tecnologia, indústria i salut; per països, al Regne Unit i a França. 25 de les 92 empreses només hi són un any.</p>
+
+<h3>3.2 Calendari de les carteres <span class="tag tu">proposta de canvi</span></h3>
+<p>La metodologia (D20) aplica el CEO i la pertinença a l'índex del 31/10 de l'any <i>t</i> a tot l'any natural <i>t</i>. Per a les proves de rendibilitat això té un problema que un revisor veurà de seguida:</p>
+<ul>
+<li><b>De gener a octubre es fa servir informació del futur.</b> Una empresa que entra a l'índex a l'octubre hi entra, sovint, perquè ha pujat molt durant l'any. Si se li compta la rendibilitat des del gener, la cartera es queda la pujada que la va fer entrar.</li>
+<li><b>El biaix no és igual per als dos grups.</b> Les empreses amb fundador-CEO són més joves i entren més a l'índex després de pujades. El biaix afavoreix justament la hipòtesi.</li>
+</ul>
+<p><b>Recomanació:</b> que l'especificació principal sigui la que un inversor hauria pogut seguir, i deixar l'any natural com a robustesa.</p>
+<table>
+<tr><th style="width:26%">Moment</th><th>Què s'hi mesura</th></tr>
+<tr><td>Fins al 30/6 de l'any <i>t</i></td><td>Comptes de l'últim exercici tancat (almenys quatre mesos abans del 31/10)</td></tr>
+<tr><td>31/10 de l'any <i>t</i></td><td>Pertinença a l'índex, qui és el CEO i si és fundador, capitalització, rendibilitat dels dotze mesos anteriors</td></tr>
+<tr><td>De l'1/11/<i>t</i> al 31/10/<i>t</i>+1</td><td>Rendibilitat mensual de les carteres. Si una empresa canvia de CEO o surt de l'índex durant aquests mesos, s'hi queda fins a la formació següent</td></tr>
+</table>
+<p>Són deu formacions (2016 a 2025) i <b>120 mesos de rendibilitat: de novembre del 2016 a octubre del 2026</b>. Per això la sol·licitud de dades arriba fins al final del 2026.</p>
+
+<h2>4. Estratègia empírica</h2>
+<p>Onze blocs. El B és el test principal; la resta el comproven, l'expliquen o en mesuren la solidesa.</p>
+
+<div class="step"><div class="t">A · Descriptiva</div>
+<p>Composició de la mostra per any, país i sector. Comparació de les empreses amb i sense fundador-CEO: mida, valoració, edat, anys de cotització, creixement, R+D, palanquejament, propietat. Serveix per veure en què es diferencien abans de mirar rendibilitats.</p></div>
+
+<div class="step"><div class="t">B · Carteres en temps calendari (test principal de l'H1)</div>
+<p>Cada mes es calcula la rendibilitat de la cartera de fundadors (F) i la de la resta (NF), i es regressa la diferència sobre els factors de risc:</p>
+<p style="text-align:center;font-size:10.5pt"><i>R</i><sub>F,m</sub> − <i>R</i><sub>NF,m</sub> = α + β<sub>1</sub>·MKT<sub>m</sub> + β<sub>2</sub>·SMB<sub>m</sub> + β<sub>3</sub>·HML<sub>m</sub> + β<sub>4</sub>·WML<sub>m</sub> + ε<sub>m</sub></p>
+<ul>
+<li><b>α és el que es contrasta.</b> Si és positiu i significatiu, la cartera de fundadors guanya més del que expliquen mercat, mida, valor i moment.</li>
+<li><b>Models:</b> el principal és el de quatre factors (el de Fahlenbrach i el de la metodologia). Com a comprovació: CAPM, tres factors, cinc factors, i cinc factors més moment.</li>
+<li><b>Comprovació prèvia:</b> es calcula l'alfa del mateix índex amb aquests factors. Als Estats Units, l'S&amp;P 500 té un alfa de quatre factors del 0,82 % anual (Cremers, Petajisto i Zitzewitz, 2012). Si l'STOXX 600 també en té, es veu per què la prova ha de ser la diferència entre dues carteres de dins de l'índex.</li>
+<li><b>Ponderació:</b> per igual i per capitalització, i per capitalització amb un límit de pes per empresa, perquè amb 28 a 55 empreses una de sola pot dominar la cartera.</li>
+<li><b>Moneda:</b> dòlars a la principal, perquè els factors públics d'Europa (biblioteca de Kenneth French) són en dòlars i sobre la lletra del Tresor dels Estats Units. Euros com a robustesa, amb factors propis.</li>
+<li><b>Errors estàndard</b> robustos a heteroscedasticitat i autocorrelació (Newey-West).</li>
+<li><b>Sortides de borsa:</b> es compta la rendibilitat fins a l'últim dia de cotització, amb el preu de l'oferta en les adquisicions; si falta, s'imputa −30 %, i −100 % com a cota.</li>
+</ul></div>
+
+<div class="step"><div class="t">C · Regressions empresa a empresa (Fama-MacBeth i panell)</div>
+<p>Cada mes es regressa la rendibilitat de cada empresa sobre la variable de fundador-CEO i les seves característiques; després es fa la mitjana dels coeficients mensuals.</p>
+<ul>
+<li><b>Controls:</b> capitalització, valor comptable sobre preu, moment, rendibilitat operativa, creixement dels actius, beta, volatilitat, liquiditat, edat de l'empresa i anys de cotització.</li>
+<li><b>Efectes fixos</b> de sector i de país.</li>
+<li><b>Per què cal:</b> permet controlar moltes característiques alhora, cosa que les carteres no poden fer amb tan poques empreses.</li>
+<li><b>Variant de panell:</b> rendibilitat anual (novembre a octubre) amb efectes fixos de sector per any i de país per any, i errors agrupats per empresa i per any.</li>
+</ul></div>
+
+<div class="step"><div class="t">D · Referència construïda dins de l'índex <span class="tag tu">proposta</span></div>
+<p>Els factors públics d'Europa inclouen milers d'empreses petites que no són a l'STOXX 600, i cobreixen 16 països (Polònia i Luxemburg, per exemple, no hi són). Gairebé tot l'índex cau al seu grup d'empreses «grans». Comparar una cartera d'empreses grans amb aquests factors pot crear un alfa que no és real. Tres comprovacions:</p>
+<ul>
+<li><b>Factors propis:</b> mida, valor, moment, rendibilitat i inversió calculats només amb les empreses de l'índex. Per això calen els comptes de les 1.040 empreses, no només de les de fundador.</li>
+<li><b>Rendibilitat ajustada per característiques:</b> a cada empresa se li resta la rendibilitat de les empreses de l'índex de mida, valoració i moment semblants.</li>
+<li><b>Factors públics d'empreses grans:</b> els de Jensen, Kelly i Pedersen (2023) per a Europa, que es poden baixar només amb empreses grans, i els de qualitat i beta baixa d'AQR.</li>
+</ul></div>
+
+<div class="step"><div class="t">E · On és més fort l'efecte (H2 i H3)</div>
+<ul>
+<li><b>H2:</b> sectors de tecnologia i salut, i empreses amb R+D sobre vendes per sobre de la mediana, contra la resta.</li>
+<li><b>H3:</b> terços de capitalització dins de l'índex.</li>
+<li>Es fa amb interaccions a les regressions del bloc C, perquè les carteres per submostra quedarien amb molt poques empreses. S'informa de quantes n'hi ha a cada cel·la.</li>
+</ul></div>
+
+<div class="step"><div class="t">F · Risc o error de valoració? (H4) <span class="tag tu">proposta</span></div>
+<p>Un alfa pot voler dir que falta un factor de risc o que el mercat s'equivoca. Hi ha una manera clàssica de distingir-ho: si el mercat infravalora aquestes empreses, la correcció arriba quan es publiquen els resultats.</p>
+<ul>
+<li><b>Anuncis de resultats:</b> rendibilitat anormal dels tres dies al voltant de cada anunci, comparada entre els dos grups. Es mira quina part de la prima anual es guanya en aquests pocs dies.</li>
+<li><b>Analistes:</b> error de previsió (benefici real menys consens), revisions i previsió de creixement a llarg termini. Si els analistes es queden curts sistemàticament amb les empreses de fundador, és un error d'expectatives.</li>
+</ul>
+<p>Necessita dades d'analistes (I/B/E/S), dates d'anunci i preus diaris.</p></div>
+
+<div class="step"><div class="t">G · Fundador, propietari o hereu? (H5) <span class="tag tu">proposta</span></div>
+<p>Hi ha literatura que troba una prima per als CEO amb molta participació, siguin fundadors o no. Si no se separa, un revisor dirà que l'efecte és de la propietat.</p>
+<ul>
+<li><b>CEO propietari:</b> si el CEO té el 5 % o més. L'estem recollint ara a mà per a totes les parelles CEO-empresa, amb font (lot 36).</li>
+<li><b>Hereu i família:</b> CEO descendent del fundador; participació del primer accionista.</li>
+<li><b>Fundador transformador:</b> resultats amb i sense, i amb cada nivell de control.</li>
+<li>Les tres variables entren alhora a les regressions del bloc C.</li>
+</ul></div>
+
+<div class="step"><div class="t">H · Valoració i resultats operatius (secundari)</div>
+<p>Q de Tobin, rendibilitat sobre actius, creixement de vendes, inversió i R+D sobre la variable de fundador-CEO, amb els mateixos controls i efectes fixos. Fa l'article comparable amb Villalonga i Amit, Sraer i Thesmar i Adams, Almeida i Ferreira, i ajuda a interpretar la prima: creixen més o són més rendibles?</p></div>
+
+<div class="step"><div class="t">I · Successions (secundari)</div>
+<p>Hi ha 21 casos en què el fundador deixa de ser CEO dins del panell. Rendibilitat anormal acumulada al voltant de l'anunci de la sortida, i resultats abans i després. Amb 21 casos és una prova descriptiva, i es presenta com a tal. Cal recollir a mà la data exacta de cada anunci, que la base encara no té.</p></div>
+
+<div class="step"><div class="t">J · Robustesa</div>
+<ul>
+<li><b>Classificació: corba d'especificacions.</b> <span class="tag tu">proposta</span> La base té més de trenta definicions alternatives del tractament (sense fundadors transformadors, només cites contemporànies, sense escissions…). En lloc de triar-ne unes quantes, es calcula l'alfa amb totes, per a cada model i ponderació, i es dibuixen totes les estimacions ordenades. Es veu d'un cop d'ull si el resultat depèn d'una tria.</li>
+<li><b>Calendari:</b> any natural (D20); reassignació mensual del CEO; sense l'any de transició.</li>
+<li><b>Moneda i factors:</b> euros; factors propis; factors de qualitat.</li>
+<li><b>Sortides de borsa:</b> −100 % en tots els casos per rendiment.</li>
+<li><b>Exclusions:</b> sense financeres ni immobiliàries; sense holdings pures; sense empreses que només cotitzen amb preferents; sense el Regne Unit i Suïssa; sense els tres primers anys després de sortir a borsa.</li>
+<li><b>Períodes:</b> 2016-2019, 2020-2022 i 2023-2026, perquè la pandèmia i la pujada de tipus van afectar molt les empreses de creixement.</li>
+<li><b>Una empresa menys, un país menys:</b> es repeteix l'estimació traient cada empresa de fundador, una a una, i cada país. Amb 92 empreses, cal demostrar que no ho fa tot una de sola.</li>
+</ul></div>
+
+<div class="step"><div class="t">K · Inferència amb pocs tractats <span class="tag tu">proposta</span></div>
+<p>Amb 92 empreses tractades, els errors estàndard habituals poden ser massa optimistes. Prova de permutacions: s'assigna la marca de fundador a l'atzar a 92 empreses del mateix sector, país i antiguitat a borsa, es calcula l'alfa, i es repeteix milers de vegades. El valor real es compara amb aquesta distribució. Respon també a l'objecció que les empreses de fundador «són simplement joves».</p></div>
+
+<div class="step"><div class="t">L · Error de classificació</div>
+<p>Un error a la variable de tractament acosta el coeficient a zero. Les auditories a cegues donen una taxa d'error inferior a l'1,2 %. Es simula què passa si es canvia a l'atzar l'1 %, el 3 % i el 5 % de les etiquetes, i s'informa de l'efecte. Cap article de referència ho fa.</p></div>
+
+<h2>5. Potència estadística</h2>
+<p>És el punt feble del disseny, i s'ha de dir abans de veure les dades.</p>
+<ul>
+<li>Hi ha 120 mesos i una cartera de fundadors de 28 a 55 empreses.</li>
+<li>La volatilitat residual de la cartera de fundadors no se sap fins que hi hagi dades. Fahlenbrach, amb 150 empreses, en té una de l'1,8 % mensual. Amb una quarta part d'empreses, la nostra serà d'entre l'1,8 % i el 3,5 %, segons quanta part sigui risc propi de cada empresa.</li>
+<li>Amb això, l'error estàndard de l'alfa és d'entre 0,16 i 0,32 punts al mes, i <b>només es detectaria amb fiabilitat un alfa d'entre 0,45 i 0,9 punts al mes (del 5 % a l'11 % anual)</b>. Si s'exigeix un estadístic t superior a 3, com demana part de la literatura (Harvey, Liu i Zhu, 2016), entre 0,6 i 1,2.</li>
+<li>Referències: els 0,69 de Fahlenbrach queden dins d'aquest interval. La prova pilot amb dades de Yahoo donava de 3,3 a 4,6 punts anuals, no significatius. Un alfa del 4 % anual sortiria positiu però no significatiu la majoria de vegades.</li>
+<li>El càlcul es refarà per simulació amb les rendibilitats reals, abans de mirar l'alfa.</li>
+</ul>
+<div class="box"><p style="margin:0"><b>Conseqüència.</b> L'escenari més probable és una prima positiva que no arriba a ser significativa a la prova de carteres. L'article ha de valer igualment en aquest cas: per la base documentada, per l'interval de confiança ben mesurat, i per les proves dels blocs C a G, que tenen més potència o responen altres preguntes. El pre-registre és el que fa creïble un resultat nul.</p></div>
+
+<h2>6. Resultats possibles i com es llegeixen</h2>
+<table>
+<tr><th style="width:24%">Què surt</th><th>Com es llegeix</th><th style="width:34%">Què es fa a continuació</th></tr>
+<tr><td><b>Alfa positiu i significatiu</b>, que aguanta a totes les proves</td><td>La prima del fundador existeix a Europa i els factors coneguts no l'expliquen</td><td>El bloc F decideix si és error de valoració; el G, si és del fundador o del propietari</td></tr>
+<tr><td><b>Alfa positiu, no significatiu</b> (l'escenari més probable)</td><td>Compatible amb la prima dels Estats Units, però també amb zero. La mostra no dona per distingir-ho</td><td>Informar de l'interval i de la potència. Donar pes a les regressions empresa a empresa i a la corba d'especificacions</td></tr>
+<tr><td><b>Rendibilitat bruta més alta, però l'alfa desapareix</b> amb cinc factors o amb factors propis</td><td>Les empreses de fundador són un estil (creixement, rendibilitat, mida), no una anomalia</td><td>Descriure a quins factors estan exposades. És un resultat publicable: corregeix la lectura «founder-led» de la indústria</td></tr>
+<tr><td><b>Alfa zero o negatiu</b></td><td>A Europa no hi ha prima, o hi ha descompte</td><td>Mirar si té a veure amb el control (doble classe d'accions, participació) i amb el període. Enllaça amb l'article 3</td></tr>
+<tr><td><b>Prima només en un grup</b> (petites, R+D) o un període</td><td>H2 o H3 es confirmen; l'efecte no és general</td><td>Tractar-ho com a resultat secundari i avisar que hi ha moltes proves</td></tr>
+</table>
+<p>Com que es faran moltes proves, la principal queda fixada per endavant: l'alfa de quatre factors de la diferència F − NF, ponderada per igual i per capitalització. Tota la resta és secundària i així es dirà.</p>
+
+<h2>7. Què dirà un revisor</h2>
+<table>
+<tr><th style="width:30%">Objecció</th><th>Resposta prevista al disseny</th></tr>
+<tr><td>«Feu servir informació del futur»</td><td>Carteres formades el 31/10 i seguides de novembre a octubre (secció 3.2). Comptes amb quatre mesos de retard</td></tr>
+<tr><td>«Les empreses de fundador són joves, de creixement i acabades d'entrar a l'índex»</td><td>Controls d'edat i d'anys de cotització; robustesa sense els tres primers anys de borsa; permutacions dins de sector, país i antiguitat (bloc K)</td></tr>
+<tr><td>«El vostre benchmark no és el del vostre univers»</td><td>Factors i referència construïts dins de l'índex (bloc D)</td></tr>
+<tr><td>«És l'efecte de la propietat, no del fundador»</td><td>Bloc G, amb la participació del CEO recollida a mà</td></tr>
+<tr><td>«La classificació és subjectiva i l'ha fet una IA»</td><td>Font per observació, auditories a cegues, validació humana, índex d'acord, corba d'especificacions i simulació d'errors (bloc L)</td></tr>
+<tr><td>«Són quatre empreses que ho fan tot»</td><td>Ponderació amb límit de pes i prova d'una empresa menys</td></tr>
+<tr><td>«Heu provat moltes coses fins que n'ha sortit una»</td><td>Pre-registre i prova principal fixada per endavant</td></tr>
+<tr><td>«Les regles de classificació s'han fet mirant les empreses»</td><td>La base es congela amb DOI abans de baixar cap rendibilitat, i qui ha classificat no tenia dades de borsa. La corba d'especificacions ensenya el resultat amb totes les definicions</td></tr>
+<tr><td>«És un biaix de sector, de país o de qualitat»</td><td>Carteres neutrals per sector i per país, factors de qualitat, i estimació traient un país cada vegada</td></tr>
+<tr><td>«Biaix de supervivència»</td><td>L'univers inclou les 439 empreses que surten de l'índex abans del 2025; rendibilitats de sortida documentades</td></tr>
+<tr><td>«Deu anys és poc, i és un període estrany»</td><td>S'admet com a limitació; resultats per subperíodes</td></tr>
+<tr><td>«L'ETF no és l'índex»</td><td>Comparar l'univers amb les llistes històriques de l'índex, si LSEG les té</td></tr>
+</table>
+
+<h2>8. Estructura de l'article</h2>
+<table>
+<tr><th style="width:5%"></th><th style="width:25%">Secció</th><th>Contingut</th></tr>
+<tr><td>1</td><td>Introducció</td><td>Pregunta, per què Europa, què s'aporta, resultat principal</td></tr>
+<tr><td>2</td><td>Literatura i hipòtesis</td><td>Fundadors i valor; fundadors i rendibilitat; propietat del CEO; empreses familiars a Europa. H1 a H5</td></tr>
+<tr><td>3</td><td>Dades</td><td>Univers; construcció i validació de la variable de fundador-CEO (font per observació, auditories, acord entre codificadors); dades de mercat i comptables; filtres</td></tr>
+<tr><td>4</td><td>Descriptiva</td><td>Taules 1 i 2; figura de rendibilitat acumulada</td></tr>
+<tr><td>5</td><td>Resultat principal</td><td>Carteres (taula 3) i regressions empresa a empresa (taula 4)</td></tr>
+<tr><td>6</td><td>On i per què</td><td>Heterogeneïtat (taula 5); risc o error de valoració (taula 6); fundador, propietari o hereu (taula 7)</td></tr>
+<tr><td>7</td><td>Robustesa</td><td>Corba d'especificacions (figura); permutacions (figura); taula de robusteses; error de classificació</td></tr>
+<tr><td>8</td><td>Valoració, resultats operatius i successions</td><td>Taules 8 i 9, breus</td></tr>
+<tr><td>9</td><td>Discussió i limitacions</td><td>Potència, període, univers, verificació de la base</td></tr>
+<tr><td>10</td><td>Conclusió</td><td></td></tr>
+<tr><td></td><td>Annexos</td><td>Definició de variables; protocol de classificació; dades i codi (dipòsit)</td></tr>
+</table>
+
+<h2 class="pb">9. Sol·licitud de dades a LSEG</h2>
+
+<h3>9.1 En una pàgina</h3>
+<div class="box key">
+<p><b>Per a qui:</b> la tutora i la biblioteca, que tramiten la petició.</p>
+<p><b>Univers:</b> els 1.040 ISIN del fitxer <code>univers_isin_1040.csv</code>, que és tota la llista de l'índex del 2016 al 2025. 439 ja no hi són el 2025, i una part ha deixat de cotitzar: també s'han de demanar.</p>
+<p><b>Què:</b> set blocs. Cada bloc diu el producte de LSEG, la freqüència, el període i els codis exactes.</p>
+<p style="margin:0"><b>Fitxer per enviar:</b> la mateixa llista, en una taula que es pot reenviar tal qual, és a <code>sollicitud_lseg_camps.csv</code> (60 línies).</p>
+</div>
+<table>
+<tr><th style="width:6%">Bloc</th><th style="width:26%">Contingut</th><th>Producte de LSEG</th><th style="width:22%">Freqüència i període</th><th style="width:17%">Prioritat</th></tr>
+<tr><td>0</td><td>Identificació i dades fixes</td><td>Datastream i Worldscope</td><td>Una fila per ISIN</td><td>Imprescindible</td></tr>
+<tr><td>1a</td><td>Mercat, fi de mes</td><td>Datastream</td><td>Mensual, 2010-2026</td><td>Imprescindible</td></tr>
+<tr><td>1b</td><td>Mercat, diari</td><td>Datastream</td><td>Diari, 2015-2026</td><td>Necessari per a H4</td></tr>
+<tr><td>2</td><td>Comptes anuals</td><td>Worldscope (dins Datastream)</td><td>Anual, exercicis 2009-2025</td><td>Imprescindible</td></tr>
+<tr><td>3</td><td>Analistes i anuncis de resultats</td><td>I/B/E/S (dins Datastream) i Workspace</td><td>Mensual, 2015-2026</td><td>Necessari per a H4</td></tr>
+<tr><td>4</td><td>Propietat i governança</td><td>Datastream; Workspace (Ownership, ESG, Officers &amp; Directors)</td><td>Mensual i anual, 2015-2026</td><td>Necessari per a H5 i l'article 3</td></tr>
+<tr><td>5</td><td>Operacions corporatives i sortides de borsa</td><td>Workspace (Deals) i Worldscope</td><td>Per esdeveniment, 2010-2026</td><td>Necessari</td></tr>
+<tr><td>6</td><td>Índexs i llistes de l'índex</td><td>Datastream o Workspace</td><td>Diari, 2010-2026</td><td>Imprescindible</td></tr>
+</table>
+<p><b>Com s'han comprovat els codis.</b> Cada codi de Datastream i de Worldscope s'ha llegit a la seva pàgina oficial de definició, i els camps de Workspace, als exemples oficials de LSEG. Porten l'etiqueta <span class="tag fet">comprovat</span>. Els que no hem pogut llegir en cap font oberta porten <span class="tag pend">confirmar</span>: s'ha de demanar a LSEG o a la biblioteca quin és el camp exacte. Són 8 de 60 línies, i cap és de la prova principal.</p>
+
+<h3>9.2 Primer pas: casar la llista amb LSEG</h3>
+<ul>
+<li><b>El codi estable de Datastream és el <code>DSCD</code>, no l'ISIN.</b> L'ISIN pot canviar (canvi de seu, fusió); el DSCD no.</li>
+<li><b>Què cal demanar:</b> per a cada ISIN de la llista, el DSCD i el RIC, inclosos els de les empreses que ja no cotitzen. Totes les peticions següents es fan per DSCD.</li>
+<li><b>Si un ISIN antic no es troba:</b> es busca pel nom i els anys, que són al nostre fitxer, i a les llistes d'empreses mortes de Datastream (una per país, amb el prefix <code>DEAD</code>).</li>
+<li><b>Comprovació:</b> cap ISIN sense casar; el títol és una acció (<code>TYPE</code> = EQ); i per a cada empresa, la llista de totes les seves classes d'accions (<code>QTDALL</code>, <code>SECAALL</code>).</li>
+<li>La llista té 1.040 ISIN de 1.036 empreses: alguna empresa hi surt amb dos ISIN perquè el va canviar. És normal que dos ISIN portin al mateix DSCD.</li>
+</ul>
+
+<h3>9.3 Detall per blocs</h3>
+<p>Worldscope i I/B/E/S es consulten des de Datastream, amb els mateixos codis de la taula. Els camps que comencen per <code>TR.</code> són de Workspace.</p>
+<div class="keep"><h3>Bloc 0 · Identificació i dades fixes</h3>
+<table><tr><th style="width:16%">Freqüència</th><th style="width:27%">Període</th><th>Per a què</th><th style="width:9%">Articles</th><th style="width:19%">Prioritat</th></tr><tr><td>Una fila per ISIN (dada fixa o actual)</td><td>—</td><td>Casar la nostra llista amb LSEG; país, sector, moneda; dates d&#x27;entrada i de sortida de borsa; edat</td><td>A1, A2, A3</td><td>Imprescindible</td></tr></table></div>
+<table><tr><th style="width:37%">Dada</th><th>Codis</th><th style="width:13%">Producte</th><th style="width:9%">Codi</th></tr>
+<tr><td>Identificadors</td><td><code>DSCD, CDSCD, ISIN, SECD, LOC, RIC, MNEM, QPID, IPID, OPID, WC06105, IBTKR</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Noms, nom anterior i data del canvi</td><td><code>NAME, ENAME, CNAME, PNAME, DNMC</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>País: classificació de Datastream, domicili, constitució i cotització</td><td><code>GEOGN, CODON, COINN, GEOLN, WC06027</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Mercat i monedes (de cotització i dels comptes)</td><td><code>EXMNEM, EXNAME, PCUR, ISOCUR, WC06099</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Tipus de títol i classe d&#x27;acció</td><td><code>TYPE, TRAD, MAJOR, ISINID, PRIMQTE, WC11501, WC06005, WC06100, WC06010</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Totes les cotitzacions i tots els títols de l&#x27;empresa (per trobar les altres classes d&#x27;accions)</td><td><code>QTDALL, SECAALL</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Estat i dates: inici de dades, últim preu, baixa</td><td><code>ESTAT, COV, BDATE, TIME, DEADDT, QDEADDT, WC07015, WC07012</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Motiu de la baixa</td><td><code>WC00000 amb la nota N («Company inactive: Acquired by…»)</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Data de fundació i data de constitució</td><td><code>WC18272, WC18273</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Any de fundació, data de sortida a borsa i primer dia de cotització</td><td><code>TR.OrgFoundedYear, TR.IPODate, TR.FirstTradeDate</code></td><td>Workspace</td><td><span class="tag pend">confirmar</span></td></tr>
+<tr><td>Sector ICB, quatre nivells (codi i nom)</td><td><code>ICBIC, ICBIN, ICBSSC, ICBSSN, ICBSC, ICBSN, ICBSUC, ICBSUN, WC07040</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Altres classificacions de sector</td><td><code>TR1N a TR5N (TRBC), GDSCN, GDIGN, GDICN, GDSIN (GICS), INDM, WC07021 (SIC)</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+</table>
+<div class="keep"><h3>Bloc 1a · Mercat, sèries de fi de mes</h3>
+<table><tr><th style="width:16%">Freqüència</th><th style="width:27%">Període</th><th>Per a què</th><th style="width:9%">Articles</th><th style="width:19%">Prioritat</th></tr><tr><td>Mensual (últim dia de mes)</td><td>31/12/2009 fins a l&#x27;última data disponible</td><td>Rendibilitats de les carteres, mida, moment, beta, valoració</td><td>A1, A3</td><td>Imprescindible</td></tr></table></div>
+<table><tr><th style="width:37%">Dada</th><th>Codis</th><th style="width:13%">Producte</th><th style="width:9%">Codi</th></tr>
+<tr><td>Índex de rendibilitat total en moneda local (sense repetir valors després de la baixa), en dòlars i en euros</td><td><code>RI#T, X(RI)~USD, X(RI)~EUR</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Preu ajustat, preu sense ajustar i factor d&#x27;ajust</td><td><code>P#S, UP#S, AF</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Valor de mercat del títol i de tota l&#x27;empresa, en moneda local, dòlars i euros</td><td><code>MV, X(MV)~USD, MVC, X(MVC)~USD, X(MVC)~EUR</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Nombre d&#x27;accions del títol i de l&#x27;empresa</td><td><code>NOSH, NOSHC</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Preu sobre valor comptable, rendibilitat per dividend i dividend per acció</td><td><code>PTBV, DY, DPS</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Per a les altres classes d&#x27;accions de cada empresa (les que surtin a QTDALL i SECAALL): preu, accions i valor de mercat</td><td><code>P#S, NOSH, MV</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+</table>
+<div class="keep"><h3>Bloc 1b · Mercat, sèries diàries</h3>
+<table><tr><th style="width:16%">Freqüència</th><th style="width:27%">Període</th><th>Per a què</th><th style="width:9%">Articles</th><th style="width:19%">Prioritat</th></tr><tr><td>Diària</td><td>1/1/2015 fins a l&#x27;última data disponible</td><td>Anuncis de resultats (H4), successions, volatilitat, liquiditat</td><td>A1, A3</td><td>Mínim: imprescindible per a H4. Ampliat: convenient</td></tr></table></div>
+<table><tr><th style="width:37%">Dada</th><th>Codis</th><th style="width:13%">Producte</th><th style="width:9%">Codi</th></tr>
+<tr><td>Mínim: rendibilitat total i volum negociat en diners</td><td><code>RI#T, VA</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Ampliat: preu sense ajustar, volum en accions, preus de compra i de venda, nombre d&#x27;operacions</td><td><code>UP#S, VO, PB, PA, NT</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Dividends: import ajustat i dates (ex-dividend, anunci, pagament)</td><td><code>DDE, XDDE, ANDE, PYDE</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+</table>
+<div class="keep"><h3>Bloc 2 · Comptes anuals</h3>
+<table><tr><th style="width:16%">Freqüència</th><th style="width:27%">Període</th><th>Per a què</th><th style="width:9%">Articles</th><th style="width:19%">Prioritat</th></tr><tr><td>Anual (per exercici)</td><td>Exercicis 2009 a 2025</td><td>Controls, factors propis, valoració, resultats operatius, R+D</td><td>A1, A2, A3</td><td>Imprescindible</td></tr></table></div>
+<table><tr><th style="width:37%">Dada</th><th>Codis</th><th style="width:13%">Producte</th><th style="width:9%">Codi</th></tr>
+<tr><td>Dates, moneda i norma comptable</td><td><code>WC05350, WC05905, WC05901 a WC05904, WC06099, WC07536</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Balanç: actius, patrimoni, preferents, minoritaris, impostos diferits, passiu</td><td><code>WC02999, WC03501, WC03995, WC03451, WC03426, WC03263, WC03351, WC03480, WC03499</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Balanç: deute i efectiu</td><td><code>WC03255, WC03251, WC03051, WC02001, WC18199</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Balanç: circulant</td><td><code>WC02201, WC03101, WC02051, WC02101, WC03040, WC03063</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Balanç: immobilitzat, intangibles i fons de comerç</td><td><code>WC02501, WC02301, WC02649, WC18280, WC02502, WC02256, WC02652, WC03273</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Desenvolupament capitalitzat: net, brut i amortització acumulada</td><td><code>WC02504, WC02505, WC02506</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Compte de resultats: vendes, costos, marges</td><td><code>WC01001, WC01051, WC01100, WC01101, WC01151, WC01250, WC18191, WC18198, WC18155</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Compte de resultats: R+D, interessos, impostos, benefici</td><td><code>WC01201, WC01251, WC01401, WC01451, WC01551, WC01706, WC01751</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Fluxos d&#x27;efectiu: explotació, inversió, dividends, emissions i recompres</td><td><code>WC04001, WC04049, WC04201, WC04860, WC04601, WC04551, WC05376, WC04251, WC04751, WC04831, WC04851</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Per acció i de mercat a tancament d&#x27;exercici</td><td><code>WC05201, WC05101, WC05476, WC05491, WC05301, WC05001, WC08001, WC18100</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Empleats i ràtios ja calculades</td><td><code>WC07011, WC08301, WC08326, WC08316, WC09704</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Accions en mans estables</td><td><code>WC08021, WC05475</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Magnituds ja convertides a dòlars</td><td><code>WC07230, WC07240, WC07210, WC07220</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Despeses de personal i percentatge de vendes a l&#x27;estranger, si existeixen</td><td><code>WC01084, WC08731</code></td><td>Worldscope</td><td><span class="tag pend">confirmar</span></td></tr>
+</table>
+<div class="keep"><h3>Bloc 3 · Analistes i anuncis de resultats</h3>
+<table><tr><th style="width:16%">Freqüència</th><th style="width:27%">Període</th><th>Per a què</th><th style="width:9%">Articles</th><th style="width:19%">Prioritat</th></tr><tr><td>Mensual (consens) i per anunci</td><td>1/1/2015 fins a l&#x27;última data; anuncis dels exercicis 2014 a 2026</td><td>H4: sorpreses de resultats i expectatives; cobertura d&#x27;analistes com a control</td><td>A1</td><td>Necessari per a H4</td></tr></table></div>
+<table><tr><th style="width:37%">Dada</th><th>Codis</th><th style="width:13%">Producte</th><th style="width:9%">Codi</th></tr>
+<tr><td>Consens del benefici per acció de l&#x27;exercici en curs: mitjana, mediana, nombre, dispersió, màxim, mínim</td><td><code>EPS1MN, EPS1MD, EPS1NE, EPS1SD, EPS1HI, EPS1LO</code></td><td>I/B/E/S</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Revisions a l&#x27;alça i a la baixa, i data de tancament de l&#x27;exercici previst</td><td><code>EPS1UP, EPS1DN, EPS1D</code></td><td>I/B/E/S</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Consens de l&#x27;exercici següent</td><td><code>EPS2MN, EPS2NE, EPS2D</code></td><td>I/B/E/S</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Creixement previst a llarg termini</td><td><code>LTMN, LTNE</code></td><td>I/B/E/S</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Preu objectiu i nombre de recomanacions</td><td><code>PTMN, PTMD, PTNE, RECNO, IBNOSH</code></td><td>I/B/E/S</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Recomanació mitjana</td><td><code>TR.RecMean</code></td><td>Workspace</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Data de publicació dels resultats anuals i trimestrals, i benefici per acció publicat</td><td><code>WC05905, WC05901 a WC05904, WC05201</code></td><td>Worldscope</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Benefici per acció real segons I/B/E/S i data d&#x27;anunci, anuals i semestrals</td><td><code>TR.EPSActValue, TR.EPSActReportDate</code></td><td>Workspace</td><td><span class="tag pend">confirmar</span></td></tr>
+</table>
+<div class="keep"><h3>Bloc 4 · Propietat i governança</h3>
+<table><tr><th style="width:16%">Freqüència</th><th style="width:27%">Període</th><th>Per a què</th><th style="width:9%">Articles</th><th style="width:19%">Prioritat</th></tr><tr><td>Mensual (Datastream) i anual a 31/10 (Workspace)</td><td>1/1/2015 fins a l&#x27;última data</td><td>H5 i article 3: qui controla l&#x27;empresa; controls de governança</td><td>A1, A3</td><td>Datastream: necessari. Workspace: convenient per a l&#x27;A1 i necessari per a l&#x27;A3</td></tr></table></div>
+<table><tr><th style="width:37%">Dada</th><th>Codis</th><th style="width:13%">Producte</th><th style="width:9%">Codi</th></tr>
+<tr><td>Capital flotant i participacions estratègiques, en percentatge</td><td><code>NOSHFF, NOSHST, NOSHCH, MVFF</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Participacions estratègiques per tipus: empleats i famílies, altres empreses, govern, societats d&#x27;inversió, fons de pensions, altres, estrangers</td><td><code>NOSHEM, NOSHCO, NOSHGV, NOSHIC, NOSHPF, NOSHOF, NOSHFR</code></td><td>Datastream</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Els 20 primers accionistes de cada empresa a 31/10 de cada any: nom, tipus, percentatge, accions, data</td><td><code>TR.InvestorFullName, TR.InvestorType, TR.InvParentType, TR.PctOfSharesOutHeld, TR.SharesHeld, TR.HoldingsDate, TR.FilingType</code></td><td>Workspace, Ownership</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Repartiment per tipus d&#x27;inversor i capital flotant</td><td><code>TR.CategoryOwnershipPct, TR.CategoryInvestorCount, TR.FreeFloatPct, TR.SharesHeldByStrategicInvestors</code></td><td>Workspace, Ownership</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Participacions dels directius i consellers (insiders)</td><td><code>Informe «insider shareholders» del mòdul Ownership</code></td><td>Workspace, Ownership</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Drets de vot: accions amb vot diferent, límit de vot, acció d&#x27;or, participacions creuades</td><td><code>TR.DifferentVotingRightShare, TR.PolicyEqualVotingRight, TR.VotingCap, TR.VotingCapPctage, TR.VetoPowerGoldenShare, TR.CompanyCrossShareholding, TR.AnalyticEqualShareholderRights</code></td><td>Workspace, ESG</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Consell: mida, independents, separació de president i CEO, tipus de consell</td><td><code>TR.BoardSize, TR.AnalyticIndepBoard, TR.AnalyticNonExecBoard, TR.AnalyticCEOChairmanSeparation, TR.CEOBoardMember, TR.ChairmanExCEO, TR.BoardStructureType, TR.StaggeredBoard</code></td><td>Workspace, ESG</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Directius: extracte històric amb persona, càrrec, data d&#x27;inici i de fi, edat i retribució del primer executiu (2016-2025)</td><td><code>Aplicació Officers &amp; Directors; camps TR.ODOfficer…</code></td><td>Workspace</td><td><span class="tag pend">confirmar</span></td></tr>
+</table>
+<div class="keep"><h3>Bloc 5 · Operacions corporatives i sortides de borsa</h3>
+<table><tr><th style="width:16%">Freqüència</th><th style="width:27%">Període</th><th>Per a què</th><th style="width:9%">Articles</th><th style="width:19%">Prioritat</th></tr><tr><td>Per esdeveniment</td><td>1/1/2010 fins a l&#x27;última data</td><td>Rendibilitat de sortida; sortides a borsa; entrades i sortides de l&#x27;índex</td><td>A1, A3</td><td>Necessari</td></tr></table></div>
+<table><tr><th style="width:37%">Dada</th><th>Codis</th><th style="width:13%">Producte</th><th style="width:9%">Codi</th></tr>
+<tr><td>Compres i fusions en què una empresa de la llista és l&#x27;objectiu o el comprador: número, data d&#x27;anunci, estat, comprador, valor</td><td><code>TR.MNASDCDealNumber, TR.MnARelatedAnnDate, TR.MnAStatus, TR.MnARelatedAcquiror, TR.MnADealValue</code></td><td>Workspace, Deals</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>De cada operació: objectiu, data efectiva, percentatge adquirit, forma de pagament i preu ofert per acció</td><td><code>TR.MnATarget, TR.MnAAnnDate, TR.MnAEffectiveDate i els camps que LSEG indiqui</code></td><td>Workspace, Deals</td><td><span class="tag pend">confirmar</span></td></tr>
+<tr><td>Sortides a borsa i ampliacions: data, preu i import</td><td><code>TR.NIIsIpo, TR.NIIssueDate, TR.NIOfferPrice, TR.NIProceedsAmtInclOverallotSoldAllMkts</code></td><td>Workspace, Deals</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Data de retirada de la cotització</td><td><code>TR.RetireDate</code></td><td>Workspace</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Entrades i sortides de l&#x27;STOXX Europe 600, amb data</td><td><code>TR.IndexJLConstituentRIC, TR.IndexJLConstituentName, TR.IndexJLConstituentChangeDate sobre .STOXX</code></td><td>Workspace</td><td><span class="tag pend">confirmar</span></td></tr>
+</table>
+<div class="keep"><h3>Bloc 6 · Índexs i llistes</h3>
+<table><tr><th style="width:16%">Freqüència</th><th style="width:27%">Període</th><th>Per a què</th><th style="width:9%">Articles</th><th style="width:19%">Prioritat</th></tr><tr><td>Diària (índexs); una llista per mes</td><td>31/12/2009 fins a l&#x27;última data; llistes d&#x27;octubre del 2015 a octubre del 2026</td><td>Referència de mercat; comprovar que l&#x27;ETF reprodueix l&#x27;índex</td><td>A1, A3</td><td>Imprescindible (índex); convenient (llistes)</td></tr></table></div>
+<table><tr><th style="width:37%">Dada</th><th>Codis</th><th style="width:13%">Producte</th><th style="width:9%">Codi</th></tr>
+<tr><td>STOXX Europe 600: preu, rendibilitat neta i rendibilitat bruta, en euros</td><td><code>.STOXX, .STOXXR, .SXXGR (ISIN EU0009658202, EU0009658210, CH0102635015)</code></td><td>Datastream o Workspace</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>El mateix en dòlars</td><td><code>.STOXXD, .STOXXDR, .SXXGV (ISIN EU0009659044, EU0009659051, CH0148120675)</code></td><td>Datastream o Workspace</td><td><span class="tag fet">comprovat</span></td></tr>
+<tr><td>Llista actual de l&#x27;índex i llistes històriques per mes</td><td><code>LDJSTOXX; llistes datades LDJSTOXXmmaa (per exemple LDJSTOXX1016)</code></td><td>Datastream</td><td><span class="tag pend">confirmar</span></td></tr>
+<tr><td>Índexs dels 20 supersectors de l&#x27;STOXX Europe 600, rendibilitat bruta</td><td><code>Els que indiqui LSEG</code></td><td>Datastream</td><td><span class="tag pend">confirmar</span></td></tr>
+</table>
+
+<h3>9.4 El que cal saber abans de fer servir aquestes dades</h3>
+<table>
+<tr><th style="width:30%">Qüestió</th><th>Què passa i què es fa</th></tr>
+<tr><td>Fundador i historial de CEO</td><td>LSEG no té cap camp de fundador, i Datastream no té historial de CEO. La nostra base n'és l'única font. L'extracte de directius del bloc 4 només serveix per contrastar-la per programa</td></tr>
+<tr><td>Rendibilitat de sortida de borsa</td><td>No existeix com a dada. Es construeix amb l'últim preu real i el preu de l'oferta (bloc 5), i es comprova amb els comunicats</td></tr>
+<tr><td>Preus repetits després de la baixa</td><td>Datastream repeteix l'últim valor. Per això es demana <code>RI#T</code> i <code>P#S</code>, que no ho fan. A les sèries convertides a dòlars i a euros, el programa talla la repetició amb la data de baixa</td></tr>
+<tr><td>Unitats</td><td>Els imports de Worldscope venen en milers; el valor de mercat, en milions; les accions i el volum, en milers. Els preus del Regne Unit, en penics. Els programes ho converteixen</td></tr>
+<tr><td>Comptes reexpressats</td><td>Cal preguntar si Worldscope dona les xifres tal com es van publicar o les corregides després. En tot cas, els comptes s'apliquen amb un retard mínim de quatre mesos</td></tr>
+<tr><td>Sector al llarg del temps</td><td>Cal preguntar si la classificació ICB és la de cada any o només l'actual. Si només és l'actual, es fa servir el supersector per any que ja té la nostra base</td></tr>
+<tr><td>Tipus sense risc i tipus de canvi</td><td>No es demanen: són públics (Banc Central Europeu i biblioteca de Kenneth French), i la conversió de moneda de les sèries ja la fa Datastream amb <code>~USD</code> i <code>~EUR</code></td></tr>
+</table>
+
+<h2 class="pb">10. Dades que no són de LSEG</h2>
+<p>Són públiques o les recollim nosaltres. No s'han de demanar, però l'article les necessita.</p>
+<table>
+<tr><th style="width:24%">Dada</th><th style="width:30%">Font</th><th>Per a què</th><th style="width:15%">Qui</th></tr>
+<tr><td>Fundador-CEO, marques i robusteses</td><td>La nostra base (versió 1.0.0, amb DOI)</td><td>Variable de tractament i corba d'especificacions</td><td>Fet; es congela abans del pre-registre</td></tr>
+<tr><td>CEO propietari (5 % o més), hereu, presa de control</td><td>Lot 36 de la base, amb cita per parella CEO-empresa</td><td>Bloc G (H5) i article 3</td><td>Claude, en marxa</td></tr>
+<tr><td>Any de fundació</td><td>La nostra base (fitxes de fundació amb cita)</td><td>Edat de l'empresa</td><td>Fet per a les empreses amb prova b, c o d; la resta, de LSEG</td></tr>
+<tr><td>Factors d'Europa en dòlars: mercat, mida, valor, rendibilitat, inversió i moment, i tipus sense risc</td><td>Biblioteca de dades de Kenneth French (Dartmouth), fitxers «Europe», mensuals i diaris</td><td>Model principal (bloc B)</td><td>Jordi els baixa; són públics</td></tr>
+<tr><td>Factors de qualitat i de beta baixa per a Europa</td><td>AQR (Quality Minus Junk, Betting Against Beta), fitxers públics</td><td>Robustesa: la prima és «qualitat»?</td><td>Jordi els baixa</td></tr>
+<tr><td>Data d'anunci de les 21 sortides de fundador</td><td>Comunicats de l'emissor (font A), recollits a mà</td><td>Bloc I</td><td>Claude, després de congelar la base</td></tr>
+<tr><td>Motiu i preu final de cada sortida de borsa</td><td>Comunicats de l'emissor i de l'oferent; es contrasta amb el bloc 5 de LSEG</td><td>Rendibilitat de sortida (bloc B)</td><td>Claude prepara la taula amb fonts públiques; Jordi la creua amb LSEG</td></tr>
+<tr><td>Patents</td><td>PATSTAT o Espacenet (Oficina Europea de Patents)</td><td>Article 2</td><td>Més endavant; no entra en aquesta sol·licitud</td></tr>
+<tr><td>Llistes de l'índex</td><td>Informes semestrals de l'ETF (ja a la base); llistes històriques de l'índex a Datastream (bloc 6)</td><td>Comprovar que l'ETF reprodueix l'índex</td><td>Fet i bloc 6</td></tr>
+</table>
+
+<h2>11. Format dels fitxers i volum</h2>
+<h3>11.1 Format</h3>
+<p>Com que jo no veuré les dades, els programes es faran contra aquest format. Si els fitxers arriben d'una altra manera, el primer programa els convertirà; però convé demanar-los així.</p>
+<ul>
+<li><b>Un fitxer per bloc</b>, en CSV (UTF-8, separador coma, punt decimal) o en Excel sense fórmules vives. Dates en format <code>AAAA-MM-DD</code>. Les dades que falten, en blanc (ni <code>NA</code> ni zeros).</li>
+<li><b>Format llarg:</b> una fila per empresa i data (o per empresa i exercici), i una columna per variable. Si l'eina només dona format ample (una columna per empresa), també val: el programa el gira.</li>
+<li><b>Dues columnes d'identificació a tots els fitxers:</b> l'ISIN de la nostra llista i el codi de Datastream (<code>DSCD</code>).</li>
+<li><b>Desar també la petició:</b> el full d'Excel amb les fórmules de la petició o el fitxer de codis, i la data de descàrrega. Fa falta per a l'annex de dades de l'article.</li>
+<li><b>Codis d'error de Datastream</b> (<code>$$ER</code>, <code>NA</code>): deixar-los tal com surten; el programa els compta i els converteix.</li>
+</ul>
+<table>
+<tr><th style="width:27%">Fitxer</th><th>Contingut</th><th style="width:26%">Clau</th></tr>
+<tr><td><code>00_identificadors.csv</code></td><td>Bloc 0: una fila per ISIN de la llista, amb tots els codis i dades fixes</td><td>ISIN</td></tr>
+<tr><td><code>01_mercat_mensual.csv</code></td><td>Bloc 1, sèries de fi de mes</td><td>ISIN, data</td></tr>
+<tr><td><code>01_mercat_diari.csv</code></td><td>Bloc 1, sèries diàries (pot anar en diversos fitxers per anys)</td><td>ISIN, data</td></tr>
+<tr><td><code>02_comptes_anuals.csv</code></td><td>Bloc 2: una fila per empresa i exercici</td><td>ISIN, exercici</td></tr>
+<tr><td><code>03_analistes_mensual.csv</code> i <code>03_anuncis.csv</code></td><td>Bloc 3: consens mensual, i resultats reals amb la data d'anunci</td><td>ISIN, data · ISIN, període</td></tr>
+<tr><td><code>04_propietat.csv</code> i <code>04_governanca.csv</code></td><td>Bloc 4: accionistes per empresa i any, i indicadors anuals</td><td>ISIN, any, accionista · ISIN, any</td></tr>
+<tr><td><code>05_operacions.csv</code> i <code>05_sortides.csv</code></td><td>Bloc 5: operacions de compra i fusió, i sortides de borsa</td><td>ISIN, data</td></tr>
+<tr><td><code>06_index_i_tipus.csv</code> i <code>06_constituents.csv</code></td><td>Bloc 6: índexs, tipus d'interès i de canvi; llistes històriques de l'índex</td><td>sèrie, data · llista, data</td></tr>
+</table>
+
+<h3>11.2 Volum i ordre de descàrrega</h3>
+<p>El servei de Datastream per a escriptori té un límit de 10 milions de dades al mes per usuari, segons la documentació de LSEG. Cal confirmar quin és el de la universitat. El volum aproximat, amb 1.040 empreses:</p>
+<table>
+<tr><th>Bloc</th><th class="n">Dades (aprox.)</th><th>Quan</th><th style="width:36%">Si cal retallar</th></tr>
+<tr><td>0 · Identificació (75 camps)</td><td class="n">0,1 milions</td><td>Primer mes</td><td>No es retalla</td></tr>
+<tr><td>1a · Mercat mensual (204 mesos × 15 sèries)</td><td class="n">3,2 milions</td><td>Primer mes</td><td>No es retalla</td></tr>
+<tr><td>2 · Comptes anuals (17 exercicis × 100 partides)</td><td class="n">1,8 milions</td><td>Primer mes</td><td>No es retalla</td></tr>
+<tr><td>6 · Índexs i llistes</td><td class="n">0,1 milions</td><td>Primer mes</td><td>No es retalla</td></tr>
+<tr><td>3 · Analistes (144 mesos × 22 sèries)</td><td class="n">3,3 milions</td><td>Primer mes</td><td>Deixar la mitjana, el nombre d'analistes i les dates d'anunci (1 milió)</td></tr>
+<tr><td>4 · Propietat, Datastream (144 mesos × 11 sèries)</td><td class="n">1,6 milions</td><td>Primer mes</td><td>Passar a dades de final d'any (0,2 milions)</td></tr>
+<tr><td>1b · Mercat diari, mínim (3.130 dies × 2 sèries)</td><td class="n">6,5 milions</td><td>Segon mes</td><td>Començar el 2016</td></tr>
+<tr><td>1b · Mercat diari, ampliat (5 sèries més)</td><td class="n">16 milions</td><td>Tercer mes, o no</td><td>És el primer que es deixa</td></tr>
+<tr><td>4 i 5 · Workspace (propietat, governança, operacions)</td><td class="n">0,5 milions de files</td><td>Quan es pugui</td><td>Té un límit a part del de Datastream</td></tr>
+</table>
+<p>El primer mes suma uns 10 milions: just el límit. Amb els blocs 0, 1a, 2 i 6 ja es pot fer la prova principal (bloc B) i les regressions (bloc C). <b>La sol·licitud és una de sola; la descàrrega es pot repartir en dos o tres mesos.</b></p>
+
+<h3>11.3 Preguntes per a la tutora i la biblioteca</h3>
+<table class="keep">
+<tr><th style="width:4%"></th><th>Pregunta</th><th style="width:44%">Per què importa</th></tr>
+<tr><td>1</td><td>Quins productes inclou la llicència: Datastream, Worldscope, I/B/E/S (resum o també detall), propietat, consellers i directius, ESG, operacions (Deals)?</td><td>Determina quins blocs es poden demanar sencers. Si falta I/B/E/S o propietat, cauen el bloc F o part del G</td></tr>
+<tr><td>2</td><td>Hi ha límit mensual de descàrrega? De quant?</td><td>El mercat diari pot necessitar dos mesos</td></tr>
+<tr><td>3</td><td>Es pot descarregar amb l'API de Python, o només amb Excel?</td><td>Amb l'API la petició és un programa que queda desat i es pot repetir</td></tr>
+<tr><td>4</td><td>La llicència inclou les empreses que ja no cotitzen (les «dead»)?</td><td>439 ISIN de la llista surten de l'índex abans del 2025 i una part ja no cotitza. Sense elles hi ha biaix de supervivència</td></tr>
+<tr><td>5</td><td>On es poden desar les dades, i fins quan?</td><td>Condiciona on s'executen els programes</td></tr>
+<tr><td>6</td><td>Què diu la llicència sobre publicar resultats i dipositar dades derivades?</td><td>Per a la declaració de disponibilitat de dades de l'article</td></tr>
+<tr><td>7</td><td>Es poden ensenyar a una IA resultats agregats (coeficients, recomptes), sense cap dada d'empresa?</td><td>La metodologia ho prohibeix per a les dades. Cal decidir si els resultats agregats hi entren (secció 13)</td></tr>
+<tr><td>8</td><td>Qui fa la descàrrega, i quan?</td><td>El calendari de la secció 12 en depèn</td></tr>
+</table>
+
+<h2>12. Flux de treball i calendari</h2>
+<table class="keep">
+<tr><th style="width:4%"></th><th style="width:25%">Pas</th><th>Què es fa</th><th style="width:16%">Qui</th></tr>
+<tr><td>1</td><td>Reunió de divendres 11/12</td><td>Aprovar les decisions de la secció 13 i lliurar la sol·licitud de dades</td><td>Jordi i la directora</td></tr>
+<tr><td>2</td><td>Congelar la base</td><td>Versió 1.0.0 amb DOI. A partir d'aquí la variable de tractament no es toca</td><td>Claude; Jordi aprova</td></tr>
+<tr><td>3</td><td>Pre-registre a OSF</td><td>Hipòtesis, mostra, prova principal, llista de robusteses, potència i regles d'exclusió. Declara la prova pilot amb dades de Yahoo. <b>Ha de tenir data anterior a la descàrrega de les rendibilitats</b></td><td>Claude redacta; Jordi el registra</td></tr>
+<tr><td>4</td><td>Programes amb dades sintètiques</td><td>Escric tots els programes contra el format de la secció 11, i un generador de dades inventades amb el mateix format per provar-los de punta a punta</td><td>Claude</td></tr>
+<tr><td>5</td><td>Descàrrega</td><td>En l'ordre de la secció 11.2</td><td>Jordi o la biblioteca</td></tr>
+<tr><td>6</td><td>Comprovació dels fitxers</td><td>Un programa comprova estructura, cobertura i valors impossibles. La sortida no conté cap dada d'empresa: només recomptes i avisos</td><td>Jordi l'executa</td></tr>
+<tr><td>7</td><td>Neteja i variables</td><td>Filtres de l'annex B i variables de l'annex A</td><td>Jordi l'executa</td></tr>
+<tr><td>8</td><td>Anàlisi</td><td>Blocs A a L. Primer la prova principal, tal com està pre-registrada; després la resta</td><td>Jordi l'executa</td></tr>
+<tr><td>9</td><td>Redacció</td><td>Taules i figures surten dels programes. Qualsevol anàlisi no pre-registrada es marca com a exploratòria</td><td>Jordi, amb Claude</td></tr>
+</table>
+<div class="box"><p style="margin:0"><b>Què veig jo i què no.</b> Veig els programes, el format dels fitxers i les dades sintètiques. No veig mai cap fitxer de LSEG ni cap valor d'una empresa. Si la directora ho accepta, puc veure resultats agregats (taules de coeficients i recomptes) per ajudar a interpretar-los i a redactar.</p></div>
+
+<h2>13. Decisions per a divendres</h2>
+<table class="keep">
+<tr><th style="width:4%"></th><th style="width:30%">Decisió</th><th>Recomanació</th><th style="width:15%">Qui decideix</th></tr>
+<tr><td>1</td><td>Calendari de les carteres</td><td>Novembre a octubre com a principal; l'any natural (D20) com a robustesa</td><td>Directora</td></tr>
+<tr><td>2</td><td>Hipòtesis H4 i H5</td><td>Afegir-les com a secundàries</td><td>Directora</td></tr>
+<tr><td>3</td><td>Pre-registre</td><td>A OSF, abans de la descàrrega</td><td>Directora</td></tr>
+<tr><td>4</td><td>Abast de la sol·licitud</td><td>Els set blocs, per als tres articles</td><td>Directora i biblioteca</td></tr>
+<tr><td>5</td><td>Moneda principal</td><td>Dòlars, amb els factors públics; euros i factors propis com a robustesa</td><td>Directora</td></tr>
+<tr><td>6</td><td>Fundador transformador a la variable principal</td><td>Mantenir-lo a la principal amb el llindar que surti del lot 36, i tots els resultats també sense. La corba d'especificacions ho mostra tot</td><td>Directora</td></tr>
+<tr><td>7</td><td>Resultats agregats i IA</td><td>Permetre coeficients i recomptes; mai dades d'empresa</td><td>Directora</td></tr>
+<tr><td>8</td><td>Revista objectiu</td><td>Decidir el nivell abans de redactar: condiciona l'extensió i quines proves van al text i quines a l'annex</td><td>Jordi i la directora</td></tr>
+<tr><td>9</td><td>Dipòsit de la base i del codi</td><td>Base i codi públics amb DOI; dades de LSEG, no (la llicència no ho permet)</td><td>Directora</td></tr>
+</table>
+
+<h2 class="pb">Annex A. Variables construïdes</h2>
+<p>Totes es calculen per programa a partir dels blocs. La columna «Bloc» diu d'on surt cada una.</p>
+<table>
+<tr><th style="width:21%">Variable</th><th>Definició</th><th style="width:9%">Bloc</th></tr>
+<tr><td>Rendibilitat mensual</td><td>Variació de l'índex de rendibilitat total (dividends bruts reinvertits) entre dos finals de mes, en dòlars. Neta dels filtres de l'annex B</td><td>1</td></tr>
+<tr><td>Rendibilitat en excés</td><td>Rendibilitat menys el tipus sense risc (lletra del Tresor dels EUA a un mes en dòlars; tipus a un mes de l'euro en euros)</td><td>1, 6, French</td></tr>
+<tr><td>Rendibilitat de sortida</td><td>Des de l'últim preu vàlid fins al cobrament: preu de l'oferta en adquisicions; −30 % si la sortida és per mal rendiment i no hi ha preu; −100 % com a cota</td><td>1, 5, mà</td></tr>
+<tr><td>Capitalització</td><td>Valor de mercat de totes les classes d'accions de l'empresa el 31/10, en dòlars</td><td>1</td></tr>
+<tr><td>Valor comptable sobre preu</td><td>Patrimoni dels accionistes ordinaris més impostos diferits, de l'últim exercici tancat abans del 30/6, dividit per la capitalització. Dues versions: capitalització del desembre anterior i del 31/10</td><td>1, 2</td></tr>
+<tr><td>Moment</td><td>Rendibilitat acumulada dels dotze mesos anteriors al 31/10, sense l'últim mes</td><td>1</td></tr>
+<tr><td>Rendibilitat operativa</td><td>Vendes menys cost de vendes, despeses generals i interessos, sobre patrimoni. Alternativa: benefici brut sobre actius. Per a bancs i asseguradores: benefici net sobre patrimoni</td><td>2</td></tr>
+<tr><td>Inversió</td><td>Creixement dels actius totals entre els dos últims exercicis</td><td>2</td></tr>
+<tr><td>Beta</td><td>Pendent de la rendibilitat de l'acció sobre la de l'índex: 60 mesos (mínim 24) i, com a alternativa, 12 mesos de dades diàries amb retards</td><td>1, 6</td></tr>
+<tr><td>Volatilitat específica</td><td>Desviació dels residus diaris d'un model de tres factors, dotze mesos</td><td>1</td></tr>
+<tr><td>Liquiditat</td><td>Mesura d'Amihud (rendibilitat absoluta sobre volum en diners), percentatge de dies sense canvi de preu i diferencial entre compra i venda</td><td>1</td></tr>
+<tr><td>Edat de l'empresa</td><td>Anys des de la fundació. De la nostra base quan hi és; si no, de LSEG</td><td>base, 0</td></tr>
+<tr><td>Anys de cotització</td><td>Anys des del primer preu o de la sortida a borsa</td><td>0</td></tr>
+<tr><td>Q de Tobin</td><td>(Actius − patrimoni comptable + capitalització) / actius</td><td>1, 2</td></tr>
+<tr><td>Rendibilitat sobre actius</td><td>Resultat d'explotació (i, com a alternativa, benefici net) sobre els actius de l'exercici anterior</td><td>2</td></tr>
+<tr><td>Intensitat d'R+D</td><td>Despesa d'R+D sobre vendes. Si no consta, zero amb una variable que ho marca. Versió ampliada: més les altes de desenvolupament capitalitzat</td><td>2</td></tr>
+<tr><td>Altres controls</td><td>Deute sobre actius, efectiu sobre actius, inversió en immobilitzat sobre actius, creixement de vendes, si paga dividend</td><td>2</td></tr>
+<tr><td>Sorpresa de resultats</td><td>Benefici per acció real menys el consens previ, sobre el preu. Rendibilitat anormal dels tres dies al voltant de l'anunci, respecte de l'índex</td><td>1, 3, 6</td></tr>
+<tr><td>Expectatives dels analistes</td><td>Nombre d'analistes, dispersió, revisions i creixement previst a llarg termini</td><td>3</td></tr>
+<tr><td>CEO propietari</td><td>El CEO, directament, per un vehicle o amb la família propera, té el 5 % o més del capital o dels vots</td><td>lot 36</td></tr>
+<tr><td>Estructura de propietat</td><td>Capital flotant, participació del primer accionista, participacions estratègiques per tipus, doble classe d'accions i diferència entre vots i capital</td><td>4</td></tr>
+<tr><td>Sector i país</td><td>Supersector ICB i país de cotització. Per a l'H2: tecnologia i salut contra la resta</td><td>0</td></tr>
+</table>
+<p>Les ràtios comptables es retallen a l'1 % i al 99 % de cada any. Les empreses amb patrimoni negatiu surten del càlcul del valor comptable sobre preu, no de la mostra.</p>
+
+<h2>Annex B. Filtres de qualitat de les dades de mercat</h2>
+<p>Datastream té errors coneguts i documentats. Els filtres següents són els habituals a la literatura internacional i s'apliquen per programa, amb un recompte de quantes observacions toca cada un.</p>
+<table>
+<tr><th style="width:30%">Problema</th><th>Filtre</th></tr>
+<tr><td>Preu repetit després de sortir de borsa</td><td>Datastream repeteix l'últim valor indefinidament. S'eliminen tots els mesos des del final cap enrere fins a l'últim canvi de preu, i es contrasta amb la data de sortida del bloc 5</td></tr>
+<tr><td>Errors que es corregeixen sols</td><td>Si la rendibilitat d'un mes o la de l'anterior passa del 300 % i la de tots dos junts és inferior al 50 %, s'eliminen totes dues</td></tr>
+<tr><td>Rendibilitats impossibles</td><td>Mensuals per sobre del 990 % i diàries per sobre del 200 %: es marquen i es revisen una a una; al nostre univers n'hi hauria d'haver molt poques</td></tr>
+<tr><td>Dies festius</td><td>Es treuen els dies en què més del 90 % de les accions d'una borsa no canvien de preu</td></tr>
+<tr><td>Classe d'acció equivocada</td><td>Es fa servir la línia que té l'ETF (el nostre ISIN). La capitalització és la de tota l'empresa</td></tr>
+<tr><td>Canvis de moneda, d'ISIN o de nom</td><td>Es busquen salts de capitalització superiors al 50 % en un mes sense rendibilitat equivalent i es revisen</td></tr>
+<tr><td>Dividends i ampliacions</td><td>Per a 20 empreses a l'atzar es compara la rendibilitat total de Datastream amb la calculada a partir de preus i dividends publicats per l'emissor</td></tr>
+<tr><td>Comptes anuals</td><td>Exercicis de durada diferent de dotze mesos, canvis de moneda de presentació i dades duplicades: es marquen</td></tr>
+</table>
+
+<h2>Annex C. Mètodes estadístics, amb detall</h2>
+<table>
+<tr><th style="width:20%">Prova</th><th>Detall tècnic</th></tr>
+<tr><td>Carteres (bloc B)</td><td>Regressió de sèrie temporal amb 120 mesos. Errors de Newey-West amb 4 retards. Com que la mostra és curta, també valors p per remostreig de blocs (10.000 repeticions). S'informa de F − NF, i de F i NF per separat</td></tr>
+<tr><td>Fama-MacBeth (bloc C)</td><td>120 regressions de secció creuada, unes 580 empreses cada una. Mitjana temporal dels coeficients amb errors de Newey-West. Controls retallats a l'1 % i al 99 % cada mes</td></tr>
+<tr><td>Panell (bloc C)</td><td>Rendibilitat de novembre a octubre sobre fundador-CEO, controls i efectes fixos de sector per any i de país per any. Errors agrupats per empresa; amb només deu anys, l'agrupació per any es comprova amb remostreig «wild»</td></tr>
+<tr><td>Factors propis (bloc D)</td><td>Cada 31/10, les empreses de l'índex s'ordenen per mida (mediana) i per cada característica (terços). Cada factor és la diferència entre carteres extremes, ponderades per capitalització</td></tr>
+<tr><td>Ajust per característiques (bloc D)</td><td>Nou carteres de referència (tres de mida per tres de valoració) dins de l'índex, d'unes 65 empreses cada una. Alternativa: ajust pel supersector</td></tr>
+<tr><td>Interaccions (bloc E)</td><td>Fundador-CEO multiplicat per cada característica, a les regressions del bloc C. Es corregeix per proves múltiples (Holm) dins de cada família d'hipòtesis secundàries</td></tr>
+<tr><td>Anuncis (bloc F)</td><td>Rendibilitat anormal acumulada del dia anterior al posterior a l'anunci, respecte de l'índex. Es calcula quina part de la diferència anual entre grups es guanya en aquests dies</td></tr>
+<tr><td>Propietat (bloc G)</td><td>Quatre grups excloents: fundador-CEO, CEO propietari no fundador, CEO hereu i la resta. Carteres i regressions amb els quatre</td></tr>
+<tr><td>Valoració (bloc H)</td><td>Regressions agrupades amb efectes fixos de sector per any i de país, errors agrupats per empresa. Els efectes fixos d'empresa només com a secundari: hi ha 25 canvis d'estat a tot el panell</td></tr>
+<tr><td>Successions (bloc I)</td><td>Model de mercat estimat entre 250 i 30 dies abans. Rendibilitat anormal acumulada de −1 a +1 i de −1 a +5 dies. Prova t de secció creuada i prova de signes, perquè només són 21 casos</td></tr>
+<tr><td>Corba d'especificacions (bloc J)</td><td>Totes les combinacions de definició del tractament (més de 30), model de factors (5), ponderació (3), moneda (2) i tractament de les sortides (2): unes 1.800 estimacions. S'informa de la mediana, de quantes són positives i de quantes significatives, i es compara amb el que sortiria per atzar</td></tr>
+<tr><td>Permutacions (bloc K)</td><td>5.000 reassignacions de la marca de fundador dins de cada estrat (supersector, grup de països i terç d'antiguitat a borsa), mantenint el nombre de tractats per any. El valor p és la proporció de reassignacions amb un alfa igual o superior al real</td></tr>
+<tr><td>Error de classificació (bloc L)</td><td>1.000 simulacions amb l'1 %, el 3 % i el 5 % d'etiquetes canviades, a l'atzar i també només en un sentit. S'informa de l'alfa mitjà i de quant s'atenua</td></tr>
+<tr><td>Potència</td><td>Error estàndard de l'alfa ≈ volatilitat residual / √120. Alfa mínim detectable (potència del 80 %, significació del 5 %) ≈ 2,8 vegades l'error estàndard. Es recalcula amb la volatilitat real abans de mirar l'alfa</td></tr>
+</table>
+
+<h2 class="pb">Annex D. Referències i què n'hem pogut comprovar</h2>
+<p>«Text» vol dir que hem llegit l'article sencer; «resum», només el resum; «no llegit», que la referència ve d'una altra font i s'ha de llegir abans de citar-la.</p>
+<table>
+<tr><th style="width:33%">Referència</th><th>Què aporta al disseny</th><th style="width:9%">Llegit</th></tr>
+<tr><td>Fahlenbrach (2009), <i>Journal of Financial and Quantitative Analysis</i> 44(2)</td><td>Estudi de referència. Estats Units, 1993-2002, uns 150 fundadors-CEO per any. Alfa de quatre factors de la cartera de fundadors: 0,89 al mes per capitalització i 0,69 per igual. No explica la prima ni amb sorpreses de resultats ni amb risc</td><td>Text</td></tr>
+<tr><td>Lauterbach (2025), «Family firms, founders, and the cross-section of stock returns», <i>Journal of Family Business Strategy</i> 16(4)</td><td>Competidor directe. Proposa el fundador-CEO com a factor de risc. Segons extractes no comprovats: S&amp;P 1500, rendibilitats 1997-2012. Accés obert: <b>cal llegir-lo sencer</b></td><td>Resum</td></tr>
+<tr><td>Eugster i Isakov (2019), <i>Journal of Banking &amp; Finance</i> 107 (versió de treball)</td><td>Única evidència europea llegida. Suïssa, 2003-2013, unes cinc empreses de fundador-CEO per any: res significatiu. Prova de sorpreses de resultats com la del bloc F</td><td>Text</td></tr>
+<tr><td>von Lilienfeld-Toal i Ruenzi (2014), <i>Journal of Finance</i> 69(3)</td><td>Prima dels CEO amb molta participació (més del 10 %): del 3,5 % al 6,2 % anual. Motiva l'H5. Falta comprovar com tracten els fundadors</td><td>Resum</td></tr>
+<tr><td>Sraer i Thesmar (2007), <i>Journal of the European Economic Association</i> 5(4)</td><td>Empreses familiars a França. Les seves carteres en temps calendari són de compradors en adquisicions, no una prova de la prima del fundador: s'ha de corregir a la metodologia</td><td>Text</td></tr>
+<tr><td>Villalonga i Amit (2006); Adams, Almeida i Ferreira (2009)</td><td>Fundadors i valor de l'empresa (bloc H)</td><td>Text</td></tr>
+<tr><td>Cremers, Petajisto i Zitzewitz (2012), <i>Critical Finance Review</i> 2</td><td>Fins i tot l'S&amp;P 500 té alfa amb els factors habituals. Justifica la diferència de carteres dins de l'índex i els factors propis (bloc D)</td><td>Text</td></tr>
+<tr><td>Fama i French: factors d'Europa (biblioteca de dades de Kenneth French)</td><td>Factors en dòlars, 16 països, sobre la lletra del Tresor dels Estats Units. Dades fins a l'octubre del 2026</td><td>Text</td></tr>
+<tr><td>Jensen, Kelly i Pedersen (2023), <i>Journal of Finance</i> 78(5); AQR</td><td>Factors públics per regió i per mida d'empresa; qualitat i beta baixa</td><td>Resum i web</td></tr>
+<tr><td>Harvey, Liu i Zhu (2016), <i>Review of Financial Studies</i> 29(1)</td><td>Un factor nou hauria de superar un estadístic t de 3. Motiva el pre-registre i la prova principal única</td><td>Text</td></tr>
+<tr><td>Fama (1998); Mitchell i Stafford (2000)</td><td>Per què carteres en temps calendari i no rendibilitats acumulades de comprar i mantenir</td><td>Text i resum</td></tr>
+<tr><td>La Porta, Lakonishok, Shleifer i Vishny (1997); Engelberg, McLean i Pontiff (2018)</td><td>Prova dels anuncis de resultats per distingir risc d'error de valoració (bloc F)</td><td>Resum</td></tr>
+<tr><td>Simonsohn, Simmons i Nelson (2020), <i>Nature Human Behaviour</i> 4</td><td>Corba d'especificacions (bloc J)</td><td>Resum</td></tr>
+<tr><td>Conley i Taber (2011); MacKinnon i Webb (2018)</td><td>Inferència amb pocs tractats (blocs I i K)</td><td>Text</td></tr>
+<tr><td>Mahajan (2006); Lewbel (2007)</td><td>Un error de classificació en una variable binària atenua l'efecte (bloc L)</td><td>Resum</td></tr>
+<tr><td>Ince i Porter (2006); Schmidt i altres (2011, 2019); Landis i Skouras (2021)</td><td>Errors de Datastream i filtres (annex B). Els llindars s'han llegit a Schmidt i altres</td><td>Text (Schmidt); la resta, no llegit</td></tr>
+<tr><td>Shumway (1997), <i>Journal of Finance</i> 52(1)</td><td>Les sortides de borsa per mal rendiment amaguen pèrdues (−30 %)</td><td>Text</td></tr>
+<tr><td>Lee, Hwang i Chen (2017); Lawrence, Nishikawa i Upadhyay (2024)</td><td>Fundadors massa optimistes en les seves previsions; més risc operatiu i menys de financer. Per a la discussió</td><td>Resum</td></tr>
+</table>
+<p class="small">Els detalls, amb les cites literals i els enllaços, són a <code>docs/article1/literatura_a1.md</code> i a <code>docs/article1/lseg_camps_verificats.md</code>.</p>
+
+</body></html>
