@@ -1,10 +1,10 @@
 # Lot de correcció 12: columnes derivades recalculades
 
-- **Proposta:** Claude, 8/12/2026. **Estat:** preparat, **no aplicat**. Cal l'OK de Jordi.
+- **Proposta:** Claude, 8/12/2026. **Estat:** aplicat en aquesta branca. Jordi l'aprova en fusionar el PR.
 - **Canvis:** [`correccio12_canvis.csv`](correccio12_canvis.csv), **556 cel·les a 59 files** (`CO12-001` a `CO12-556`). No canvia `FounderCEO`, `ceos` ni `marques`, ni cap columna primària.
 - **D'on surt:** `python3 estat/derivades.py --canvis lots/correccio12_canvis.csv`. L'script recalcula les 28 columnes derivades de la base a partir dels camps primaris. La regla de cada columna i la seva font són a [`docs/COLUMNES_DERIVADES.md`](../docs/COLUMNES_DERIVADES.md).
-- **Prova en sec:** `python3 estat/aplica_canvis.py lots/correccio12_canvis.csv` no troba cap discrepància de `valor_actual` al CSV ni a l'xlsx. Amb els canvis aplicats, `python3 estat/derivades.py --comprova` dona 0 diferències.
-- **Com s'aplica:** `python3 estat/aplica_canvis.py lots/correccio12_canvis.csv --aplica --origen correccio12_claude`. Després cal regenerar l'estat, les robusteses, el dashboard i el manifest. Un cop aplicat, `estat/derivades.py --comprova` es pot afegir al CI.
+- **Aplicació:** `python3 estat/aplica_canvis.py lots/correccio12_canvis.csv --aplica --origen correccio12_claude`: CSV, xlsx, 188 entrades al registre i 17 fitxes. Després, `python3 estat/derivades.py --comprova` dona 0 diferències (queden 46 cel·les amb decisió pendent, que conserven el valor que tenien).
+- **Control nou al CI:** `estat/derivades.py --comprova` s'afegeix a `.github/workflows/valida_pr.yml`. A partir d'ara, un PR que canviï una etiqueta sense recalcular les derivades no passa la comprovació. Per recalcular-les: `python3 estat/derivades.py --canvis lots/<lot>_canvis.csv`.
 
 ## Per què
 
