@@ -72,3 +72,9 @@ Entitat rellevant: South West Water (South West Water Authority, autoritat publi
 ## Lot 23 · pas3b_cerca
 
 - **L23-GB00BNNTLN49-F01** · fundador · 2021-2025 · [V] · `e`. «The Group’s history can be traced back to 1989, following the privatisation of the water industry in England and Wales. Pennon, then known as South West Water plc, was one of ten water and sewerage companies whose shares were ﬂoated on the London Stock Exchange.» [Font original](https://www.pennon-group.co.uk/sites/default/files/attachments/project-moat-final-submission-29-jan-25-clean.pdf).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BNNTLN49-F01** · fundador · 2021-2025 · [V] · `d`. «The Company was incorporated and registered in England and Wales with the name South West Water plc on 1 April 1989 as a public company limited by shares with registered number 02366640.» [Font original](https://www.pennon-group.co.uk/sites/default/files/attachments/project-moat-final-submission-29-jan-25-clean.pdf).
+- **L34-GB00BNNTLN49-F02** · fundador · 2021-2025 · [V] · `d`. «She was appointed to the Board in February 2015 as Chief Finance Officer, having joined the Group as Finance Director of South West Water in 2007.» [Font original](https://www.pennon-group.co.uk/system/files/uploads/financialdocs/Pennon-AR-2022.pdf).
+- **L34-GB00BNNTLN49-F03** · fundador · 2021-2025 · [V] · `d`. «Susan has also held a number of other senior roles in the water sector, including at Yorkshire Water.» [Font original](https://www.pennon-group.co.uk/system/files/uploads/financialdocs/Pennon-AR-2022.pdf).

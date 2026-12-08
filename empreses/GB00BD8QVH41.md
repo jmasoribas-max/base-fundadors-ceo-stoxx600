@@ -65,3 +65,7 @@ Entitat rellevant: Bass (cervesera de Burton-on-Trent, 1777), predecessora direc
 
 - **L27-GB00BD8QVH41-C01** · 2017 · [V] · `evidencia_ceo` (`R1`). «Keith Barr Chief Executive» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/163854438.pdf).
 - **L27-GB00BD8QVH41-C02** · 2018 · [V] · `evidencia_ceo` (`R1`). «Keith Barr Chief Executive» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/212939237.pdf).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BD8QVH41-F01** · fundador · 2017-2018 · [V] · `e`. «2003 IHG is born Six Continents plc splits into two, creating a separate hotels and soft drinks company named InterContinental Hotels Group plc (IHG)» [Font original](https://www.ihgplc.com/en/about-us/our-history).

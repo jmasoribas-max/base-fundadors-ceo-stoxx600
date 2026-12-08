@@ -94,3 +94,8 @@ Entitat rellevant: Intermediate Capital Group (fundada el 1989 al Regne Unit; IC
 - **L22-GB00BYT1DJ19-F05** · fundador · 2017-2025 · [V] · `b`. «Date of birth August 1968» [Font original](https://find-and-update.company-information.service.gov.uk/officers/3gWJo7ltaEw3XidiFFudTPyNHZs/appointments).
 - **L22-GB00BYT1DJ19-F06** · fundador · 2017-2025 · [V] · `d`. «Benoît joined ICG in Paris in September 2002» [Font original](https://www.icgam.com/people/benoit-durteste/).
 - **L22-GB00BYT1DJ19-F07** · fundador · 2017-2025 · [V] · `d`. «After two years as an officer in the French navy, Benoît started his career in the Leveraged Finance division of BNP Paribas and later worked in GE Capital’s Telecom and Media Private Equity team in London and in Structured Finance for Swiss Re. He returned to Paris in 2002 to join ICG’s expanding French activities.» [Font original](https://www.icgam.com/people/benoit-durteste/).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BYT1DJ19-C01** · ceo · 2021 · [V] · `R1`. «Benoît Durteste has been ICG’s Chief Executive Officer and Chief Investment Officer since 2017.» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000053190/NI-000053190.pdf).
+- **L34-GB00BYT1DJ19-C02** · ceo · 2023-2024 · [V] · `R1`. «Benoît Durteste has been ICG’s Chief Executive Officer and Chief Investment Officer since 2017.» [Font original](https://www.icgam.com/wp-content/uploads/2026/06/ICG-Annual-Report-and-Accounts-2026_BW.pdf).

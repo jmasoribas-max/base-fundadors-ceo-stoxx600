@@ -60,3 +60,7 @@ Entitat rellevant: Allied Irish Banks, p.l.c., constituida el 1966 per l amalgam
 
 - **L22-IE00BYSZ9G33-F01** · fundador · 2017 · [V] · `d`. «He later became Group Finance Director and Commercial Director with ESB, until he left to join AIB.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/137374878.pdf).
 - **L22-IE00BYSZ9G33-F02** · fundador · 2017 · [V] · `d`. «Mr Byrne was appointed Chief Executive Officer in May 2015. He joined the Company in May 2010 as Group Chief Financial Officer and member of AIB’s Leadership Team and was co-opted to the Board on 24 June 2011.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/137374878.pdf).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-IE00BYSZ9G33-C01** · ceo · 2017 · [V] · `R1`. «Bernard Byrne—Chief Executive Officer, Executive Director Mr Byrne was appointed Chief Executive Officer in May 2015.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/137374878.pdf).

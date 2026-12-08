@@ -118,3 +118,12 @@ Entitat rellevant: Spirax-Sarco (negoci fundat el 1888; holding Spirax-Sarco Eng
 ## Lot 22 · pas3_cerca
 
 - **L22-GB00BWFGQN14-F01** · fundador · 2016-2023 · [V] · `b`. «ANDERSON, Nicholas John Correspondence address Charlton House, 15 Cirencester Road, Charlton Kings, Cheltenham, Glos, England, GL53 8ER Role Resigned Director Date of birth January 1961 Appointed on 15 March 2012» [Font original](https://find-and-update.company-information.service.gov.uk/company/00596337/officers).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BWFGQN14-C01** · ceo · 2022 · [V] · `R1`. «Nicholas Anderson, Group Chief Executive, commenting on the results said» [Font original](https://www.investegate.co.uk/announcement/rns/spirax-group-plc--spx/2022-full-year-results/7389148).
+- **L34-GB00BWFGQN14-C02** · ceo · 2023 · [V] · `R1`. «I took over as Group Chief Executive Officer of Spirax-Sarco Engineering (now rebranded Spirax Group) on 16th January 2024, following Nick Anderson's retirement.» [Font original](https://www.investegate.co.uk/announcement/rns/spirax-group-plc--spx/2023-full-year-results/8075082).
+- **L34-GB00BWFGQN14-C03** · ceo · 2023 · [V] · `R1`. «Nicholas Anderson, Group Chief Executive, commenting on the results said» [Font original](https://www.investegate.co.uk/announcement/rns/spirax-group-plc--spx/2023-half-year-results/7687205).
+- **L34-GB00BWFGQN14-C04** · ceo · 2024 · [V] · `R1`. «Nimesh Patel, Group Chief Executive Officer, commenting on the results said» [Font original](https://www.investegate.co.uk/announcement/rns/spirax-group-plc--spx/2024-full-year-results/8772227).
+- **L34-GB00BWFGQN14-C05** · ceo · 2025 · [V] · `R1`. «Nimesh Patel, Group Chief Executive Officer, commenting on the results said» [Font original](https://www.investegate.co.uk/announcement/rns/spirax-group-plc--spx/2025-full-year-results/9465726).
+- **L34-GB00BWFGQN14-F01** · fundador · 2016-2025 · [V] · `b`. «Incorporated on 1 January 1958» [Font original](https://find-and-update.company-information.service.gov.uk/company/00596337).

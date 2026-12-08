@@ -56,3 +56,8 @@ No consten pendències específiques d'aquesta empresa als fitxers d'origen d'aq
 ## Lot 27 · Cites de CEO extretes dels documents de l'exercici
 
 - **L27-GB00BLNN3L44-C01** · 2016 · [V] · `evidencia_ceo` (`R1`). «CEO Richard Cousins» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/155905197.pdf).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BLNN3L44-F01** · fundador · 2016 · [NV] · `d`. «Previous company names Name Period COMPASS DEMERGER LIMITED 29 Sep 2000 - 30 Nov 2000» [Font original](https://find-and-update.company-information.service.gov.uk/company/04083914).
+- **L34-GB00BLNN3L44-F02** · fundador · 2016 · [V] · `d`. «COUSINS, Richard John Correspondence address Compass House, Guildford Street, Chertsey, Surrey, KT16 9BQ Role Resigned Director Date of birth March 1959 Appointed on 2 May 2006 Resigned on 31 December 2017» [Font original](https://find-and-update.company-information.service.gov.uk/company/04083914/officers).

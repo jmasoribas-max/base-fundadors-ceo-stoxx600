@@ -71,3 +71,7 @@ Entitat rellevant: GlaxoSmithKline plc (fusio de Glaxo Wellcome plc i SmithKline
 
 - **L22-GB00BN7SWP63-F01** · fundador · 2022-2025 · [V] · `d`. «Emma joined GSK in 2010 from L'Oreal, having worked for 17 years in a variety of roles in Paris, London, New York and Shanghai.» [Font original](https://gsk.com/media/ryjnw2s3/annual-report-2022.pdf).
 - **L22-GB00BN7SWP63-F02** · fundador · 2022-2025 · [V] · `d`. «In January 2000, it was announced that Glaxo Wellcome plc was to merge with SmithKline Beecham plc to form GlaxoSmithKline plc.» [Font original](https://www.gsk.com/en-gb/company/history-and-heritage/).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BN7SWP63-C01** · ceo · 2022 · [NV] · `R1`. «Dame Emma Walmsley Skills and experience Chief Executive Officer Prior to her appointment as GSK’s CEO, Emma was the CEO of GSK Consumer Healthcare» [Font original](https://gsk.com/media/ryjnw2s3/annual-report-2022.pdf).

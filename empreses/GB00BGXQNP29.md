@@ -143,3 +143,7 @@ Entitat rellevant: Pearl (Pearl Loan Company, 1857; Pearl Assurance), negoci ope
 ## Lot 22 · pas3_cerca
 
 - **L22-GB00BGXQNP29-F01** · fundador · 2019 · [V] · `b`. «BANNISTER, Clive Christopher Roger Correspondence address 1 Wythall Green Way, Wythall, Birmingham, United Kingdom, B47 6WG Role Resigned Director Date of birth October 1958» [Font original](https://find-and-update.company-information.service.gov.uk/company/11606773/officers).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BGXQNP29-F01** · fundador · 2019 · [V] · `d`. «Clive Bannister joined Phoenix Group on 7 February 2011 and was appointed to the Board as a Director on 28 March 2011.» [Font original](https://library.standardlife.co.uk/annual-report-2019.pdf).

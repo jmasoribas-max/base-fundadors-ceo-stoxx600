@@ -85,3 +85,8 @@ Entitat rellevant: Bass (cervesera de Burton-on-Trent, 1777), predecessora direc
 - **L27-GB00BHJYC057-C01** · 2019 · [V] · `evidencia_ceo` (`R1`). «IHG CEO Keith Barr» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/267041666.pdf).
 - **L27-GB00BHJYC057-C02** · 2020 · [V] · `evidencia_ceo` (`R1`). «Keith Barr Chief Executive» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000020445/NI-000020445.pdf).
 - **L27-GB00BHJYC057-C03** · 2022 · [V] · `evidencia_ceo` (`R1`). «Keith Barr Chief Executive» [Font original](https://filings.xbrl.org/2138007ZFQYRUSLU3J98/2022-12-31/ESEF/GB/0/2138007ZFQYRUSLU3J98-2022-12-31/reports/2138007ZFQYRUSLU3J98-2022-12-31-T01.html).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BHJYC057-X01** · context · 2019-2022 · [V] · `context`. «Keith stood down from the Board, the Executive Committee and his role as Chief Executive Officer on 30 June 2023» [Font original](https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/annual-report/2023/ihg-2023-annual-report-and-form-20-f.pdf).
+- **L34-GB00BHJYC057-F01** · fundador · 2019-2025 · [V] · `e`. «2003 IHG is born Six Continents plc splits into two, creating a separate hotels and soft drinks company named InterContinental Hotels Group plc (IHG), and a retail business called Mitchells & Butlers plc.» [Font original](https://www.ihgplc.com/en/about-us/our-history).

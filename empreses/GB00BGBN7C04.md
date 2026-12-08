@@ -58,3 +58,8 @@ No consten pendències específiques d'aquesta empresa als fitxers d'origen d'aq
 ## Lot 27 · Cites de CEO extretes dels documents de l'exercici
 
 - **L27-GB00BGBN7C04-C01** · 2023 · [V] · `evidencia_ceo` (`R1`). «Patrick Coveney Group Chief» [Font original](https://data.fca.org.uk/artefacts/NSM/Portal/NI-000109682/NI-000109682.pdf).
+
+## Lot 34 · revisio_empreses_fase2
+
+- **L34-GB00BGBN7C04-F01** · fundador · 2019 · [V] · `d`. «SMITH, Simon Mark Correspondence address Jamestown Wharf, 32 Jamestown Road, London, United Kingdom, NW1 7HW Role Resigned Director Date of birth January 1972 Appointed on 20 November 2018 Resigned on 24 December 2021» [Font original](https://find-and-update.company-information.service.gov.uk/company/05735966/officers).
+- **L34-GB00BGBN7C04-F02** · fundador · 2023 · [V] · `d`. «COVENEY, Patrick Francis Correspondence address Jamestown Wharf, 32 Jamestown Road, London, United Kingdom, NW1 7HW Role Active Director Date of birth October 1970 Appointed on 31 March 2022» [Font original](https://find-and-update.company-information.service.gov.uk/company/05735966/officers).
