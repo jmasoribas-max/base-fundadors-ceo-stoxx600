@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<title>Base de fundadors-CEO: estat i full de ruta</title>
+<style>
+  @page { size: A4; margin: 17mm 16mm 18mm 16mm; }
+  :root { --ink:#1b1f24; --muted:#5a6470; --line:#d5dae0; --soft:#f3f5f7; --accent:#1f4e79; --accent-soft:#e8eff6; --warn:#8a5a00; --warn-soft:#fbf3e0; --ok:#1e6b3a; --ok-soft:#e7f3ea; }
+  * { box-sizing: border-box; }
+  body { font-family: Inter, "DejaVu Sans", sans-serif; font-size: 9.6pt; line-height: 1.42; color: var(--ink); margin: 0; }
+  h1 { font-size: 21pt; line-height: 1.15; margin: 0 0 4pt; letter-spacing: -0.01em; }
+  h2 { font-size: 13.5pt; margin: 20pt 0 6pt; padding-bottom: 3pt; border-bottom: 1.5pt solid var(--accent); color: var(--accent); break-after: avoid; }
+  h3 { font-size: 10.8pt; margin: 12pt 0 4pt; break-after: avoid; }
+  h4 { font-size: 9.6pt; margin: 9pt 0 2pt; break-after: avoid; }
+  p { margin: 0 0 6pt; }
+  ul, ol { margin: 0 0 6pt; padding-left: 15pt; }
+  li { margin-bottom: 2.2pt; }
+  .sub { font-size: 11pt; color: var(--muted); margin-bottom: 10pt; }
+  .meta { font-size: 8.4pt; color: var(--muted); border-top: 0.6pt solid var(--line); padding-top: 5pt; margin-bottom: 12pt; }
+  table { width: 100%; border-collapse: collapse; margin: 4pt 0 9pt; font-size: 8.7pt; }
+  th { text-align: left; font-weight: 600; border-bottom: 1pt solid var(--ink); padding: 3pt 5pt 3pt 0; vertical-align: bottom; }
+  td { border-bottom: 0.5pt solid var(--line); padding: 3pt 5pt 3pt 0; vertical-align: top; }
+  td.n, th.n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  tr { break-inside: avoid; }
+  .box { border: 0.8pt solid var(--line); background: var(--soft); border-radius: 4pt; padding: 8pt 10pt; margin: 6pt 0 10pt; break-inside: avoid; }
+  .box.key { background: var(--accent-soft); border-color: #b9cde0; }
+  .box.warn { background: var(--warn-soft); border-color: #e6cf94; }
+  .box.ok { background: var(--ok-soft); border-color: #b7d8c0; }
+  .box h4 { margin-top: 0; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7pt; margin: 8pt 0 10pt; }
+  .kpi { border: 0.8pt solid var(--line); border-radius: 4pt; padding: 7pt 8pt; }
+  .kpi .v { font-size: 17pt; font-weight: 650; line-height: 1.1; letter-spacing: -0.01em; }
+  .kpi .l { font-size: 8pt; color: var(--muted); margin-top: 2pt; }
+  .bar { display: inline-block; height: 7pt; background: var(--accent); border-radius: 0 2pt 2pt 0; vertical-align: middle; }
+  .tag { display: inline-block; font-size: 7.6pt; font-weight: 600; padding: 0.5pt 4.5pt; border-radius: 8pt; border: 0.6pt solid var(--line); white-space: nowrap; }
+  .tag.fet { background: var(--ok-soft); border-color: #b7d8c0; color: var(--ok); }
+  .tag.pend { background: var(--warn-soft); border-color: #e6cf94; color: var(--warn); }
+  .tag.tu { background: var(--accent-soft); border-color: #b9cde0; color: var(--accent); }
+  .step { border-left: 2.2pt solid var(--accent); padding: 1pt 0 1pt 9pt; margin: 8pt 0 10pt; break-inside: avoid; }
+  .step .t { font-weight: 650; font-size: 10pt; }
+  .step .m { font-size: 8.3pt; color: var(--muted); margin: 1pt 0 3pt; }
+  .d2 { background: var(--soft); border-radius: 3pt; padding: 4pt 7pt; margin-top: 3pt; font-size: 8.8pt; }
+  .d2 b { color: var(--accent); }
+  .small { font-size: 8.3pt; color: var(--muted); }
+  code { font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace; font-size: 8.2pt; background: var(--soft); padding: 0 2pt; border-radius: 2pt; }
+  .pb { break-before: page; }
+  a { color: var(--accent); text-decoration: none; }
+  .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12pt; break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<h1>Base de fundadors-CEO de l'STOXX Europe 600 (2016-2025)</h1>
+<div class="sub">Estat actual i full de ruta fins al tancament</div>
+<div class="meta">Document de treball per a Jordi · 8 de desembre de 2026 · Preparat per Claude · Dades de la branca <code>main</code> després del PR #72 (commit <code>1801637</code>). Les xifres surten dels scripts del repositori (<code>estat/estat_files.py</code>, <code>estat/robusteses.py</code>) i del registre de canvis.</div>
+
+<h2 style="margin-top:6pt">1. Resum</h2>
+
+<div class="box key">
+<h4>On som</h4>
+<p style="margin:0">La classificació és estable i ja serveix per començar l'anàlisi i escriure. Encara no serveix per donar xifres definitives: falta una comprovació que pot moure la classe dels fundadors-CEO (el criteri de fundador transformador, pas 1.1), la validació per algú que no sigui un model d'Anthropic, i la feina de tancament. Calculo <b>entre 6 i 8 dies feiners</b> fins a la versió congelada, si les decisions i les fusions de PR es fan el mateix dia. El que marca el ritme no és la meva feina: és l'arxivament a Wayback (3 o 4 dies) i unes 6 hores teves.</p>
+</div>
+
+<div class="kpis">
+  <div class="kpi"><div class="v">6.012</div><div class="l">files empresa-any, de 1.040 empreses. Totes tenen cita de CEO</div></div>
+  <div class="kpi"><div class="v">370</div><div class="l">fundadors-CEO a la mostra principal (6,20 % de 5.967 files), de 92 empreses</div></div>
+  <div class="kpi"><div class="v">0 de 247</div><div class="l">errors d'etiqueta en les dues auditories a cegues (198 + 49 files)</div></div>
+  <div class="kpi"><div class="v">36 %</div><div class="l">de files amb la cita verificada a la còpia arxivada (71 % entre els fundadors-CEO)</div></div>
+</div>
+
+<div class="box"><p style="margin:0"><b>Comparada amb la literatura (secció 4).</b> Cap dels articles de referència llegits desa una font per observació, ni informa d'una taxa d'error ni d'un segon codificador. No s'ha trobat cap de les seves bases publicada, i quan es van publicar no era obligatori. En traçabilitat aquesta base va molt per sobre; el que li falta és un codificador humà.</p></div>
+
+<h3>Camí crític, en cinc blocs</h3>
+<table>
+<tr><th style="width:23%">Bloc</th><th>Què es fa</th><th style="width:13%">Durada</th><th style="width:17%">Pot canviar xifres?</th></tr>
+<tr><td><b>1. Tancar la classificació</b></td><td>Repàs sistemàtic del fundador transformador; lot de marques; files sense prova completa</td><td>2 dies</td><td>Sí (classe positiva)</td></tr>
+<tr><td><b>2. Validació independent</b></td><td>La teva validació humana; un model d'un altre proveïdor sobre els paquets a cegues</td><td>≈ 6 h teves</td><td>Només si hi ha desacords</td></tr>
+<tr><td><b>3. Evidència arxivada</b></td><td>Arxivar i verificar a Wayback les cites pendents; repassar les no trobades</td><td>3-4 dies (en paral·lel)</td><td>No</td></tr>
+<tr><td><b>4. Coherència interna</b></td><td>Recalcular totes les columnes derivades; sector; fitxer d'anàlisi net</td><td>1-2 dies</td><td>Robusteses, sí</td></tr>
+<tr><td><b>5. Documentar i congelar</b></td><td>Metodologia v0.10.11, limitacions, protocol d'IA, versió 1.0.0 amb DOI</td><td>2 dies</td><td>No</td></tr>
+</table>
+
+<h2>2. Estat actual: resultats</h2>
+
+<h3>2.1 La base en xifres</h3>
+<div class="cols2">
+<div>
+<table>
+<tr><th>Classificació</th><th class="n">Files</th></tr>
+<tr><td>Fundador-CEO (<code>1</code>)</td><td class="n">372</td></tr>
+<tr><td>No fundador (<code>0</code>)</td><td class="n">5.608</td></tr>
+<tr><td>Sense CEO individual el 31/10 (8 empreses)</td><td class="n">32</td></tr>
+<tr><td>Sense determinar</td><td class="n">0</td></tr>
+<tr><td><b>Total</b></td><td class="n"><b>6.012</b></td></tr>
+</table>
+<p class="small">Mostra principal: 5.967 files de 1.023 empreses, amb 370 fundadors-CEO i 5.597 no fundadors.</p>
+</div>
+<div>
+<table>
+<tr><th>Any</th><th class="n">Fundadors-CEO</th><th class="n">% de la mostra</th><th style="width:34%"></th></tr>
+<tr><td>2016</td><td class="n">34</td><td class="n">5,7 %</td><td><span class="bar" style="width:37pt"></span></td></tr>
+<tr><td>2017</td><td class="n">30</td><td class="n">5,0 %</td><td><span class="bar" style="width:33pt"></span></td></tr>
+<tr><td>2018</td><td class="n">36</td><td class="n">6,0 %</td><td><span class="bar" style="width:39pt"></span></td></tr>
+<tr><td>2019</td><td class="n">38</td><td class="n">6,4 %</td><td><span class="bar" style="width:41pt"></span></td></tr>
+<tr><td>2020</td><td class="n">45</td><td class="n">7,6 %</td><td><span class="bar" style="width:49pt"></span></td></tr>
+<tr><td>2021</td><td class="n">55</td><td class="n">9,2 %</td><td><span class="bar" style="width:60pt"></span></td></tr>
+<tr><td>2022</td><td class="n">41</td><td class="n">6,9 %</td><td><span class="bar" style="width:45pt"></span></td></tr>
+<tr><td>2023</td><td class="n">34</td><td class="n">5,7 %</td><td><span class="bar" style="width:37pt"></span></td></tr>
+<tr><td>2024</td><td class="n">29</td><td class="n">4,8 %</td><td><span class="bar" style="width:32pt"></span></td></tr>
+<tr><td>2025</td><td class="n">28</td><td class="n">4,7 %</td><td><span class="bar" style="width:31pt"></span></td></tr>
+</table>
+</div>
+</div>
+
+<h3>2.2 Com és la classe dels fundadors-CEO</h3>
+<p>És petita i depèn de definicions. Un tribunal hi posarà el focus, perquè cada empresa pesa: són <b>92 empreses</b> (34 del Regne Unit, 13 de França, 10 d'Alemanya).</p>
+<table>
+<tr><th>Com entra a la classe</th><th class="n">Files</th><th class="n">Empreses</th><th>Què en diria un tribunal</th></tr>
+<tr><td>Una font de l'emissor o de premsa l'anomena fundador</td><td class="n">≈ 330</td><td class="n">≈ 85</td><td>Estàndard a la literatura</td></tr>
+<tr><td>Fundador transformador: pren el control d'una empresa que ja existia i la transforma (criteri Q7)</td><td class="n">40</td><td class="n">7</td><td>La literatura europea el compta com a fundador; l'americana, no (secció 4.4). Cal fixar-ne els llindars i ensenyar els resultats sense</td></tr>
+<tr><td>L'emissor l'anomena fundador, però va entrar després de la fundació (marca D37b)</td><td class="n">35</td><td class="n">11</td><td>Defensable (mana l'emissor), amb robustesa</td></tr>
+<tr><td>Fundador d'una escissió (primer CEO que l'emissor anomena fundador)</td><td class="n">22</td><td class="n">3</td><td>Defensable, amb robustesa</td></tr>
+</table>
+<p class="small">Les tres últimes files se solapen amb la primera en part; no sumen 370.</p>
+
+<h3>2.3 Qualitat de l'evidència</h3>
+<table>
+<tr><th>Requisit</th><th class="n">Files que el compleixen</th><th>Comentari</th></tr>
+<tr><td>Cita de CEO que cobreix el 31/10</td><td class="n">6.012 (100 %)</td><td>5.928 amb un document de l'exercici; 52 només amb un interval (nomenament + document posterior)</td></tr>
+<tr><td>Prova de fundador, o de no fundador completa per parts</td><td class="n">5.978 (99,4 %)</td><td>Falten 34 files d'11 empreses; 54 files només tanquen amb la prova de reserva</td></tr>
+<tr><td>Cita verificada per script a la còpia de Wayback</td><td class="n">2.179 (36,2 %)</td><td>És el coll d'ampolla. No afecta l'etiqueta</td></tr>
+</table>
+<p>El registre té <b>20.270 cites</b> d'11.764 documents; 19.609 són vàlides (el script les ha trobat literalment al document original). El 59 % és en documents de l'emissor, el 20 % en reguladors, el 13 % en plataformes de comunicats i el 3 % en premsa. A la còpia arxivada: 12.273 verificades, 285 no trobades i 7.051 pendents.</p>
+
+<h3>2.4 Verificacions fetes fins ara</h3>
+<table>
+<tr><th style="width:27%">Verificació</th><th style="width:15%">Abast</th><th>Resultat</th></tr>
+<tr><td>Auditoria final a cegues (7/12)</td><td>198 files, 17 estrats</td><td>CEO: 198 de 198. Etiqueta: 196 de 198; les 2 restants són files on faltava la cita, no errors. 1.495 de 1.496 cites obertes són literals</td></tr>
+<tr><td>Revisió completa dels fundadors-CEO i de les files sense CEO (lot 33)</td><td>99 empreses</td><td>86 bé, 9 reparades, 3 decisions (Cellnex, Howden, Evraz), 1 sense obrir (Genmab)</td></tr>
+<tr><td>Revisió completa dels no fundadors (lot 34)</td><td>970 empreses</td><td>1.762 cites noves; 389 cites antigues invalidades; 13 files passen de 0 a 1 per aplicació de criteris (Moncler, Stadler, Wise, 1&amp;1 Drillisch)</td></tr>
+<tr><td>Control a cegues del tram revisat amb el model més ràpid (8/12)</td><td>49 files</td><td><b>CEO: 49 de 49. Etiqueta: 49 de 49. Prova completa: 49 de 49.</b> 364 de 365 cites obertes són literals</td></tr>
+</table>
+<div class="box ok"><p style="margin:0"><b>Lectura.</b> Amb 0 errors en 247 files auditades a cegues, la taxa d'error d'etiqueta és, amb un 95 % de confiança, inferior a l'1,2 % aproximadament. És una aproximació: la mostra és estratificada, no proporcional. I té un límit important: tots els auditors són de la mateixa família de models que va fer la feina.</p></div>
+
+<h3>2.5 Robusteses</h3>
+<p>Les 17 robusteses que calcula el script estan al dia: el percentatge de fundadors-CEO a la mostra principal es mou <b>entre el 5,7 % i el 6,7 %</b> segons el criteri (6,20 % a l'especificació principal). Sense els fundadors transformadors baixa al 5,7 %.</p>
+<div class="box warn"><p style="margin:0"><b>Problema trobat avui.</b> Algunes columnes de robustesa desades a <code>dades/</code> estan desfasades. Per exemple, <code>founderceo_rob_nd_com_1</code> encara compta 405 fundadors-CEO, de quan hi havia 35 files sense determinar que després es van resoldre a 0. Cal recalcular-les totes per script abans de congelar (pas 4.1). No afecta l'etiqueta principal.</p></div>
+
+<h3>2.6 Què queda obert, comptat</h3>
+<table>
+<tr><th>Pendent</th><th class="n" style="width:24%">Quantitat</th><th style="width:9%">Pas</th></tr>
+<tr><td>Parelles CEO-empresa amb etiqueta 0 sense repàs sistemàtic del criteri de fundador transformador</td><td class="n">1.672</td><td>1.1</td></tr>
+<tr><td>Files amb la marca de co-CEO i un sol CEO; altres marques proposades pels revisors</td><td class="n">50 files + ≈ 120 propostes</td><td>1.2</td></tr>
+<tr><td>Files amb incoherència oberta (Knorr-Bremse 2019-2020)</td><td class="n">2</td><td>1.2</td></tr>
+<tr><td>Files de no fundador sense prova completa</td><td class="n">34</td><td>1.3</td></tr>
+<tr><td>Empreses reparades només en part, o sense poder obrir els documents</td><td class="n">22 + 5</td><td>1.4</td></tr>
+<tr><td>Cites pendents de verificar a la còpia arxivada</td><td class="n">7.051</td><td>3.1</td></tr>
+<tr><td>Cites no trobades a la còpia, i còpies il·legibles</td><td class="n">285 + 478</td><td>3.2</td></tr>
+<tr><td>Cites allotjades en un agregador, o amb «[…]»</td><td class="n">139 + 53</td><td>3.3</td></tr>
+<tr><td>Columnes derivades desfasades a <code>dades/</code></td><td class="n">per comptar</td><td>4.1</td></tr>
+<tr><td>Files amb la columna <code>regles</code> diferent de la prova documentada</td><td class="n">3.194</td><td>4.2</td></tr>
+<tr><td>Empreses de la mostra principal sense sector</td><td class="n">59 (85 files)</td><td>4.3</td></tr>
+</table>
+
+<h2 class="pb">3. Què demanaria un tribunal de doctorat</h2>
+<p>M'he posat al seu lloc. Aquestes són les preguntes que faria, què hi podem respondre avui i què falta.</p>
+<table>
+<tr><th style="width:24%">Pregunta</th><th style="width:38%">Què tenim</th><th>Què falta</th></tr>
+<tr><td><b>1. Com definiu «fundador», i per què així?</b></td><td>Metodologia amb regles numerades, lligada a la literatura (Adams, Almeida i Ferreira; Fahlenbrach; Villalonga i Amit; Andres)</td><td>Un text únic (v0.10.11): ara les decisions del 23/11 al 8/12 són en annexos. Fixar els llindars del fundador transformador: la literatura europea el compta, però amb criteris diferents del nostre</td></tr>
+<tr><td><b>2. Com sé que la classificació és fiable?</b></td><td>Dues auditories a cegues (247 files, cap error) i revisió completa de totes les empreses</td><td><b>Tot ho han fet models de la mateixa família.</b> Falten la validació humana i un segon codificador independent, amb el seu índex d'acord (kappa)</td></tr>
+<tr><td><b>3. Quina taxa d'error té?</b></td><td>Límit superior aproximat de l'1,2 %</td><td>Donar-la per estrat i amb la mostra del segon codificador</td></tr>
+<tr><td><b>4. Puc comprovar una fila qualsevol?</b></td><td>Cita literal, URL original, còpia arxivada, fitxa per empresa i dashboard públic</td><td>Només el 36 % de les files té la cita verificada a l'arxiu. Objectiu: per sobre del 90 %</td></tr>
+<tr><td><b>5. Els resultats depenen dels casos límit?</b></td><td>Més de 30 columnes de robustesa</td><td>Recalcular-les (n'hi ha de desfasades). Decidir si el fundador transformador és a la principal o a la robustesa. Amb 92 empreses, als articles caldrà una anàlisi traient una empresa cada vegada</td></tr>
+<tr><td><b>6. Com heu tractat fusions, escissions i holdings?</b></td><td>Regles P1-P9 i regla 26, amb marques per fila</td><td>Aplicar les marques que han proposat els revisors (pas 1.2)</td></tr>
+<tr><td><b>7. Qui és el CEO en els casos dubtosos?</b></td><td>Regles R1-R3 i decisions Q8-Q15; 52 files per interval; 32 sense CEO</td><td>Res de fons. Queda declarat com a limitació que als intervals no s'ha comprovat l'absència de canvis entremig</td></tr>
+<tr><td><b>8. Hi ha biaix de selecció?</b></td><td>Panell de l'índex per any, uns 597 files anuals</td><td>Explicar al document de limitacions com s'ha construït el panell i quines files surten de la mostra principal i per què</td></tr>
+<tr><td><b>9. Què ha fet la IA i què l'humà?</b></td><td>Registre de canvis, diari de treball, i cada canvi aprovat per tu en un PR</td><td>Un protocol d'ús d'IA: models, dates, instruccions, verificació. Desar al repositori les instruccions dels agents, que ara són en un entorn temporal</td></tr>
+<tr><td><b>10. És reproduïble? Les dades seran públiques?</b></td><td>Repositori amb scripts i validació automàtica</td><td>Versió congelada amb DOI, diccionari de variables, llicència, i decidir què es publica</td></tr>
+<tr><td><b>11. Com es compara amb la literatura?</b></td><td>Cap article llegit desa una font per observació ni informa d'una taxa d'error (secció 4)</td><td>Desar l'informe de comparació al repositori</td></tr>
+<tr><td><b>12. Aspectes legals i ètics?</b></td><td>Només fonts públiques, sense inicis de sessió ni salts d'antibots</td><td>Consultar a la universitat: dades personals (anys de naixement de directius, tot i ser públics) i dret de cita si es publiquen les cites</td></tr>
+</table>
+
+<h2 class="pb">4. Comparació amb la literatura</h2>
+<p>He fet comprovar com van construir la variable de fundador quinze articles de referència, deu amb mostres europees. Només s'hi posa el que s'ha llegit al document: tres articles no s'han pogut obrir (Anderson i Reeb 2003, Miller et al. 2007 i Maury 2006, tots darrere d'un mur de pagament) i de sis només se n'ha llegit la versió de treball. El detall, amb les cites literals i els enllaços, és en un informe a part que desaré al repositori.</p>
+
+<h3>4.1 Com van construir la seva base</h3>
+<table>
+<tr><th style="width:14%">Article</th><th style="width:16%">Mostra</th><th>Com identifiquen el fundador</th><th style="width:10%">Font per observació</th><th style="width:21%">Control de fiabilitat</th><th style="width:9%">Dades públiques</th></tr>
+<tr><td>Sraer i Thesmar 2007 (França)</td><td>2.973 observacions; 922 de «fundador al capdavant»</td><td>Informes anuals, registre del regulador i premsa econòmica. Classifiquen un sol any (1999) i el fan retrocedir amb els canvis de CEO</td><td>No</td><td>No. Declaren que només han pogut seguir 595 de 731 empreses</td><td>No trobades</td></tr>
+<tr><td>Barontini i Caprio 2006 (11 països)</td><td>675 empreses; 46 amb fundador-CEO</td><td>Registres dels reguladors, webs i informes; bases comercials i premsa si ho confirmen dues fonts</td><td>No (fonts per país)</td><td>No. Declaren 17 empreses sense classificar</td><td>No trobades</td></tr>
+<tr><td>Andres 2008 (Alemanya)</td><td>275 empreses; 39 de generació fundadora</td><td>Anuaris Hoppenstedt; dues fonts públiques o una publicació oficial. Noms del consell recollits un any de cada dos</td><td>No</td><td>No</td><td>No trobades</td></tr>
+<tr><td>Pindado, Requejo i de la Torre 2011 (9 països; versió de treball)</td><td>834 empreses</td><td><b>No miren qui va fundar l'empresa.</b> Base AMADEUS, coincidència de cognoms, i «primera generació» si l'empresa té menys de 30 anys</td><td>No</td><td>No</td><td>No (base de pagament)</td></tr>
+<tr><td>Cucculelli i Micucci 2008 (Itàlia)</td><td>3.548 empreses no cotitzades</td><td><b>Enquesta telefònica:</b> ho declara l'empresa</td><td>No</td><td>No</td><td>No trobades</td></tr>
+<tr><td>Goergen, Mira i Ansari 2021 (FR, DE, UK)</td><td>621 empreses</td><td>Informes, Reuters, guies d'empreses. CEO «familiar» també si el cognom coincideix amb el nom de l'empresa</td><td>No</td><td>No</td><td>No trobades</td></tr>
+<tr><td>Eugster i Isakov 2019 (Suïssa)</td><td>195 empreses; uns 5 fundadors-CEO per any</td><td>Informes anuals, guies borsàries, premsa, registre mercantil</td><td>No</td><td>No</td><td>No trobades</td></tr>
+<tr><td>Villalonga i Amit 2006 (EUA)</td><td>508 empreses; 215 empresa-anys amb fundador-CEO</td><td>Documents de la SEC, Hoover's, webs. El fundador ha de sortir en dues fonts, i cap altra n'ha d'anomenar un de diferent</td><td>No</td><td>No. És la regla més estricta de les llegides</td><td>No trobades</td></tr>
+<tr><td>Fahlenbrach 2009 (EUA)</td><td>2.327 empreses; 1.468 empresa-anys amb fundador-CEO</td><td>Biografia del document anual; si no, Hoover's; si no, premsa. Codifica la parella empresa-CEO, no cada any</td><td>No</td><td>No. Declara «menys de 10» casos subjectius i els treu en una robustesa</td><td>No trobades</td></tr>
+<tr><td>Adams, Almeida i Ferreira 2009 (EUA)</td><td>321 empreses; 11 % d'empresa-anys</td><td>Documents anuals i, sobretot, cerques a Google. Si l'empresa té 64 anys o més, posen 0 sense mirar-ho</td><td>No</td><td>No. Admeten que les fonts a vegades anomenen fundador un inversor o el primer CEO</td><td>No trobades</td></tr>
+<tr><td><b>Aquesta base</b></td><td>1.040 empreses; 6.012 empresa-anys; 370 amb fundador-CEO</td><td>Documents de l'emissor i del regulador, i premsa de qualitat, llegits per a cada empresa i any</td><td><b>Sí:</b> cita literal, enllaç i còpia arxivada</td><td>Script sobre cada cita i dues auditories a cegues. <b>Falta el codificador humà</b></td><td>Repositori públic</td></tr>
+</table>
+
+<h3>4.2 Què en surt</h3>
+<ul>
+<li><b>Cap dels articles llegits desa una font per observació.</b> Anomenen les fonts una vegada per a tota la variable. Cap no dona una cita literal ni una còpia arxivada.</li>
+<li><b>Cap no informa de doble codificació, d'un índex d'acord entre codificadors ni d'una taxa d'error.</b> El que més s'hi acosta és la regla de dues fonts de Villalonga i Amit.</li>
+<li><b>Diversos articles europeus no construeixen la variable a partir de documents sobre el fundador:</b> edat de l'empresa, coincidència de cognoms o una enquesta telefònica.</li>
+<li><b>L'única comprovació d'una base anterior que s'ha trobat és de Franks, Mayer, Volpin i Wagner (2012):</b> en revisar la base de Faccio i Lang, només confirmen com a familiars 827 de les 1.359 empreses que hi constaven com a tals.</li>
+<li><b>No s'ha trobat cap base de fundadors publicada:</b> ni a Harvard Dataverse, ni a Zenodo, ni a les pàgines dels autors que s'han pogut obrir. Mendeley Data i openICPSR no s'han pogut consultar bé, de manera que no es pot afirmar que no n'hi hagi cap.</li>
+<li><b>No s'ha trobat cap panell de fundadors-CEO de l'STOXX Europe 600</b> ni de cap altre índex paneuropeu.</li>
+</ul>
+<div class="box ok"><p style="margin:0"><b>Lectura.</b> En traçabilitat, aquesta base va molt per sobre del que publica la literatura. On queda per sota és en una cosa que aquells articles tenien per defecte: persones que codificaven. Per això la validació humana i el segon codificador (passos 2.2 a 2.4) són el que més pes tindrà davant d'un tribunal.</p></div>
+
+<h3>4.3 Era obligatori publicar les dades?</h3>
+<table>
+<tr><th style="width:26%">Revista</th><th style="width:24%">Article</th><th>Quan es va publicar</th><th style="width:30%">Avui</th></tr>
+<tr><td>Journal of Finance</td><td>Anderson i Reeb 2003</td><td>No. La política de codi és del setembre del 2016</td><td>Dades i codi obligatoris. Les dades recollides a mà es poden mantenir reservades dos anys</td></tr>
+<tr><td>Journal of Financial Economics</td><td>Villalonga i Amit 2006</td><td>No consta que ho fos; entre el 2010 i el 2020 només ho recomanava</td><td>Obligatori, amb la mateixa reserva de dos anys</td></tr>
+<tr><td>JEEA</td><td>Sraer i Thesmar 2007</td><td>No. La política és del juny del 2009</td><td>Obligatori; paquets a Zenodo</td></tr>
+<tr><td>JFQA</td><td>Fahlenbrach 2009</td><td>No. La política s'aplica des de l'1/1/2024</td><td>Codi i dades, llevat de restriccions de drets</td></tr>
+<tr><td>Review of Financial Studies</td><td>Franks et al. 2012</td><td>No. Voluntari fins al 2020</td><td>Dades i codi des de l'1/10/2025; admet un període de reserva</td></tr>
+<tr><td>J. of Corporate Finance, J. of Empirical Finance, European Financial Management</td><td>Andres; Adams et al.; Barontini i Caprio</td><td colspan="2">No s'ha pogut establir (les pàgines de les revistes no s'han pogut obrir)</td></tr>
+</table>
+<p><b>Conseqüència per als tres articles.</b> Aquells autors no estaven obligats a publicar res. Tu, si envies els articles a una d'aquestes revistes, sí que hauràs de dipositar dades i codi. La base ja està feta amb aquest estàndard, i en dues de les revistes podries reservar-la dos anys.</p>
+
+<h3>4.4 Tres punts de la literatura que toquen decisions nostres</h3>
+<ul>
+<li><b>El fundador transformador té suport a la literatura europea, no a l'americana.</b> Sraer i Thesmar compten com a fundadors els «raiders»; Barontini i Caprio, qui pren el control sense ser descendent de la família anterior (posen l'exemple d'Arnault); Andres, qui adquireix la majoria, n'és CEO i canvia el negoci. Fahlenbrach, en canvi, exclou qui arriba per una compra amb palanquejament. Tenir-lo a l'especificació principal és defensable en una mostra europea, però <b>Andres demana la majoria del capital</b> i el nostre criteri només demana ser el primer accionista individual (Moncler: 26,75 %).</li>
+<li><b>Bolloré: la decisió d'avui s'aparta de Sraer i Thesmar.</b> Aquells autors posen Vincent Bolloré, pel nom, com a exemple de «raider» que compten com a fundador. Barontini i Caprio i Fahlenbrach exclouen els descendents, que és el que hem aplicat (0, amb robustesa a 1). Quan et vaig recomanar el 0 no et vaig dir que l'article francès de referència el tracta al revés, i t'ho havia d'haver dit. La decisió és defensable, però convé parlar-ne amb la directora.</li>
+<li><b>La prova de reserva (c) ve d'Adams, Almeida i Ferreira:</b> ells posen 0 a tota empresa de 64 anys o més sense comprovar res. Nosaltres només la fem servir en 54 files.</li>
+</ul>
+
+
+<h2>5. Full de ruta fins al tancament</h2>
+<p>Cada pas diu què es fa, qui ho fa, quant dura i quan es dona per tancat. La <b>segona derivada</b> és el que caldrà fer segons el resultat.</p>
+
+<h3>Bloc 1 · Tancar la classificació (pot canviar xifres)</h3>
+
+<div class="step">
+<div class="t">1.1 Repàs sistemàtic del criteri de fundador transformador <span class="tag pend">pendent</span></div>
+<div class="m">Qui: Claude, amb el model de la fase 1 · Durada: 1 dia · Necessita el teu vistiplau</div>
+<p>El criteri s'ha aplicat quan algú l'ha plantejat, no a tota la base. Moncler va sortir per casualitat. Cal passar-lo per les 1.672 parelles CEO-empresa amb etiqueta 0: primer un filtre (els 458 CEO amb cinc anys o més al panell, i tots els presidents executius), amb una sola pregunta amb cita: és un accionista individual rellevant? Després, revisió completa dels que passin.</p>
+<p><b>Tancat quan:</b> cada candidat té cita de control, de càrrec i de transformació, i tu has decidit cas per cas.</p>
+<div class="d2"><b>Segona derivada.</b>
+<ul style="margin:2pt 0 0">
+<li><b>De 0 a 3 casos nous:</b> lot de correcció i tancat.</li>
+<li><b>De 4 a 10:</b> el criteri necessita llindars escrits (percentatge mínim, què compta com a transformar) i cal tornar a passar-hi els 7 casos ja aprovats. Decisió teva i de la directora.</li>
+<li><b>Més de 10:</b> el criteri és massa ampli. Caldria un llindar més estricte (Andres demana la majoria del capital) i decidir amb la directora si va a la principal o a la robustesa.</li>
+<li><b>Si el filtre encerta més del 5 %:</b> ampliar-lo als 1.214 CEO restants.</li>
+</ul></div>
+</div>
+
+<div class="step">
+<div class="t">1.2 Lot de marques i coherència <span class="tag pend">pendent</span></div>
+<div class="m">Qui: Claude · Durada: mig dia · Un PR per fusionar</div>
+<p>Treure la marca de co-CEO de les 50 files amb un sol CEO; aplicar les marques proposades pels revisors (<code>dubte_D1</code>, <code>fundacio_no_nova</code>, <code>e_matriu_personal</code>, <code>data_fundacio_conflicte</code>, <code>interi</code>); corregir anys de naixement equivocats; resoldre les 2 files incoherents de Knorr-Bremse; marcar Santander 2018 amb l'altra lectura del CEO.</p>
+<p><b>Tancat quan:</b> cap fila té una marca que contradigui les seves dades i el validador ho comprova.</p>
+<div class="d2"><b>Segona derivada.</b> Si en revisar una fila de co-CEO resulta que hi havia dos CEO i un és fundador, l'etiqueta canvia i passa a ser una decisió teva.</div>
+</div>
+
+<div class="step">
+<div class="t">1.3 Les 34 files sense prova completa <span class="tag pend">pendent</span></div>
+<div class="m">Qui: Claude · Durada: mig dia · 11 empreses</div>
+<p>Cerca final, sense límit d'intents, de la part que falta (Aedifica, Fresenius Medical Care, BME, Haleon, UBI, Swedbank, Elia, Scout24, Vidrala, Metso i Azimut).</p>
+<div class="d2"><b>Segona derivada.</b> Si no es troba, s'aplica la regla A.4: la fila queda com a «0 no documentat». Has de decidir si es manté a la mostra principal o en surt. La robustesa ja existeix.</div>
+</div>
+
+<div class="step">
+<div class="t">1.4 Empreses parcials (22) i sense obrir (5) <span class="tag pend">pendent</span></div>
+<div class="m">Qui: flux de Wayback, i tu si cal · Durada: depèn del pas 3.1</div>
+<p>Són documents que rebutgen la descàrrega automàtica (SEC, filings.xbrl.org, alguns emissors). El flux de Wayback sí que hi arriba.</p>
+<div class="d2"><b>Segona derivada.</b> Les que Wayback tampoc llegeixi les hauràs d'obrir tu des d'un navegador i confirmar la cita (una o dues hores). Jo no puc saltar aquests bloquejos.</div>
+</div>
+
+<h3>Bloc 2 · Validació independent</h3>
+
+<div class="step">
+<div class="t">2.1 Control a cegues del tram revisat amb el model més ràpid <span class="tag fet">fet avui</span></div>
+<p>49 de 49 en CEO, en etiqueta i en prova completa. No cal cap acció derivada. Ja és al repositori, pendent que fusionis el PR #73.</p>
+</div>
+
+<div class="step">
+<div class="t">2.2 Validació humana <span class="tag tu">tu</span></div>
+<div class="m">Qui: Jordi · Durada: 3 o 4 hores · Jo preparo el full</div>
+<p>Un full amb unes 60 files: 25 fundadors-CEO de tots els tipus, 25 no fundadors, 5 sense CEO i 5 casos límit. Per a cada una, la cita, l'enllaç i la regla. Tu obres el document i marques si hi estàs d'acord.</p>
+<div class="d2"><b>Segona derivada.</b>
+<ul style="margin:2pt 0 0">
+<li><b>Cap discrepància:</b> tancat.</li>
+<li><b>Una o dues:</b> es resolen amb el document i queden registrades.</li>
+<li><b>Tres o més (5 %):</b> ampliar a 150 files i revisar sencer el tipus de cas que falla.</li>
+</ul></div>
+</div>
+
+<div class="step">
+<div class="t">2.3 Segon codificador d'un altre proveïdor <span class="tag tu">tu</span></div>
+<div class="m">Qui: Jordi el passa; Claude prepara els paquets i calcula l'acord · Durada: 1 o 2 hores teves</div>
+<p>Els paquets a cegues de les 247 files auditades es donen a un model d'un altre proveïdor, amb les mateixes instruccions. Jo no hi tinc accés. Amb els seus veredictes calculo l'acord i l'índex kappa, que és el que un tribunal espera veure.</p>
+<div class="d2"><b>Segona derivada.</b> Amb un kappa de 0,9 o més, s'informa a l'article i prou. Cada desacord es resol amb el document. Si els desacords es concentren en un tipus de cas (escissions, per exemple), es revisa aquell estrat sencer.</div>
+</div>
+
+<div class="step">
+<div class="t">2.4 Segon codificador humà <span class="tag pend">opcional, recomanat</span></div>
+<p>Que la directora o un company codifiqui de 30 a 50 files pel seu compte. És la prova de fiabilitat clàssica i la que menys es pot discutir. Per parlar-ne divendres.</p>
+</div>
+
+<h3>Bloc 3 · Evidència arxivada (en paral·lel; no canvia xifres)</h3>
+
+<div class="step">
+<div class="t">3.1 Arxivar i verificar a Wayback <span class="tag pend">en marxa</span></div>
+<div class="m">Qui: flux automàtic de GitHub; Claude llança execucions i porta els resultats · Durada: 3 o 4 dies</div>
+<p>Queden 7.051 cites per verificar, entre elles les 1.725 dels lots 34 i 35, que encara s'han d'arxivar. Cada execució en verifica unes 1.500, i n'hi ha dues de programades al dia, més les que llanço a mà. Un PR al dia amb els resultats.</p>
+<p><b>Tancat quan:</b> més del 90 % de les files tenen la cita verificada a l'arxiu.</p>
+</div>
+
+<div class="step">
+<div class="t">3.2 Cites no trobades a la còpia (285) i còpies il·legibles (478)</div>
+<div class="m">Qui: Claude · Durada: 1 dia, quan acabi el 3.1</div>
+<p>Mateix procediment que al lot 30: si la cita és literal a l'original, es demana una còpia nova; si té una errada, es corregeix; si no, es busca una altra font.</p>
+<div class="d2"><b>Segona derivada.</b> Les files que quedin sense verificar a l'arxiu es marquen, i s'ofereix una robustesa «només files verificades». Si són més del 10 %, cal la còpia pròpia del pas 3.4.</div>
+</div>
+
+<div class="step">
+<div class="t">3.3 Cites d'agregador (139) i amb «[…]» (53)</div>
+<div class="m">Qui: Claude · Durada: mig dia</div>
+<p>Substituir-les per la font original de l'emissor o per la frase sencera.</p>
+</div>
+
+<div class="step">
+<div class="t">3.4 Còpia pròpia de l'evidència <span class="tag pend">per decidir</span></div>
+<p>Desar l'empremta (SHA-256) i una còpia privada de cada document en un dipòsit de la universitat. Protegeix la tesi si Wayback falla o un emissor demana retirar una còpia. Per parlar-ne amb la directora.</p>
+</div>
+
+<h3>Bloc 4 · Coherència interna de la base</h3>
+
+<div class="step">
+<div class="t">4.1 Recalcular totes les columnes derivades <span class="tag pend">pendent</span></div>
+<div class="m">Qui: Claude · Durada: 1 dia · Un PR</div>
+<p>Totes les robusteses i mostres es recalculen per script a partir de l'etiqueta i les marques, i s'afegeix una prova automàtica que falla si una columna derivada no quadra.</p>
+<div class="d2"><b>Segona derivada.</b> Si alguna xifra ja comunicada canvia, s'escriu una nota de canvis. Si una robustesa no es pot derivar de les marques, cal una decisió sobre la seva regla.</div>
+</div>
+
+<div class="step">
+<div class="t">4.2 Columna <code>regles</code> · 4.3 Sector · 4.4 Fitxer d'anàlisi · 4.5 Desar al repositori</div>
+<div class="m">Qui: Claude · Durada: 1 dia en total</div>
+<ul>
+<li><b>4.2</b> Alinear <code>regles</code> amb la prova documentada (3.194 files). És descriptiva.</li>
+<li><b>4.3</b> Sector de les 59 empreses que no en tenen, amb font A.</li>
+<li><b>4.4</b> Un fitxer d'anàlisi net: de 158 columnes a unes 30, amb diccionari de variables, que és el que es creuarà amb les altres bases dels tres articles.</li>
+<li><b>4.5</b> Desar al repositori el control a cegues i les instruccions dels agents del lot 34, que eren en un entorn temporal. <b>Fet avui (PR #73).</b></li>
+</ul>
+<div class="d2"><b>Segona derivada (4.3).</b> Si per a alguna empresa no hi ha classificació ICB publicada, cal triar entre una classificació pròpia documentada o deixar-la fora dels models amb efectes de sector.</div>
+</div>
+
+<h3>Bloc 5 · Documentar i congelar</h3>
+
+<div class="step">
+<div class="t">5.1 a 5.6 <span class="tag pend">pendent</span></div>
+<div class="m">Qui: Claude redacta; tu i la directora reviseu · Durada: 2 dies</div>
+<ul>
+<li><b>5.1 Metodologia v0.10.11:</b> un text únic amb les decisions del 23/11 al 8/12.</li>
+<li><b>5.2 Document de limitacions:</b> intervals, cites no verificades a l'arxiu, fonts de premsa soles, verificació amb una sola família de models, casos de fundador transformador.</li>
+<li><b>5.3 Protocol d'ús d'IA:</b> quins models, quan, amb quines instruccions, i com s'ha verificat cada pas.</li>
+<li><b>5.4 Congelació:</b> versió 1.0.0, DOI, declaració de disponibilitat de dades, consulta sobre dades personals i dret de cita.</li>
+<li><b>5.5 Document per a DF</b> amb tots els passos seguits.</li>
+<li><b>5.6 Dashboard final.</b></li>
+</ul>
+<div class="d2"><b>Segona derivada.</b> Si la directora demana canvis de criteri (per exemple, el fundador transformador fora de la principal), s'apliquen en un lot de correcció abans de congelar, i el calendari s'allarga un dia.</div>
+</div>
+
+<h2>6. Calendari proposat</h2>
+<p>És una estimació. Suposa que les decisions i les fusions de PR es fan el mateix dia.</p>
+<table>
+<tr><th style="width:17%">Dia</th><th>Claude</th><th style="width:33%">Tu</th></tr>
+<tr><td>Dt. 8/12 (avui)</td><td>Aquest document. Control a cegues i instruccions al repositori (PR #73). Execució de Wayback llançada</td><td>Fusionar el PR #73. Dir si començo el pas 1.1 i amb quin model</td></tr>
+<tr><td>Dc. 9/12</td><td>Repàs del fundador transformador (1.1). Lot de marques (1.2). Full de validació i paquets per al segon codificador</td><td>Fusionar PR. Començar la validació humana (2.2)</td></tr>
+<tr><td>Dj. 10/12</td><td>Lot de correcció del 1.1, si n'hi ha. Files sense prova (1.3). Recalcular derivades (4.1). Resultats de Wayback</td><td>Decidir els candidats del 1.1. Passar els paquets a l'altre model (2.3)</td></tr>
+<tr><td>Dv. 11/12</td><td>Sector (4.3). Dashboard actualitzat per a la reunió</td><td><b>Reunió amb la directora.</b> Decisions: fundador transformador a la principal o a la robustesa; segon codificador humà; còpia pròpia; què es publica</td></tr>
+<tr><td>Dl. 14/12</td><td>Acord i kappa amb el segon codificador. Repàs de les cites no trobades a l'arxiu (3.2, 3.3)</td><td>Resoldre desacords</td></tr>
+<tr><td>Dt. 15/12</td><td>Metodologia v0.10.11 i limitacions (5.1, 5.2). Fitxer d'anàlisi net (4.4)</td><td>Revisar la metodologia</td></tr>
+<tr><td>Dc. 16/12</td><td>Protocol d'IA, document per a DF (5.3, 5.5)</td><td>Obrir a mà els documents que Wayback no llegeixi (1.4)</td></tr>
+<tr><td>Dj. 17/12</td><td>Congelació de la versió 1.0.0 (5.4)</td><td>Aprovar i fusionar</td></tr>
+</table>
+<div class="box"><p style="margin:0"><b>Què pot allargar-ho.</b> Que el pas 1.1 trobi molts casos; que el segon codificador discrepi de manera sistemàtica; que Wayback vagi més lent del previst; o que la directora demani canviar un criteri. Cap d'aquests riscos impedeix començar a escriure: l'etiqueta principal només es mouria en unes poques desenes de files.</p></div>
+
+<h2 class="pb">7. Decisions que necessito</h2>
+<table>
+<tr><th style="width:5%"></th><th>Decisió</th><th style="width:20%">De qui</th><th style="width:14%">Quan</th></tr>
+<tr><td>1</td><td>Fer el repàs del fundador transformador (1.1), i amb quin model fer-ne el filtre</td><td>Jordi</td><td>Avui</td></tr>
+<tr><td>2</td><td>Fer la validació humana (2.2) i passar els paquets a un model d'un altre proveïdor (2.3); quin model</td><td>Jordi</td><td>Aquesta setmana</td></tr>
+<tr><td>3</td><td>El fundador transformador: llindar de control, i si va a l'especificació principal o a la robustesa. Bolloré, a la llum de Sraer i Thesmar (secció 4.4)</td><td>Jordi i directora</td><td>Divendres</td></tr>
+<tr><td>4</td><td>Segon codificador humà (2.4) i còpia pròpia de l'evidència (3.4)</td><td>Jordi i directora</td><td>Divendres</td></tr>
+<tr><td>5</td><td>Què es publica en acabar: només el fitxer d'anàlisi, o també el registre amb les cites. <b>El repositori ja és públic i els cercadors l'indexen</b>: decidir si ha de continuar així fins a la publicació</td><td>Jordi i directora</td><td>Divendres</td></tr>
+<tr><td>6</td><td>Les files que quedin sense prova completa: a la mostra principal o fora (regla A.4)</td><td>Jordi</td><td>Després del 1.3</td></tr>
+</table>
+
+<h2>Annex · Termes que es fan servir</h2>
+<table>
+<tr><th style="width:26%">Terme</th><th>Què vol dir</th></tr>
+<tr><td>Mostra principal</td><td>Les files que entren a l'anàlisi principal (5.967). En queden fora les 32 sense CEO i 13 més</td></tr>
+<tr><td>Prova completa de no fundador</td><td>Un 0 només compta si cada part de la prova té la seva cita. Proves: <b>a</b>, els fundadors estan anomenats i el CEO no hi és; <b>b</b>, el CEO tenia menys de 18 anys a la fundació; <b>d</b>, va entrar tres anys o més després, venint d'un altre ocupador; <b>e</b>, l'empresa la va crear l'Estat o una altra empresa; <b>c</b>, prova de reserva</td></tr>
+<tr><td>Fundador transformador (Q7)</td><td>Qui pren el control d'una empresa que ja existia, n'és el primer executiu i la transforma. Compta com a fundador a la principal, amb una robustesa sense</td></tr>
+<tr><td>Interval</td><td>Quan no hi ha un document de l'exercici que anomeni el CEO, es prova amb el nomenament anterior al 31/10 i un document posterior</td></tr>
+<tr><td>Robustesa</td><td>Columna que recalcula l'etiqueta amb un criteri alternatiu, per veure si els resultats aguanten</td></tr>
+<tr><td>Verificada a l'arxiu</td><td>El script ha trobat la cita, literal, a la còpia del document desada a Wayback Machine</td></tr>
+</table>
+
+</body>
+</html>
