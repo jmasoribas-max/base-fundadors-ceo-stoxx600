@@ -355,10 +355,19 @@ def prova_P(es_isin: list[dict], noms: list[str], depen: list | None = None) -> 
             ops.append(("e", [o_estat], set()))
         naix = [(any_de(t["valor"].split(":", 1)[-1]), t) for t in persona("naixement_ceo", n)]
         naix = [(y, t) for y, t in naix if y]
+        ocup = [t for t in persona("ocupador_anterior", n) if len(t["valor"].split(":")) >= 2
+                and t["valor"].split(":")[1].strip()]
+        entr = [(any_de(t["valor"].split(":", 1)[-1]), t) for t in persona("entrada", n)]
+        entr += [(any_de(t["valor"].split(":")[2]), t) for t in ocup
+                 if len(t["valor"].split(":")) > 2 and suportada("entrada", t["valor"].split(":", 1)[0] + ":" + t["valor"].split(":")[2], t["_e"])]
+        entr = [(y, t) for y, t in entr if y]
+        p3_d = None  # s'afegeix al final: no ha de passar davant d'una prova b, d o c de la mateixa persona
         if o_corp:
-            # P3 sobre la matriu: creada per l'Estat, llista tancada de fundadors sense el CEO, o prova b
-            # (any de fundació de la matriu més recent menys el naixement del CEO < 18). Els anys de la matriu
-            # poden venir de l'etiqueta d'origen («Groupe X (1878)») o d'etiquetes amb entitat=matriu.
+            # P3 sobre la matriu: creada per l'Estat, llista tancada de fundadors sense el CEO, prova b
+            # (any de fundació de la matriu més recent menys el naixement del CEO < 18) o prova d (ocupador
+            # anterior documentat i entrada 3 anys o més després de la fundació de la matriu; regla 25, P3:
+            # «amb a, b o d sobre la matriu»). Els anys de la matriu poden venir de l'etiqueta d'origen
+            # («Groupe X (1878)») o d'etiquetes amb entitat=matriu.
             m_estat = [t for t in tags if t["part"] == "origen_entitat" and t.get("entitat") == "matriu"
                        and tipus_origen(t["valor"]) == "estat"]
             m_llistes = [t for t in tags if t["part"] == "llista_fundadors" and t.get("entitat") == "matriu"
@@ -368,21 +377,16 @@ def prova_P(es_isin: list[dict], noms: list[str], depen: list | None = None) -> 
                 ops.append(("e", [o_corp, m_estat], {"P3"}))
             if m_llistes:
                 ops.append(("e", [o_corp, m_llistes], {"P3"}))
-            if naix:
-                m_anys = [(int(y), t) for t in o_corp for y in RE_ANY_ETIQ.findall(t["valor"])
-                          if a_la_cita(int(y), t["_e"].get("cita_literal") or "")]
-                m_anys += [(any_de(t["valor"]), t) for t in tags if t["part"] == "any_fundacio"
-                           and t.get("entitat") == "matriu" and any_de(t["valor"])]
-                if m_anys and max(y for y, _ in m_anys) - min(y for y, _ in naix) < 18:
-                    ops.append(("e", [o_corp, [t for _, t in m_anys], [t for _, t in naix]], {"P3"}))
+            m_anys = [(int(y), t) for t in o_corp for y in RE_ANY_ETIQ.findall(t["valor"])
+                      if a_la_cita(int(y), t["_e"].get("cita_literal") or "")]
+            m_anys += [(any_de(t["valor"]), t) for t in tags if t["part"] == "any_fundacio"
+                       and t.get("entitat") == "matriu" and any_de(t["valor"])]
+            if naix and m_anys and max(y for y, _ in m_anys) - min(y for y, _ in naix) < 18:
+                ops.append(("e", [o_corp, [t for _, t in m_anys], [t for _, t in naix]], {"P3"}))
+            if ocup and entr and m_anys and min(y for y, _ in entr) - max(y for y, _ in m_anys) >= 3:
+                p3_d = ("e", [o_corp, [t for _, t in m_anys], ocup, [t for _, t in entr]], {"P3"})
         if F is None:
-            return ops
-        ocup = [t for t in persona("ocupador_anterior", n) if len(t["valor"].split(":")) >= 2
-                and t["valor"].split(":")[1].strip()]
-        entr = [(any_de(t["valor"].split(":", 1)[-1]), t) for t in persona("entrada", n)]
-        entr += [(any_de(t["valor"].split(":")[2]), t) for t in ocup
-                 if len(t["valor"].split(":")) > 2 and suportada("entrada", t["valor"].split(":", 1)[0] + ":" + t["valor"].split(":")[2], t["_e"])]
-        entr = [(y, t) for y, t in entr if y]
+            return ops + ([p3_d] if p3_d else [])
         inici = [(any_de(t["valor"].split(":", 1)[-1]), t) for t in persona("inici_mandat", n)]
         inici = [(y, t) for y, t in inici if y]
         F0 = F_sense_anul if F_sense_anul is not None else F
@@ -396,7 +400,7 @@ def prova_P(es_isin: list[dict], noms: list[str], depen: list | None = None) -> 
         if not naix and (entr or inici) and max(y for y, _ in entr + inici) - F >= 64:
             ops.append(("c", [t_F, [t for _, t in entr + inici]],
                         {"c"} | p1(max(y for y, _ in entr + inici) - F0 >= 64)))
-        return ops
+        return ops + ([p3_d] if p3_d else [])
 
     presents = ";".join(sorted({t["part"] for t in tags}))
     per_ceo, grups = [], []

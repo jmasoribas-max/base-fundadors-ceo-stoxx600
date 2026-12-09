@@ -9,6 +9,7 @@ Aquesta carpeta conté el comptador únic de progrés de la base. Respon, per a 
 | [`RESUM_ESTAT.md`](RESUM_ESTAT.md) | Resum per etiqueta, embut, mancances, empreses i llista d'incoherències (generat) |
 | [`dubtes_tancats.csv`](dubtes_tancats.csv) | Files amb un dubte de `PENDENTS.md` ja tancat (s'hi afegeixen línies quan un PR tanca un dubte) |
 | [`robusteses.py`](robusteses.py) | Calcula les columnes de robustesa noves (regla 25, interval, conflicte de fonts, dues fonts, gestió externa, títol funcional, c com a ND i la proposta de llista d'una predecessora) a [`robusteses.csv`](robusteses.csv), amb el resum a [`ROBUSTESES.md`](ROBUSTESES.md). No toca `dades/`: les columnes es copien a la base en congelar-la |
+| [`derivades.py`](derivades.py) | Recalcula les 28 columnes derivades de la base (mostres, `n_ceos`, camps de motiu i robusteses `founderceo_rob_*`) a partir dels camps primaris, a [`derivades.csv`](derivades.csv), amb les diferències respecte de `dades/` a [`DERIVADES.md`](DERIVADES.md). `--comprova` falla si algun valor de `dades/` no segueix la regla; `--canvis` escriu un fitxer per a `aplica_canvis.py`. Regles: [`docs/COLUMNES_DERIVADES.md`](../docs/COLUMNES_DERIVADES.md). No toca `dades/` |
 | [`llista_urls_arxiu.py`](llista_urls_arxiu.py) | Genera [`urls_per_arxivar.csv`](urls_per_arxivar.csv): les URL del registre amb cita que encara no tenen la cita verificada a una captura Wayback. És l'entrada de la passada d'arxivament (`wayback_arxiva.py`, a l'ordinador amb les claus) |
 
 ## Com s'executa
