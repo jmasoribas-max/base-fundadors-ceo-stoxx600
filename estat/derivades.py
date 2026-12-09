@@ -334,7 +334,7 @@ def informe(out: list[dict], difs: list[dict], pendents: list[dict], n_manual: i
     return "\n".join(L) + "\n"
 
 
-def escriu_canvis(path: Path, difs: list[dict], prefix: str) -> None:
+def escriu_canvis(path: Path, difs: list[dict], prefix: str, aprovacio: str) -> None:
     """Una línia per cel·la de dades/ que canvia, en el format de estat/aplica_canvis.py."""
     cap = ["id_canvi", "isin", "any", "nom", "camp", "valor_actual", "valor_proposat", "motiu", "font_decisio", "aprovacio"]
     buf = io.StringIO()
@@ -347,7 +347,7 @@ def escriu_canvis(path: Path, difs: list[dict], prefix: str) -> None:
                     "camp": d["camp"], "valor_actual": d["actual"], "valor_proposat": d["nou"],
                     "motiu": f"Columna derivada recalculada per estat/derivades.py. Regla: {REGLA[d['camp']]}. Per què: {per_que}",
                     "font_decisio": f"docs/COLUMNES_DERIVADES.md; {FONT[d['camp']]}",
-                    "aprovacio": "Pendent de l'OK de Jordi (lot de correcció 12, lots/correccio12_README.md)"})
+                    "aprovacio": aprovacio})
     path.write_bytes(buf.getvalue().encode("utf-8"))
 
 
@@ -356,6 +356,8 @@ def main() -> int:
     ap.add_argument("--comprova", action="store_true", help="surt amb 1 si algun valor recalculat difereix de dades/")
     ap.add_argument("--canvis", help="escriu també un fitxer de canvis per a estat/aplica_canvis.py (p. ex. lots/correccio12_canvis.csv)")
     ap.add_argument("--prefix", default="CO12", help="prefix dels id_canvi del fitxer de canvis")
+    ap.add_argument("--aprovacio", default="Pendent de l'OK de Jordi (lot de correcció 12, lots/correccio12_README.md)",
+                    help="text de la columna aprovacio del fitxer de canvis")
     args = ap.parse_args()
     out, difs, pendents, n_manual = calcula()
     if args.comprova:
@@ -368,7 +370,7 @@ def main() -> int:
         return 0
     escriu_csv(out)
     if args.canvis:
-        escriu_canvis(ROOT / args.canvis, difs, args.prefix)
+        escriu_canvis(ROOT / args.canvis, difs, args.prefix, args.aprovacio)
     INFORME.write_text(informe(out, difs, pendents, n_manual), encoding="utf-8")
     print(f"Escrit {SORTIDA.relative_to(ROOT)} ({len(out)} files) i {INFORME.relative_to(ROOT)}: "
           f"{len(difs)} cel·les difereixen de dades/, {len(pendents)} amb decisió pendent.")

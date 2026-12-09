@@ -92,7 +92,7 @@ MAX_IDS = 5
 # Parts de cada prova de no fundador (decisió de Jordi del 24/11/2026, opció b). Les parts es llegeixen
 # de les etiquetes estructurades de les notes del registre, posades per doble codificació independent:
 #   [part any_fundacio=1947; entitat=emissor]
-#   [part llista_fundadors=Henri Nestlé; entitat=emissor; tancada=si]
+#   [part llista_fundadors=Henri Nestlé; entitat=emissor; tancada=si]   (implicita=si: llista tancada implícita, P8)
 #   [part origen_entitat=Estat noruec; entitat=emissor]
 #   [part naixement_ceo=Nom Cognom:1963]
 #   [part ocupador_anterior=Nom Cognom:Ocupador:2003]   (2003 = any d'entrada a l'empresa, si consta)
@@ -335,8 +335,8 @@ def prova_P(es_isin: list[dict], noms: list[str], depen: list | None = None) -> 
 
     def dep_llista(t: dict) -> set:
         d = set()
-        if len([x for x in t["valor"].split("+") if x.strip()]) == 1:
-            d.add("P8")
+        if len([x for x in t["valor"].split("+") if x.strip()]) == 1 or t.get("implicita") == "si":
+            d.add("P8")  # llista d'un sol fundador, o llista tancada implícita (etiqueta implicita=si)
         if t.get("entitat") == "predecessora":
             d.add("llista_predecessora")
         return d

@@ -291,6 +291,19 @@ Paraules de Jordi a la sessió de Claude del 8/12/2026: «d'acord amb totes les 
 - **Dos consellers amb el càrrec legal (precisió de la regla única de la Q8b).** Si l'emissor designa un primer executiu, el CEO és aquesta persona, encara que un altre conseller tingui el mateix càrrec legal (consejero delegado, amministratore delegato) o un títol de CEO. Bankia 2016 (José Sevilla sol), Moncler 2019-2024 (Ruffini sol), Lottomatica 2025 (Angelozzi sol) i Viscofan 2016-2018 i 2020 (Ampuero, president executiu, amb `ceo_president_exec`). Marca `ceo_lectura_alternativa`; l'etiqueta no canvia en cap cas.
 - **Aedifica 2019-2025 i Lundin Petroleum 2016-2020:** es mantenen a 0. Aedifica porta la marca `e_matriu_personal`.
 
+## Decisions de Jordi del 9/12/2026
+
+Paraules de Jordi a la sessió de Claude del 9/12/2026: «Accepto les recomanacions que em fas», sobre les decisions dels lots 36 (`lots/lot36/README.md`) i 37 (`lots/lot37_README.md`). Aplicat al lot de correcció 13.
+
+- **Andritz 2016-2021 (Wolfgang Leitner) i Casino 2016, 2017 i 2019 (Jean-Charles Naouri):** de 0 a 1 per fundador transformador (Q7, tipus c), amb `ft`, `tipus_ft` i 0 a `founderceo_rob_sense_ft`. Leitner: el 1999 un consorci amb la seva fundació compra Andritz, n'és el primer accionista individual (31,5 % el 2021) i l'emissor li atribueix l'estratègia d'adquisicions; queda anotat que ja era CEO des del 1994 i que la compra es va fer amb fons. Naouri: controla Casino des del 1998 a través d'Euris i Rallye, n'és el president-director general des del 2005 i la transformació té una font de l'emissor (2005) i una font B; queda anotat que bona part de l'expansió és d'abans que fos primer executiu.
+- **Cineworld 2018-2019 (Greidinger), NIBE 2016-2025 (Lindquist) i Pirelli 2018-2019 (Tronchetti Provera):** es mantenen a 0. No hi ha transformació atribuïda, presa de control o control de l'empresa aquells anys, respectivament.
+- **Elia 2023-2024:** la fundació rellevant és la de l'activitat (1937), no la constitució del 2001 (P1), amb `fundacio_no_nova` i `data_fundacio_conflicte`. És el criteri de Covivio.
+- **Aedifica 2019-2025:** prova a amb llista implícita (`llista_exhaustiva=implicita`). Si l'emissor marca quins consellers són fundadors i el CEO surt a la mateixa taula sense aquesta marca, la llista val com a tancada implícita (P8).
+- **Fresenius Medical Care 2016-2021:** `dubte_D1` per a l'operació del 1996 (l'emissor la descriu com a fusió i com a compra); la fundació rellevant és la de Fresenius (regla 26).
+- **Ocupador anterior sense nom (prova d).** La part de l'ocupador anterior es compleix si la cita documenta que la persona treballava en un altre lloc abans d'entrar a l'empresa, encara que no en digui el nom (Scout24 2025).
+- **Knorr-Bremse 2019-2020:** direcció col·legiada transitòria (R2b) a les dues dates; `regles` passa a `R2b;a`.
+- **Hereu transformador:** queda pendent de parlar-ne amb la directora si la marca s'aplica a totes les empreses on el lot 36 n'ha trobat.
+
 ## Metodologia vigent
 
 La metodologia vigent per a aquest treball és només la del repositori: aquestes instruccions (`AGENTS.md` / `CLAUDE.md`, amb el mateix contingut normatiu) i els documents del repositori als quals remeten. El text complet vigent és `docs/METODOLOGIA_3_Articles_v0.10.10.md` (SHA-256 `61112829dce1cbcebafc5ebcf9e04eb738566934369931cec597aeac2e14ec07`), afegit al repositori el 23/11/2026; `docs/METODOLOGIA.md` n'és la porta d'entrada. No la busquis a Google Drive, Gmail, Slack ni cap altra font. Si hi trobes versions antigues de la metodologia (per exemple, al Drive), no s'apliquen.
@@ -322,3 +335,5 @@ Actualitzat el 7/12/2026 per Claude (lot de correcció 9), perquè Jordi el revi
 Actualitzat el 7/12/2026 per Claude (lot 34, fase 1), perquè Jordi el revisi i el fusioni: Evraz es manté a 1 (confirmació de Jordi del 7/12/2026).
 
 Actualitzat el 8/12/2026 per Claude (lot de correcció 10), perquè Jordi el revisi i el fusioni: decisions de Jordi del 8/12/2026 sobre el lot 34 (1&1 Drillisch, Wise, Stadler, Moncler, hereu transformador, dos consellers amb el càrrec legal).
+
+Actualitzat el 9/12/2026 per Claude (lot de correcció 13), perquè Jordi el revisi i el fusioni: decisions de Jordi del 9/12/2026 sobre els lots 36 i 37 (Andritz, Casino, Elia, Aedifica, Fresenius Medical Care, ocupador anterior sense nom, Knorr-Bremse).
