@@ -92,3 +92,12 @@ Canvis aplicats a `dades/base_isin_any_v8r3.csv` amb l'OK de Jordi. Detall a `lo
 ## Lot 26 · segona_font
 
 - **L26-GB00BDZT6P94-X01** · context · 2016-2019 · [V] · `context`. «With a background in marketing he led the management buy-out from Vardon Attractions to form Merlin in 1999, taking the Company through its successful 2013 Listing on the London Stock Exchange. He has overseen Merlin’s rapid expansion ever since as Chief Executive Officer.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/215069083.pdf).
+
+## Correcció de coherència (correccio14_claude)
+
+Canvis aplicats a `dades/base_isin_any_v8r3.csv` amb l'OK de Jordi. Detall a `lots/` i a `docs/REGISTRE_CANVIS.csv`.
+
+- **CO14-124** · 2016 · `marques`: «origen_intern;fundacio_no_nova» → «origen_intern;fundacio_no_nova;pre_d37_1». `pre_d37_1`: desa a la fila la classificació anterior a la D37 (decisió 4), que fins ara només era a la columna de robustesa
+- **CO14-125** · 2017 · `marques`: «origen_intern;fundacio_no_nova» → «origen_intern;fundacio_no_nova;pre_d37_1». `pre_d37_1`: desa a la fila la classificació anterior a la D37 (decisió 4), que fins ara només era a la columna de robustesa
+- **CO14-126** · 2018 · `marques`: «origen_intern;fundacio_no_nova» → «origen_intern;fundacio_no_nova;pre_d37_1». `pre_d37_1`: desa a la fila la classificació anterior a la D37 (decisió 4), que fins ara només era a la columna de robustesa
+- **CO14-127** · 2019 · `marques`: «origen_intern;fundacio_no_nova» → «origen_intern;fundacio_no_nova;pre_d37_1». `pre_d37_1`: desa a la fila la classificació anterior a la D37 (decisió 4), que fins ara només era a la columna de robustesa

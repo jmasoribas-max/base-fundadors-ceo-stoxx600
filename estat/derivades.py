@@ -27,11 +27,9 @@ La regla de cada columna, amb la font, és a `docs/COLUMNES_DERIVADES.md`. Resum
   sense_decisions_doctorat (FounderCEO_v75r2 a les files on encara mana una decisió de Doctorat de la
   llista de la v8 r1).
 
-Algunes regles necessiten un fet que cap camp primari no conté. Fins que hi hagi la marca proposada
-(docs/COLUMNES_DERIVADES.md, «Decisions»), el fet és en una llista d'aquest script (com fa
-`estat/robusteses.py`), o el valor es pren de `dades/` com a entrada manual (pre_d37 de les files D37). Les
-cel·les amb una decisió pendent (DECISIO_PENDENT) conserven el valor de `dades/`; l'informe diu quin valor
-tindrien amb la regla recomanada.
+Tres regles necessiten un fet que no surt de cap altre camp. Des del lot de correcció 14 (9/12/2026) el fet és
+una marca de la base: `ceo_r3`, `r3_president_fundador` i `pre_d37_1`, `pre_d37_0` o `pre_d37_nd`. No queda
+cap cel·la amb decisió pendent (DECISIO_PENDENT és buit).
 
   python3 estat/derivades.py              # escriu estat/derivades.csv i estat/DERIVADES.md
   python3 estat/derivades.py --comprova   # surt amb 1 si algun valor recalculat difereix de dades/
@@ -58,26 +56,13 @@ def anys(isin: str, *ys: int) -> set[tuple[str, str]]:
     return {(isin, str(y)) for y in ys}
 
 
-# r3_president_exec_com_1: presidents executius fundadors que només serien CEO per R3. Richemont 2017
-# (fórmula v8 r1, docs/REGISTRE_CANVIS.md §4; regla 27) i Luxottica 2016-2017 (Q10, CLAUDE.md, 24/11/2026).
-# Marca proposada: `r3_president_fundador`.
-R3_PRESIDENT_FUNDADOR = anys("CH0210483332", 2017) | anys("IT0001479374", 2016, 2017)
-
-# founderceo_rob_sense_r3: files amb el CEO identificat per R3 (càrrec de CEO vacant). Cap camp primari no
-# ho diu (ceo_president_exec també marca presidents amb títol de CEO per R1). Llista de les decisions
-# aplicades: ITV 2017 (regla 27), Vifor, Schindler, Unipol, UnipolSai, Atlantia, Nemetschek, Gerresheimer,
-# Aviva (lots anteriors), Inditex 2016-2018 (Q9, correcció 2), Mapfre 2025 (lot 28), INWIT 2022-2025
-# (correcció 8), Primary Health 2020 (Q12). Marca proposada: `ceo_r3`.
-CEO_R3 = (anys("CH0024638196", 2022, 2023, 2024) | anys("CH0364749348", 2017, 2018, 2019)
-          | anys("DE0006452907", 2018, 2019, 2020, 2021) | anys("DE000A0LD6E6", 2018)
-          | anys("ES0124244E34", 2025) | anys("ES0148396007", 2016, 2017, 2018) | anys("GB0002162385", 2018)
-          | anys("GB0033986497", 2017) | anys("GB00BYRJ5J14", 2020) | anys("IT0003506190", 2019)
-          | anys("IT0004810054", 2024) | anys("IT0004827447", 2016, 2017)
-          | anys("IT0005090300", 2022, 2023, 2024, 2025))
-
-# founderceo_rob_ft_nomes_ab: files FT on l'FT no té fonts A/B segons la base (CTS Eventim i LVMH). Decisió
-# pendent (docs/COLUMNES_DERIVADES.md, decisió 3). Marca proposada: `ft_sense_font_ab`.
-FT_SENSE_FONT_AB = (anys("DE0005470306", *range(2019, 2026)) | anys("FR0000121014", *range(2016, 2026)))
+# Fets que no surten de cap altre camp primari: es llegeixen de marques (decisions de Jordi del 9/12/2026,
+# lot de correcció 14):
+#   r3_president_fundador   president executiu fundador que només seria CEO per R3 (Richemont 2017, Luxottica)
+#   ceo_r3                  el CEO de la fila ho és per R3, amb el càrrec vacant
+#   pre_d37_1 / _0 / _nd    classificació de la fila amb el criteri anterior a la D37
+#   ft_sense_font_ab        fundador transformador sense fonts A/B (cap fila: la Q7 ja les exigeix)
+PRE_D37 = {"pre_d37_1": "1", "pre_d37_0": "0", "pre_d37_nd": "no_determinat"}
 
 # founderceo_rob_sense_decisions_doctorat: decisions de Doctorat que es reverteixen (fórmula v8 r1,
 # docs/REGISTRE_CANVIS.md §4). La fila en deixa de dependre si un lot de correcció posterior n'ha canviat
@@ -85,19 +70,9 @@ FT_SENSE_FONT_AB = (anys("DE0005470306", *range(2019, 2026)) | anys("FR000012101
 DECISIONS_DOCTORAT = {"C0220", "C0241", "3_steinhoff", "4_mediclinic", "5_swedbank_b", "5_swedbank_e", "6_unicaja"}
 
 # Cel·les amb una decisió pendent: conserven el valor de dades/ (docs/COLUMNES_DERIVADES.md, «Decisions»).
+# Les decisions 1, 2 i 3 es van tancar el 9/12/2026 (lot de correcció 14): no en queda cap.
 DASSAULT = anys("FR0000130650", *range(2016, 2021)) | anys("FR0014003TT8", 2021, 2022, 2023)
-DECISIO_PENDENT = {
-    # Decisió 1: escissió i fundació corporativa de Dassault Systèmes (lots/correccio2_pendents.csv)
-    "founderceo_rob_fundacio_corporativa_com_0": DASSAULT,
-    "founderceo_rob_spinoff_com_0": DASSAULT,
-    "founderceo_rob_fundador_escissio_com_0": DASSAULT,
-    "founderceo_rob_sense_origen_intern": DASSAULT,
-    # Decisió 2: D37a sense cita contemporània, 0 o valor de pre_d37 (lots/correccio2_pendents.csv)
-    "founderceo_rob_cita_contemporania": anys("GB00B17BBQ50", 2016, 2017) | anys("GB00BG12Y042", 2023)
-    | anys("GB00BYRJ5J14", 2020),
-    # Decisió 3: FT sense fonts A/B (LVMH: el valor sense FT passa de ND a 0 amb la Q7)
-    "founderceo_rob_ft_nomes_ab": anys("FR0000121014", *range(2016, 2026)),
-}
+DECISIO_PENDENT: dict[str, set] = {}
 
 COLS = [
     "a_mostra_principal", "a_mostra_nomes_verificats", "a_mostra_nomes_certificades", "n_ceos",
@@ -127,14 +102,14 @@ REGLA = {
     "founderceo_rob_na_i_nd_com_0": "NA_sense_ceo i no_determinat → 0; la resta copia FounderCEO",
     "founderceo_rob_nd_com_1": "no_determinat → 1; la resta copia FounderCEO",
     "founderceo_rob_fundacio_corporativa_com_0": "F amb la marca fundacio_corporativa → 0; la resta copia FounderCEO",
-    "founderceo_rob_r3_president_exec_com_1": "president executiu fundador que només seria CEO per R3 → 1; la resta copia FounderCEO",
+    "founderceo_rob_r3_president_exec_com_1": "marca r3_president_fundador (president executiu fundador que només seria CEO per R3) → 1; la resta copia FounderCEO",
     "founderceo_rob_sense_ft": "F amb FT a `regles` (l'1 ve de l'FT) → 0 (Q7); la resta copia FounderCEO",
-    "founderceo_rob_ft_nomes_ab": "F amb FT a `regles` i l'FT sense fonts A/B → el valor sense FT; la resta copia FounderCEO",
+    "founderceo_rob_ft_nomes_ab": "F amb FT a `regles` i la marca ft_sense_font_ab → el valor sense FT; la resta copia FounderCEO (cap fila té la marca: la Q7 ja exigeix fonts A/B)",
     "founderceo_rob_spinoff_com_0": "F amb spinoff=1 → 0; la resta copia FounderCEO",
     "founderceo_rob_r2b_com_na": "R2b (a `regles` o marca r2b) → NA_sense_ceo; la resta copia FounderCEO",
-    "founderceo_rob_pre_d37": "F per D37 → la classificació amb el criteri anterior (entrada manual); la resta copia FounderCEO",
+    "founderceo_rob_pre_d37": "F per D37 → la classificació amb el criteri anterior, de la marca pre_d37_1, pre_d37_0 o pre_d37_nd; la resta copia FounderCEO",
     "founderceo_rob_sense_origen_intern": "F amb la marca origen_intern → no_determinat; la resta copia FounderCEO",
-    "founderceo_rob_sense_r3": "CEO per R3 amb el càrrec vacant → NA_sense_ceo; la resta copia FounderCEO",
+    "founderceo_rob_sense_r3": "marca ceo_r3 (CEO per R3 amb el càrrec vacant) → NA_sense_ceo; la resta copia FounderCEO",
     "founderceo_rob_cita_contemporania": "F amb d37_cita_contemporania=no → 0 (D37a, regla 27); la resta copia FounderCEO",
     "founderceo_rob_sense_fundador_transformador": "fundador_transformador=1 → founderceo_rob_pre_d37; la resta copia FounderCEO (v8 r1)",
     "sense_fundador_transformador": "còpia de founderceo_rob_sense_fundador_transformador",
@@ -225,15 +200,16 @@ def recalcula(r: dict, lots_fc: dict) -> dict[str, str]:
     v["founderceo_rob_na_i_nd_com_0"] = si(fc in (NA, ND), "0")
     v["founderceo_rob_nd_com_1"] = si(fc == ND, "1")
     v["founderceo_rob_fundacio_corporativa_com_0"] = si(f and "fundacio_corporativa" in m, "0")
-    v["founderceo_rob_r3_president_exec_com_1"] = si(k in R3_PRESIDENT_FUNDADOR, "1")
+    v["founderceo_rob_r3_president_exec_com_1"] = si("r3_president_fundador" in m, "1")
     v["founderceo_rob_sense_ft"] = si(es_ft, "0")
-    v["founderceo_rob_ft_nomes_ab"] = si(es_ft and k in FT_SENSE_FONT_AB, v["founderceo_rob_sense_ft"])
+    v["founderceo_rob_ft_nomes_ab"] = si(es_ft and "ft_sense_font_ab" in m, v["founderceo_rob_sense_ft"])
     v["founderceo_rob_spinoff_com_0"] = si(f and r["spinoff"] == "1", "0")
     v["founderceo_rob_r2b_com_na"] = si("R2b" in rg or "r2b" in m, NA)
-    # Entrada manual: la classificació anterior a la D37 no és a cap camp primari (decisió 4)
-    v["founderceo_rob_pre_d37"] = si(f and "D37" in rg, r["founderceo_rob_pre_d37"])
+    # La classificació anterior a la D37 es llegeix de la marca pre_d37_* (decisió 4); sense marca, el valor de dades/
+    pre = next((PRE_D37[x] for x in PRE_D37 if x in m), r["founderceo_rob_pre_d37"])
+    v["founderceo_rob_pre_d37"] = si(f and "D37" in rg, pre)
     v["founderceo_rob_sense_origen_intern"] = si(f and "origen_intern" in m, ND)
-    v["founderceo_rob_sense_r3"] = si(k in CEO_R3, NA)
+    v["founderceo_rob_sense_r3"] = si("ceo_r3" in m, NA)
     v["founderceo_rob_cita_contemporania"] = si(f and r["d37_cita_contemporania"] == "no", "0")
     v["founderceo_rob_sense_fundador_transformador"] = si(r["fundador_transformador"] == "1", v["founderceo_rob_pre_d37"])
     v["sense_fundador_transformador"] = v["founderceo_rob_sense_fundador_transformador"]
@@ -267,7 +243,8 @@ def calcula() -> tuple[list[dict], list[dict], list[dict], int]:
     for r in base:
         k = (r["isin"], r["any"])
         rec = recalcula(r, lots_fc)
-        n_manual += r["FounderCEO"] == "1" and "D37" in conjunt(r.get("regles", ""))
+        n_manual += (r["FounderCEO"] == "1" and "D37" in conjunt(r.get("regles", ""))
+                     and not conjunt(r.get("marques", "")) & set(PRE_D37))
         fila = {"isin": r["isin"], "any": r["any"]}
         for c in COLS:
             val = rec[c]
@@ -324,13 +301,11 @@ def informe(out: list[dict], difs: list[dict], pendents: list[dict], n_manual: i
     else:
         L.append("Cap.")
     L += ["", "## Entrades manuals", "",
-          f"- `founderceo_rob_pre_d37` a les {n_manual} files F per D37 (`D37` a `regles`): el valor es pren de "
-          "`dades/`, perquè la classificació anterior a la D37 no és a cap camp primari (decisió 4 de "
-          "`docs/COLUMNES_DERIVADES.md`). D'aquí també `founderceo_rob_sense_fundador_transformador` a les que "
-          "tenen `fundador_transformador`=1.",
-          f"- Llistes de l'script, fets sense camp primari: `R3_PRESIDENT_FUNDADOR` ({len(R3_PRESIDENT_FUNDADOR)} files), "
-          f"`CEO_R3` ({len(CEO_R3)}), `FT_SENSE_FONT_AB` ({len(FT_SENSE_FONT_AB)}). Marques proposades a "
-          "`docs/COLUMNES_DERIVADES.md`."]
+          f"- Files F per D37 sense la marca `pre_d37_*` (el valor de `founderceo_rob_pre_d37` es pren de `dades/`): "
+          f"{n_manual}.",
+          "- Les llistes que l'script portava (CEO per R3, president executiu fundador per R3 i classificació "
+          "anterior a la D37) són ara marques de la base: `ceo_r3`, `r3_president_fundador` i `pre_d37_1`, "
+          "`pre_d37_0` o `pre_d37_nd` (lot de correcció 14)."]
     return "\n".join(L) + "\n"
 
 
