@@ -3,8 +3,9 @@
 """Marca per tornar a buscar les captures de Wayback que no són el document (Claude, 24/11/2026).
 
 La verificació (`verifica_cites.py`) dona `captura_no_llegible` quan la captura `id_` no és
-el document: Wayback la va desar amb una resposta d'error (`http_404`, `http_410`) o el
-fitxer arxivat no s'obre (`pdftotext_error`, `binari_no_llegible`, `html_sense_text`).
+el document: Wayback la va desar amb una resposta d'error (`http_404`, `http_410`, `http_403`),
+el fitxer arxivat no s'obre (`pdftotext_error`, `binari_no_llegible`, `html_sense_text`) o no
+s'ha pogut baixar (`http_5xx`, `xarxa`, `temps_max`).
 Per a cada URL en aquesta situació:
   1. s'anota a l'historial (`--historial`) la captura dolenta i el motiu;
   2. es treu la URL dels resultats d'arxiu, perquè `wayback_arxiva.py --refes` la torni a
@@ -30,7 +31,12 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-MOTIUS = ("http_404", "http_410", "pdftotext_error", "binari_no_llegible", "html_sense_text")
+# Des del 10/12/2026 (Claude) també es tornen a buscar les captures amb resposta 403 (el web va
+# rebutjar el rastrejador de l'arxiu i es va desar la pàgina de rebuig) i les que han fallat per
+# un error de xarxa, del servidor o de temps en baixar-les (una altra captura del mateix document
+# sol baixar bé). Com la resta, com a molt `--max-intents` vegades per URL.
+MOTIUS = ("http_404", "http_410", "pdftotext_error", "binari_no_llegible", "html_sense_text",
+          "http_403", "http_429", "http_5", "xarxa", "temps_max")
 CAMPS_HIST = ["url", "url_wayback_dolenta", "timestamp_dolent", "motiu", "data", "intent"]
 
 
@@ -78,6 +84,8 @@ def main() -> int:
         if v.get("estat") != "captura_no_llegible":
             continue
         motiu = next((m for m in MOTIUS if (v.get("detall") or "").startswith(m)), "")
+        if motiu == "binari_no_llegible" and "application/json" in (v.get("detall") or ""):
+            continue  # un JSON és llegible des del 10/12/2026 (verifica_cites.py el torna a verificar)
         url = (v.get("url") or "").strip()
         wb = (v.get("url_wayback") or "").strip()
         # Només si la verificació és de la captura vigent (no d'una d'anterior).
