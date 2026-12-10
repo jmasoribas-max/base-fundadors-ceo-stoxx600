@@ -7,7 +7,7 @@ Procés automàtic que arxiva a la Wayback Machine (Internet Archive) els docume
 | Fitxer | Origen | Què fa |
 |---|---|---|
 | [`wayback_arxiva.py`](wayback_arxiva.py) | Script de DF (SHA-256 original `c26f0dd045d76cd4b36cc49c402fdaf505ea04d93798503fc2154f8a353bf55c`; branca `df/fitxers-per-claude`, commit `529f1d0`), **adaptat per Claude el 24/11/2026**: només accepta una captura existent si Wayback la va desar amb resposta 200, i amb `--refes` torna a buscar (primer de tot) les URL la captura de les quals no és el document, sense tornar a triar els timestamps dolents | Per a cada URL, busca una captura existent (API `available` i CDX) i, si no n'hi ha, en demana una de nova amb Save Page Now. Les claus només es llegeixen de l'entorn i només s'envien a web.archive.org; no s'imprimeixen enlloc |
-| [`refes_captures.py`](refes_captures.py) | Claude | Abans d'arxivar: treu dels resultats les URL la captura de les quals no és el document (`http_404`, `http_410`, `http_403`, `pdftotext_error`, `binari_no_llegible` que no sigui JSON, `html_sense_text`) o no s'ha pogut baixar (`http_429`, `http_5xx`, `xarxa`, `temps_max`), i els seus parells de la verificació, perquè es tornin a buscar i a verificar. Com a molt dues vegades per URL; historial a `wayback/captures_refetes.csv` |
+| [`refes_captures.py`](refes_captures.py) | Claude | Abans d'arxivar: treu dels resultats les URL la captura de les quals no és el document (`http_404`, `http_410`, `http_403`, `pdftotext_error`, `binari_no_llegible` que no sigui JSON, `html_sense_text`) o no s'ha pogut baixar (`http_429`, `http_5xx`, `xarxa`, `temps_max`), i els seus parells de la verificació, perquè es tornin a buscar i a verificar. Com a molt dues vegades per URL; historial a `wayback/captures_refetes.csv`. Amb `--flexible`, també marca per a una captura nova les URL que es llegeixen però no tenen la cita (vegeu més avall) |
 | [`verifica_flexible.py`](verifica_flexible.py) | Claude | Segona comprovació dels parells `cita_no_trobada` i `cita_parcial`: busca la cita en altres captures de la mateixa URL (índex CDX, resposta 200) i amb la comparació flexible (mateixes paraules i ordre; sense tenir en compte espais, guions de final de línia ni talls «[…]»). `porta_al_registre.py --flexible` en porta el resultat al registre: `si` si la cita és exacta en una altra captura i `si_flexible` si només hi és amb la comparació flexible |
 | [`mostra_control.py`](mostra_control.py) | Claude | Mostra de control: torna a comprovar una mostra aleatòria de parells `cita_ok` amb un codi independent (baixada, extracció de text i normalització pròpies). S'activa amb l'entrada `mostra_control` del flux |
 | [`verifica_cites.py`](verifica_cites.py) | Script de DF (SHA-256 original `0f45779681bf30a3284efc7df3977fd012a5896298da8d0a6cdfc824d9db3d5a`), **adaptat per Claude**: camins com a opcions; no processa parells sense cita; no escriu els parells sense captura (queden pendents); torna a verificar els parells que havien fallat per un error intern de l'script | Baixa la captura `id_` de cada URL, n'extreu el text (`pdftotext` o HTML) i comprova si hi és la cita. No fa servir claus |
@@ -69,6 +69,18 @@ Amb la cua de verificació buida (execució 48570739866), 576 entrades del regis
 | JSON d'un registre públic (`binari_no_llegible`, `application/json`) | 28 | `verifica_cites.py` llegeix ara el JSON (text original, JSON compacte i valors de text) i retira aquests parells perquè es tornin a verificar |
 | Resposta 404 o 410 a la captura | 20 | Dos intents ja fets a la majoria; revisió manual |
 | URL que no s'ha pogut arxivar | 4 | Revisió manual |
+
+## Captura nova quan la cita no hi és (10/12/2026)
+
+El lot 30 va revisar 218 cites que el flux no trobava a la captura: en 133 (61 %) la cita era literalment al document d'avui, i la captura era d'una altra versió. El flux no en demanava cap de nova, perquè la captura es llegia.
+
+Des del 10/12/2026, `refes_captures.py --flexible` marca les URL del registre la captura de les quals es llegeix però no té la cita, ni exacta ni amb la comparació flexible, ni en cap altra captura existent (`no_trobada` a `verifica_flexible.py`). `wayback_arxiva.py` en demana una captura nova amb Save Page Now, sense buscar-ne cap d'existent (`forca_nova` a `refes.csv`). Regles:
+
+- Una sola captura nova per URL per aquest motiu (`cita_no_trobada` a `wayback/captures_refetes.csv`), i com a molt 120 URL per execució.
+- Només es tornen a verificar els parells que no eren `cita_ok`. Els que ja ho eren conserven la captura on es van trobar.
+- Si la captura nova falla, es torna a una captura existent i la cita continua com a no trobada: cal una font alternativa o corregir la cita.
+
+Prova en local amb els resultats de l'execució 48570739866: 335 URL, que cobreixen 535 de les 798 entrades del registre amb la cita no trobada.
 
 ## Segona comprovació (25/11/2026)
 
