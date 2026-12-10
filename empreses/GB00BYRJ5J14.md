@@ -75,3 +75,17 @@ Canvis aplicats a `dades/base_isin_any_v8r3.csv` amb l'OK de Jordi. Detall a `lo
 
 - **L31-GB00BYRJ5J14-F01** · fundador · 2020-2022 · [V] · `D37`. «Harry Hyman founded the Company in 1996 and has served on the Board as Managing Director from that time. On completion of the internalisation on 5 January 2021, Harry Hyman was appointed as Chief Executive Officer.» [Font original](https://www.phpgroup.co.uk/media/fxclk44o/primary_health_properties_plc_annual_report_2022.pdf).
 - **L31-GB00BYRJ5J14-F02** · fundador · 2020-2022 · [V] · `D37`. «This accolade is down to the sound governance framework we have in place and the excellent work, investment discipline and dedication of our highly experienced management team, led by the CEO and founder, Harry Hyman, in delivering high quality, modern medical centres for GPs and other primary care professionals in the UK and Ireland.» [Font original](https://www.phpgroup.co.uk/media/fxclk44o/primary_health_properties_plc_annual_report_2022.pdf).
+
+## Correcció de coherència (correccio14_claude)
+
+Canvis aplicats a `dades/base_isin_any_v8r3.csv` amb l'OK de Jordi. Detall a `lots/` i a `docs/REGISTRE_CANVIS.csv`.
+
+- **CO14-134** · 2020 · `marques`: «de_facto;D37;r3_managing_director;gestio_externa» → «de_facto;D37;r3_managing_director;gestio_externa;pre_d37_1;ceo_r3». `pre_d37_1`: desa a la fila la classificació anterior a la D37 (decisió 4), que fins ara només era a la columna de robustesa; `ceo_r3`: el CEO de la fila ho és per R3, amb el càrrec vacant (decisió 5)
+- **CO14-135** · 2021 · `marques`: «de_facto;D37» → «de_facto;D37;pre_d37_1». `pre_d37_1`: desa a la fila la classificació anterior a la D37 (decisió 4), que fins ara només era a la columna de robustesa
+- **CO14-136** · 2022 · `marques`: «de_facto;D37» → «de_facto;D37;pre_d37_1». `pre_d37_1`: desa a la fila la classificació anterior a la D37 (decisió 4), que fins ara només era a la columna de robustesa
+
+## Correcció de coherència (correccio14_claude)
+
+Canvis aplicats a `dades/base_isin_any_v8r3.csv` amb l'OK de Jordi. Detall a `lots/` i a `docs/REGISTRE_CANVIS.csv`.
+
+- **CO14D-037** · 2020 · `founderceo_rob_cita_contemporania`: «1» → «0». Columna derivada recalculada per estat/derivades.py. Regla: F amb d37_cita_contemporania=no → 0 (D37a, regla 27); la resta copia FounderCEO. Per què: sense canvi d'etiqueta: la columna no seguia la regla

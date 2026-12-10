@@ -4,8 +4,8 @@ Fitxer generat per `estat/estat_files.py`. No l'editis a mà. Definicions a [`es
 
 Entrades llegides:
 
-- `dades/base_isin_any_v8r3.csv` SHA-256 `555030ddb8cb173040165ee4c69cd251d974605d1dcf57ad7c1c71756291833f`
-- `docs/REGISTRE_CANVIS.csv` SHA-256 `6d97a08cf0f5a536058bb0892fdc90d2a58dd466bc258a5f6c82bab8d2b16fd7` (22.447 entrades)
+- `dades/base_isin_any_v8r3.csv` SHA-256 `381196cb9a3dfcbab7963238f2277377c6ba91bb33f6120b760c77551f99e12c`
+- `docs/REGISTRE_CANVIS.csv` SHA-256 `85293b662de6f90d0d7b6556ac6c78a3e01f9239514e9d7044ee4bbb96fd959f` (22.515 entrades)
 - `PENDENTS.md` SHA-256 `923f2d5261bb7eb1e63464a375488a6bed135b23921c1175594acfe6bc0cd684`
 - `estat/dubtes_tancats.csv` SHA-256 `e008555e34a8de5f201564d6386a0e238e52e434227fd9cbc672872b9c366215`
 

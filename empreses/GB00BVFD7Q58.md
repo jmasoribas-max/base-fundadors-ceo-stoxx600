@@ -117,3 +117,9 @@ Canvis aplicats a `dades/base_isin_any_v8r3.csv` amb l'OK de Jordi. Detall a `lo
 ## Lot 28 · dubtes_oberts
 
 - **L28-GB00BVFD7Q58-R01** · revisio_font · 2017 · [V] · `context`. «Martin Gilbert Co-Chief Executive Martin was appointed Director and Co-Chief Executive on 14 August 2017. He is co-founder (and former chief executive) of Aberdeen Asset Management PLC and has been a director since 1983.» [Font original](https://data.fca.org.uk/artefacts/NSM/data-migration/166306782.pdf).
+
+## Correcció de coherència (correccio14_claude)
+
+Canvis aplicats a `dades/base_isin_any_v8r3.csv` amb l'OK de Jordi. Detall a `lots/` i a `docs/REGISTRE_CANVIS.csv`.
+
+- **CO14-133** · 2016 · `marques`: «co_ceo» → «». es treu `co_ceo`: la fila té un sol CEO (la marca venia d'altres anys de l'empresa)

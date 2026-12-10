@@ -304,6 +304,16 @@ Paraules de Jordi a la sessió de Claude del 9/12/2026: «Accepto les recomanaci
 - **Knorr-Bremse 2019-2020:** direcció col·legiada transitòria (R2b) a les dues dates; `regles` passa a `R2b;a`.
 - **Hereu transformador:** queda pendent de parlar-ne amb la directora si la marca s'aplica a totes les empreses on el lot 36 n'ha trobat.
 
+Paraules de Jordi a la mateixa sessió, més tard: «perfecte, endavant», sobre les set decisions tècniques de `docs/COLUMNES_DERIVADES.md` i el lot de marques. Aplicat al lot de correcció 14. Cap d'aquestes decisions no canvia `FounderCEO` ni `ceos`.
+
+- **Columnes derivades sense llistes.** Tot el que `estat/derivades.py` necessita és a un camp primari. Marques noves: `pre_d37_1`, `pre_d37_0` i `pre_d37_nd` (el valor de `founderceo_rob_pre_d37` a les files F per D37), `ceo_r3` (CEO per R3 amb el càrrec vacant) i `r3_president_fundador` (Richemont 2017 i Luxottica 2016-2017).
+- **Dassault Systèmes 2016-2023:** `spinoff`=1 i `fundador_escissio`=1, com Arkema i Cellnex (escissió de Dassault Aviation del 1981, amb cita de l'emissor).
+- **Cita no contemporània (D37a):** `founderceo_rob_cita_contemporania` val 0 a totes les files F amb `d37_cita_contemporania`=no (regla 27).
+- **FT amb fonts A/B:** com que la Q7 exigeix una transformació documentada en una font A/B, `founderceo_rob_ft_nomes_ab` copia l'etiqueta. La marca `ft_sense_font_ab` queda definida i cap fila no la porta.
+- **`founderceo_rob_c_com_nd`:** en congelar la base s'hi copia la versió calculada amb l'evidència (`estat/robusteses.py`).
+- **`ft_rob_3anys`:** històrica congelada; no es fa servir a l'article.
+- **Marca `co_ceo`:** només la porten les files amb més d'un CEO a `ceos`.
+
 ## Metodologia vigent
 
 La metodologia vigent per a aquest treball és només la del repositori: aquestes instruccions (`AGENTS.md` / `CLAUDE.md`, amb el mateix contingut normatiu) i els documents del repositori als quals remeten. El text complet vigent és `docs/METODOLOGIA_3_Articles_v0.10.10.md` (SHA-256 `61112829dce1cbcebafc5ebcf9e04eb738566934369931cec597aeac2e14ec07`), afegit al repositori el 23/11/2026; `docs/METODOLOGIA.md` n'és la porta d'entrada. No la busquis a Google Drive, Gmail, Slack ni cap altra font. Si hi trobes versions antigues de la metodologia (per exemple, al Drive), no s'apliquen.
@@ -337,3 +347,5 @@ Actualitzat el 7/12/2026 per Claude (lot 34, fase 1), perquè Jordi el revisi i 
 Actualitzat el 8/12/2026 per Claude (lot de correcció 10), perquè Jordi el revisi i el fusioni: decisions de Jordi del 8/12/2026 sobre el lot 34 (1&1 Drillisch, Wise, Stadler, Moncler, hereu transformador, dos consellers amb el càrrec legal).
 
 Actualitzat el 9/12/2026 per Claude (lot de correcció 13), perquè Jordi el revisi i el fusioni: decisions de Jordi del 9/12/2026 sobre els lots 36 i 37 (Andritz, Casino, Elia, Aedifica, Fresenius Medical Care, ocupador anterior sense nom, Knorr-Bremse).
+
+Actualitzat el 9/12/2026 per Claude (lot de correcció 14), perquè Jordi el revisi i el fusioni: decisions de Jordi del 9/12/2026 sobre les columnes derivades i les marques (`docs/COLUMNES_DERIVADES.md`).
