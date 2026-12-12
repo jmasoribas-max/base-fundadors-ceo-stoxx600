@@ -160,6 +160,20 @@ def _carrega_refes(path: Path) -> dict:
     return refes
 
 
+def _carrega_forcades(path: Path) -> set:
+    """URL de les quals cal demanar una captura nova sense buscar-ne cap d'existent (Claude,
+    10/12/2026): la captura vigent es llegeix, però la cita no hi és (refes_captures.py)."""
+    forcades = set()
+    if not path.is_file():
+        return forcades
+    with path.open(newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            url = (row.get("url") or "").strip()
+            if url and (row.get("forca_nova") or "").strip() == "1":
+                forcades.add(url)
+    return forcades
+
+
 def _obre_sortida(path: Path):
     nou = (not path.is_file()) or path.stat().st_size == 0
     f = path.open("a", newline="", encoding="utf-8")
@@ -495,6 +509,7 @@ def processa(args) -> int:
     agrupat = _carrega_input(entrada)
     fets = _carrega_fets(sortida)
     refes = _carrega_refes(Path(args.refes)) if args.refes else {}
+    forcades = _carrega_forcades(Path(args.refes)) if args.refes else set()
     pendents = []
     indicades = []
     for url, info in agrupat.items():
@@ -546,13 +561,17 @@ def processa(args) -> int:
 
         for i, (url, info) in enumerate(pendents, start=1):
             print("Consulta %d/%d" % (i, total_net))
-            try:
-                ts, wb, codi, nota = _busca_captura_existent(
-                    sessio, url, info["anys"], args.pausa, args.max_reintents,
-                    frozenset(refes.get(url, ())),
-                )
-            except requests.RequestException:
-                ts, wb, codi, nota = "", "", "", "excepció de xarxa en la consulta"
+            if url in forcades:
+                # La cita no era a cap captura existent: se'n demana una de nova directament.
+                ts, wb, codi, nota = "", "", "", "captura nova demanada"
+            else:
+                try:
+                    ts, wb, codi, nota = _busca_captura_existent(
+                        sessio, url, info["anys"], args.pausa, args.max_reintents,
+                        frozenset(refes.get(url, ())),
+                    )
+                except requests.RequestException:
+                    ts, wb, codi, nota = "", "", "", "excepció de xarxa en la consulta"
             if ts and wb:
                 _escriu(
                     f,
@@ -574,6 +593,40 @@ def processa(args) -> int:
                 sessio, url, access, secret, args.pausa, args.max_reintents
             )
             resultat["url"] = url
+            if url in forcades and resultat.get("estat") != "capturada":
+                # No s'ha pogut fer la captura nova: es torna a una captura existent (sense les
+                # excloses), perquè la URL no es quedi sense captura. La cita continuarà sense
+                # trobar-s'hi i caldrà una font alternativa.
+                try:
+                    ts, wb, codi, nota2 = _busca_captura_existent(
+                        sessio, url, info["anys"], args.pausa, args.max_reintents,
+                        frozenset(refes.get(url, ())),
+                    )
+                except requests.RequestException:
+                    ts, wb, codi, nota2 = "", "", "", ""
+                if ts and wb:
+                    _escriu(
+                        f,
+                        writer,
+                        {
+                            "url": url,
+                            "estat": "ja_existia",
+                            "timestamp_captura": ts,
+                            "url_wayback": wb,
+                            "http_codi": codi,
+                            "missatge": "%s (la captura nova demanada ha fallat: %s)"
+                            % (nota2, (resultat.get("missatge") or "")[:120]),
+                        },
+                    )
+                    n_ja += 1
+                    _pausa(args.pausa)
+                    continue
+            if url in forcades and resultat.get("estat") == "capturada":
+                resultat["missatge"] = (resultat.get("missatge") or "") + " (nova: la cita no era a les captures existents)"
+                _escriu(f, writer, resultat)
+                n_cap += 1
+                _pausa(args.pausa)
+                continue
             if nota and resultat.get("estat") == "error":
                 resultat["missatge"] = (
                     resultat.get("missatge") or ""
