@@ -7,7 +7,9 @@
 # salta); (4) comprova si la cita literal és a la captura (id_); (5) desa els resultats a
 # la branca `wayback-dades`. És reprenible: cada execució continua on ho va deixar l'anterior.
 # Abans d'arxivar, les URL la captura de les quals no és el document (pàgina d'error o fitxer
-# que no s'obre) es tornen a buscar com a molt dues vegades (refes_captures.py). Amb
+# que no s'obre) es tornen a buscar com a molt dues vegades (refes_captures.py). Si la captura
+# es llegeix però la cita no hi és, ni en cap altra captura existent, se'n demana una de nova,
+# una sola vegada per URL (refes_captures.py --flexible). Amb
 # `mostra_control` > 0, una mostra de parells `cita_ok` es torna a comprovar amb un codi
 # independent (mostra_control.py). Els parells amb la cita no trobada passen per una segona
 # comprovació: altres captures de la mateixa URL i comparació flexible (verifica_flexible.py).
@@ -73,6 +75,7 @@ jobs:
           --resultats treball/resultats_arxiu.csv
           --verificacio treball/verificacio_cites.csv
           --historial treball/captures_refetes.csv
+          --flexible treball/verificacio_flexible.csv
           --sortida treball/refes.csv
       - name: Prepara la llista d'URL
         run: python scripts/wayback/prepara_entrada.py --sortida treball/entrada.csv

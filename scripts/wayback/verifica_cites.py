@@ -53,9 +53,11 @@ USER_AGENT = (
 )
 PAUSA_MIN = 2.0
 MAX_REINTENTS = 5
-MAX_BYTES = 80 * 1024 * 1024
+# Límit de mida per fitxer. 80 MB fins al 10/12/2026; 260 MB des d'aleshores (Claude), perquè
+# alguns informes ESEF i integrats passen de 80 MB i quedaven com a `mida_excedida`.
+MAX_BYTES = 260 * 1024 * 1024
 TIMEOUT = (20, 120)
-TEMPS_MAX_TOTAL = 300  # segons per descarrega, encara que el servidor no respongui
+TEMPS_MAX_TOTAL = 900  # segons per descarrega, encara que el servidor no respongui (300 fins al 10/12/2026)
 
 
 class TempsMaxExcedit(Exception):
@@ -398,8 +400,22 @@ def treu_errors_interns(path: Path) -> int:
         reader = csv.DictReader(f)
         camps = reader.fieldnames or []
         files = list(reader)
-    bons = [r for r in files if not (r.get("estat") == "captura_no_llegible"
-                                     and (r.get("detall") or "").startswith("excepció_interna"))]
+    def cal_refer(r: dict) -> bool:
+        if r.get("estat") != "captura_no_llegible":
+            return False
+        detall = r.get("detall") or ""
+        if detall.startswith("excepció_interna"):
+            return True
+        # Claude, 10/12/2026: els fitxers descartats per mida amb un límit anterior es tornen a
+        # verificar si caben en el límit vigent. Els que continuen passant-se'n queden anotats amb
+        # una mida superior al límit i no es tornen a provar. També els JSON, que abans es
+        # tractaven com a binaris.
+        m = re.match(r"mida_excedida(?:_content_length)?:(\d+)", detall)
+        if m and int(m.group(1)) <= MAX_BYTES:
+            return True
+        return detall.startswith("binari_no_llegible:content_type=application/json")
+
+    bons = [r for r in files if not cal_refer(r)]
     if len(bons) == len(files):
         return 0
     with path.open("w", newline="", encoding="utf-8") as f:
@@ -464,6 +480,52 @@ def html_a_text(raw: bytes, content_type: str = "") -> str:
     for tag in soup(["script", "style", "noscript", "template"]):
         tag.decompose()
     return soup.get_text("\n", strip=True)
+
+
+def json_a_text(raw: bytes, content_type: str = "") -> str:
+    """Text d'una resposta JSON (API de registres públics, models de pàgina). Claude, 10/12/2026.
+
+    Torna, una sota l'altra, tres versions: el text tal com és, el JSON compacte (sense espais
+    entre claus i valors, que és com el citen les entrades del registre) i els valors de text,
+    sense etiquetes HTML. Així la cita es troba tant si és un fragment del JSON com si és una frase
+    d'un dels valors."""
+    charset = "utf-8"
+    m = re.search(r"charset=([A-Za-z0-9_.:-]+)", content_type or "", re.I)
+    if m:
+        charset = m.group(1).strip().strip('"')
+    s = None
+    for enc in (charset, "utf-8", "cp1252", "latin-1"):
+        try:
+            s = raw.decode(enc)
+            break
+        except (LookupError, UnicodeDecodeError):
+            s = None
+    if s is None:
+        s = raw.decode("utf-8", errors="replace")
+    parts = [s]
+    try:
+        obj = json.loads(s)
+    except ValueError:
+        return s
+    parts.append(json.dumps(obj, ensure_ascii=False, separators=(",", ":")))
+    valors: list[str] = []
+
+    def recorre(x) -> None:
+        if isinstance(x, str):
+            if "<" in x and ">" in x:
+                x = BeautifulSoup(x, "lxml").get_text(" ", strip=True)
+            if x.strip():
+                valors.append(x.strip())
+        elif isinstance(x, dict):
+            for v in x.values():
+                recorre(v)
+        elif isinstance(x, list):
+            for v in x:
+                recorre(v)
+
+    recorre(obj)
+    parts.append("\n".join(valors))
+    return "\n".join(parts)
 
 
 def pdf_a_text(pdf_path: Path) -> tuple[str, str]:
@@ -536,6 +598,8 @@ def detecta_tipus(raw: bytes, content_type: str, url: str) -> str:
     ct = (content_type or "").lower()
     if "pdf" in ct:
         return "pdf"
+    if "json" in ct:
+        return "json"
     if "html" in ct or "xml" in ct or "xhtml" in ct:
         return "html"
     ul = (url or "").lower().split("?")[0]
@@ -744,6 +808,10 @@ def extreu_de_cache_o_baixa(url: str, url_wb: str, cache_dir: Path, sessio_pausa
             error = err_wb
         elif len(normalitza(text)) < 20:
             error = f"html_sense_text:chars={len(text)}:bytes={len(raw)}"
+    elif tipus == "json":
+        text = json_a_text(raw, info.get("content_type") or "")
+        if len(normalitza(text)) < 20:
+            error = f"json_sense_text:bytes={len(raw)}"
     elif tipus == "zip":
         text = zip_a_text(raw)
         if len(normalitza(text)) < 40:
