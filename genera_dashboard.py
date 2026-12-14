@@ -2746,7 +2746,12 @@ def pagina_metodologia(ctx: Context, model: dict, E: dict, stats: Counter) -> st
             "regulat; (3) regulador o registre; (4) font B.</p>")
     def sense(codi: str) -> str:
         url, text = ref_metodologia(codi)
-        return f"Codi de la base sense resum aprovat en aquest lloc. Vegeu la metodologia vigent, {enllac_ext(url, text)}."
+        on = {"FT": ("#criteris-fundador", "Pas 2, fundador transformador"),
+              "D10": ("#criteris-empresa", "Quina empresa compta com a fundada"),
+              "D10b_prelacio": ("#criteris-fundador", "Pas 2, escissió"),
+              "holding_interposada": ("#criteris-empresa", "Quina empresa compta com a fundada")}.get(codi)
+        resum = f'Resum a «<a href="{on[0]}">{on[1]}</a>». ' if on else ""
+        return f"{resum}Text complet a la metodologia vigent, {enllac_ext(url, text)}."
     F = REGLES_FRASE
     regles = [
         ("R1", "Per al CEO", esc(F["R1"])),
@@ -2788,9 +2793,151 @@ def pagina_metodologia(ctx: Context, model: dict, E: dict, stats: Counter) -> st
         f"<li>Valors d'«origen de la cita» no mostrats: <b>{fmt_int(stats['origen_cita_ocult'])}</b>.</li>"
         f"<li>URL del rastre secundari no mostrades: <b>{fmt_int(stats['v75_urls_ocultes_terme_restringit'])}</b>.</li>"
     )
+    # --- Criteris de CEO i de fundador: resum esquemàtic (petició de Jordi, 14/12/2026) ---
+    # Recomptes calculats de la base i de l'estat de cada fila, no escrits a mà.
+    files_tot = [f for e in model["empreses"].values() for f in e["files"]]
+    via: Counter = Counter()
+    prova: Counter = Counter()
+    for f in files_tot:
+        if f["lletra"] == "F":
+            rg = set(f["regles"])
+            via["ft" if "FT" in rg else "escissio" if "D10b_prelacio" in rg else "cita"] += 1
+        elif f["lletra"] == "P":
+            c2 = f["est"]["c2_fundador"]
+            prova[c2[len("ok_prova_"):].split("|")[0] if c2.startswith("ok_prova_") else "incompleta"] += 1
+
+    def nf(n: int) -> str:
+        return f'{fmt_int(n)} {"fila" if n == 1 else "files"}'
+
+    def taula(caps: list[str], files: list[list[str]], cls: str = "") -> str:
+        cap = "".join(f"<th scope='col'>{c}</th>" for c in caps)
+        cos_t = "".join("<tr>" + "".join((f"<th scope='row'>{c}</th>" if i == 0 else f"<td>{c}</td>") for i, c in enumerate(fl)) + "</tr>"
+                        for fl in files)
+        return f'<div class="taula-wrap"><table class="taula-crit {cls}"><thead><tr>{cap}</tr></thead><tbody>{cos_t}</tbody></table></div>'
+
+    t_ceo = taula(["Ordre", "Qui compta com a CEO", "Exemple"], [
+        ["<b>1.</b> Títol", "Qui té el títol de CEO o el càrrec legal equivalent del país: <i>Vorstandsvorsitzender</i>, conseller delegat, "
+                           "<i>président-directeur général</i> o <i>directeur général</i>, <i>verkställande direktör</i>, <i>administrateur délégué</i>, "
+                           "o el <i>Gérant</i> d'una societat comanditària per accions.", "La gran majoria de files"],
+        ["<b>2.</b> Interí", "Un CEO nomenat formalment en funcions. Si la direcció provisional és col·legiada, els seus membres compten com a CEO interins conjunts.", "Knorr-Bremse 2019-2020"],
+        ["<b>3.</b> Primer executiu", "Només si el càrrec de CEO és vacant: la persona que una font A o B descriu literalment com a primer executiu "
+                                      "(per exemple, un president executiu que assumeix la direcció).", "ITV 2017 (Peter Bazalgette)"],
+        ["<b>4.</b> Sense CEO", "Si després d'una cerca documentada no s'aplica cap dels passos anteriors, la fila queda sense CEO i surt de la mostra principal.",
+         f"Richemont 2017 · {nf(et['NA'])}"],
+    ])
+    t_ceo_casos = taula(["Cas", "Criteri", "Exemple"], [
+        ["Co-CEO", "Tots dos són CEO. Si un és fundador, la fila és de fundador-CEO.", "Zalando"],
+        ["President executiu i conseller delegat", "El CEO és qui el document regulat de l'emissor designa com a primer executiu. Si no en designa cap, mana el càrrec legal. "
+                                                    "Si dues persones tenen el càrrec legal de conseller delegat, són co-CEO.", "Telefónica (el president)"],
+        ["Empresa gestionada per un tercer", "Mana el document de l'emissor de cada any. Si declara que no té direcció pròpia, la fila queda sense CEO.", "Tritax Big Box 2018-2021"],
+        ["Canvi de CEO durant l'any", "Compta qui ho era el 31 d'octubre; cal la data exacta del canvi.", "BillerudKorsnäs 2017"],
+        ["CEO de baixa o impedit", "Continua sent el CEO mentre el càrrec no quedi vacant.", ""],
+        ["Quin document ho acredita", "Un document de l'emissor o del regulador del mateix exercici. Si no n'hi ha, un interval: el nomenament, amb data igual o anterior al 31 d'octubre, "
+                                      "i un document que l'anomena CEO en una data igual o posterior.", f"Interval: {nf(E['interval'])}"],
+    ])
+    t_si = taula(["Via", "Què cal", "Exemple", "Files"], [
+        ["<b>Cita de fundador</b>", "Una font de l'emissor diu que la persona és fundadora o cofundadora de l'empresa cotitzada, del grup o d'una predecessora. "
+                                    "Compten <i>founder</i>, <i>co-founder</i>, <i>Gründer</i>, <i>fondateur</i>, <i>oprichter</i> o <i>grundare</i>; "
+                                    "«founded», «set up», «established» o «started» amb la persona com a subjecte; i «founding member», «founding partner» o «founding director». "
+                                    "Una font B sola val si cap font A o B no la contradiu.",
+         "Zalando (Robert Gentz i David Schneider), Ocado (Tim Steiner), Wise (Kristo Käärmann)", fmt_int(via["cita"])],
+        ["<b>Escissió</b>", "El primer CEO d'una empresa escindida no és fundador per defecte. Ho és si una font de l'emissor l'anomena fundador o si ja era fundador de la matriu.",
+         "Arkema (Thierry Le Hénaff)", fmt_int(via["escissio"])],
+        ["<b>Fundador transformador</b>", "No va fundar l'empresa, però en pren el control (n'és el primer accionista individual), n'és el CEO o el president executiu "
+                                          "i en transforma el negoci. Les tres coses, documentades en una font A o B.",
+         "LVMH (Bernard Arnault), ACS (Florentino Pérez), Moncler (Remo Ruffini)", fmt_int(via["ft"])],
+    ], "amb-n")
+    no_compten = "".join(f"<li>{x}</li>" for x in (
+        "«Founder-led», «founding shareholder» i «founding CEO» o «CEO fundador» sols: aquest últim vol dir primer CEO, no fundador.",
+        "Ser fundador d'una altra entitat, o d'una empresa que la cotitzada va comprar.",
+        "Ser hereu o familiar del fundador.",
+        "Haver arribat amb una compra per la direcció o per un fons (MBO o LBO), tret que l'emissor l'anomeni fundador.",
+        "Haver esdevingut primer accionista a través de la retribució.",
+    ))
+    t_no = taula(["Prova", "Què demostra", "Parts que cal documentar", "Exemple", "Files"], [
+        ["<b>a</b> · Llista de fundadors", "L'emissor diu qui va fundar l'empresa i el CEO no hi és.",
+         "La llista tancada de fundadors. «Founded by X», en singular, val com a llista tancada.", "SAP (Christian Klein)", fmt_int(prova["a"])],
+        ["<b>e</b> · Origen no personal", "L'empresa la va crear l'Estat o una altra empresa, sense cap persona fundadora.",
+         "L'origen. Si la matriu té fundadors persona física, també que el CEO no n'és un.", "Deutsche Telekom (Timotheus Höttges)", fmt_int(prova["e"])],
+        ["<b>b</b> · Edat", "L'any de la fundació, el CEO tenia menys de 18 anys o no havia nascut.",
+         "L'any de fundació i l'any de naixement del CEO.", "Deutsche Bank (Christian Sewing)", fmt_int(prova["b"])],
+        ["<b>d</b> · Carrera", "El CEO entra a l'empresa 3 anys o més després de la fundació i abans treballava en un altre lloc.",
+         "L'any de fundació, l'ocupador anterior i l'any d'entrada.", "Novartis (Vasant Narasimhan)", fmt_int(prova["d"])],
+        ["<b>c</b> · Antiguitat", "Han passat 64 anys o més entre la fundació i l'inici del mandat. És una prova de reserva, només si no hi ha cap dada d'edat.",
+         "L'any de fundació i l'inici del mandat.", "", fmt_int(prova["c"])],
+    ], "amb-n")
+    t_empresa = taula(["Situació", "Criteri", "Exemple"], [
+        ["Holding nova, canvi de seu, canvi d'ISIN o vehicle de compra", "No és una fundació nova: compta la fundació del negoci operatiu.",
+         "Dassault Systèmes (canvi d'ISIN), Aroundtown (canvi de seu el 2017)"],
+        ["Fusió o reorganització dins el mateix grup", "Tampoc no és una fundació nova.", ""],
+        ["Fusió entre iguals", "Compten els fundadors de totes les parts, però només si la font la descriu com a fusió o combinació (no com a adquisició) "
+                               "o si cap part no té més del 60 % del capital de l'entitat resultant. Si no és clar, no s'aplica.",
+         ""],
+        ["Adquisició", "El fundador de l'empresa comprada no esdevé fundador de la compradora.", ""],
+        ["Dates de fundació que es contradiuen", "Preval la de l'emissor; després, la d'un registre o regulador; després, la d'una font B. La prova d'edat fa servir la més recent de les plausibles.",
+         "Covivio"],
+    ])
+    discutibles = "".join(f"<li>{x}</li>" for x in (
+        "els fundadors transformadors;",
+        "els fundadors d'una escissió;",
+        "les cites de fundador publicades després de l'any de la fila;",
+        "les files resoltes només amb la prova d'antiguitat (c) o amb una llista de fundadors d'un sol nom;",
+        "els CEO identificats com a primer executiu (pas 3) o per interval;",
+        "les fonts que es contradiuen (preval la font A, i queda anotat).",
+    ))
+    criteris = f"""<section class="seccio" id="criteris"><h2>Criteris de CEO i de fundador</h2>
+<p>Cada fila es decideix en tres passos, sempre en aquest ordre:</p>
+<ol class="esquema">
+<li><span class="pas">1</span><b>Qui era el CEO el 31 d'octubre?</b><span>La persona amb el títol de CEO o el càrrec legal equivalent. Si no n'hi ha cap, la fila queda <b>sense CEO</b>.</span></li>
+<li><span class="pas">2</span><b>Alguna font diu que és fundador?</b><span>Si una font A o B ho diu amb una cita literal, la fila és de <b>fundador-CEO</b>.</span></li>
+<li><span class="pas">3</span><b>Es pot demostrar que no ho és?</b><span>Amb una de cinc proves, la fila és de <b>no fundador</b>. Si no es pot demostrar ni una cosa ni l'altra, queda <b>indeterminada</b>.</span></li>
+</ol>
+<p>Tres principis valen per a tota la base:</p>
+<ul class="principis">
+<li><b>Data fixa.</b> El CEO és el del 31 d'octubre de cada any, la mateixa data de la fotografia de l'índex.</li>
+<li><b>Prova positiva.</b> Tant el sí com el no necessiten una cita literal d'una font A o B, amb un enllaç que qualsevol pot obrir.</li>
+<li><b>Sense prova, no es decideix.</b> No es posa mai un «no fundador» per manca d'informació.</li>
+</ul>
+<p class="nota">Resultat a la base: {nf(et['F'])} de fundador-CEO, {nf(et['P'])} de no fundador, {nf(et['NA'])} sense CEO i {nf(et['ND'])} indeterminades.</p>
+
+<h3 id="criteris-ceo">Pas 1. Qui és el CEO el 31 d'octubre</h3>
+<p>S'aplica el primer pas que es compleix:</p>
+{t_ceo}
+<h4>Casos particulars</h4>
+{t_ceo_casos}
+
+<h3 id="criteris-fundador">Pas 2. Quan el CEO és fundador</h3>
+<p>N'hi ha prou amb una d'aquestes tres vies:</p>
+{t_si}
+<h4>Què no fa fundador</h4>
+<ul>{no_compten}</ul>
+
+<h3 id="criteris-no-fundador">Pas 3. Quan el CEO no és fundador</h3>
+<p>Un «no fundador» només compta si la prova és completa: totes les parts, cadascuna amb la seva cita. Hi ha cinc proves. Primer es proven la <b>a</b> i la <b>e</b>, que només demanen saber com es va fundar l'empresa; les altres necessiten dades de la persona.</p>
+{t_no}
+<p class="nota">Queden {nf(prova['incompleta'])} de no fundador sense cap prova completa.</p>
+
+<h3 id="criteris-empresa">Quina empresa compta com a fundada</h3>
+<p>Les proves es fan contra la fundació del negoci, no contra l'última forma jurídica:</p>
+{t_empresa}
+
+<h3 id="criteris-discutibles">Criteris discutibles</h3>
+<p>Quan la classificació d'una fila depèn d'un criteri que es podria discutir, la fila porta una marca. Això permet repetir l'anàlisi tractant aquestes files d'una altra manera (com a no fundador, com a indeterminades o fora de la mostra) i veure si els resultats canvien. Les marques principals són:</p>
+<ul>{discutibles}</ul>
+
+<h3 id="criteris-literatura">D'on venen els criteris</h3>
+<ul>
+<li><b>Fahlenbrach (2009)</b> i <b>Adams, Almeida i Ferreira (2009)</b>: primer s'identifica el CEO i després es comprova si és fundador; tots els membres de l'equip fundador compten; en una fusió entre iguals compten els fundadors de totes dues parts. La prova d'antiguitat (c) n'és una adaptació més prudent.</li>
+<li><b>Villalonga i Amit (2006)</b>: els hereus, els directius arribats amb una compra i els que esdevenen primers accionistes per la retribució no són fundadors.</li>
+<li><b>Andres (2008)</b> i <b>Barontini i Caprio (2006)</b>: el fundador transformador.</li>
+</ul>
+<p class="nota">Aquest apartat és un resum. El text complet, amb totes les regles i decisions, és als {'<a href="#documents">documents que manen</a>'}.</p>
+</section>"""
+
     cos = f"""<section class="cap-pagina">
 <h1>Mètode</h1>
-<p class="entradeta">Com es llegeix aquest lloc i com es decideix cada fila, en llenguatge planer. La metodologia que mana és la del repositori; aquest resum no la substitueix.</p>
+<p class="entradeta">Com es decideix cada fila i com es llegeix aquest lloc, en llenguatge planer. La metodologia que mana és la del repositori; aquest resum no la substitueix.</p>
+<nav class="index-pagina" aria-label="Contingut d'aquesta pàgina"><a href="#criteris">Criteris de CEO i de fundador</a><a href="#fonts">Fonts A, B i C</a><a href="#acabada-def">Quan una fila està acabada</a><a href="#llegenda">Llegenda del lloc</a><a href="#documents">Documents</a></nav>
 </section>
 <div class="text-llarg">
 <section class="seccio" id="pregunta"><h2>La pregunta</h2>
@@ -2798,6 +2945,8 @@ def pagina_metodologia(ctx: Context, model: dict, E: dict, stats: Counter) -> st
 <p>Per a cada fila, qui era el CEO el <b>31 d'octubre</b> d'aquell any. Aquesta data no es canvia.</p>
 <p>I si aquell CEO era fundador de l'empresa (FounderCEO): F, P, ND o NA, sempre amb una cita literal d'una font A o B.</p>
 </section>
+{criteris}
+<section class="seccio" id="fonts"><h2>Fonts A, B i C</h2>{nivells}{pref}</section>
 <section class="seccio" id="llegenda"><h2>Llegenda</h2>
 <h3>Etiquetes FounderCEO</h3>{etiq}
 <h3>Estat de cada fila</h3>{estats}
@@ -2810,7 +2959,6 @@ def pagina_metodologia(ctx: Context, model: dict, E: dict, stats: Counter) -> st
 <ul class="condicions">{condicions}</ul>
 <p class="nota">Definició completa: {enllac_ext(f"{GH_BLOB}/estat/README.md", "estat/README.md")}.</p>
 </section>
-<section class="seccio" id="fonts"><h2>Fonts A, B i C</h2>{nivells}{pref}</section>
 <section class="seccio" id="marques"><h2>Marques de prova</h2>
 <p class="nota">Codis de les columnes <code>marca_prova</code> del registre i <code>regles</code> de la base. Quan un codi no té resum aprovat en aquest lloc, remet a la metodologia.</p>
 {regles_html}
@@ -2836,7 +2984,7 @@ def pagina_metodologia(ctx: Context, model: dict, E: dict, stats: Counter) -> st
 </section>
 </div>"""
     return pagina(ctx, titol="Mètode · Fundadors-CEO STOXX Europe 600",
-                  descripcio="Com es llegeixen les etiquetes F, P, ND i NA, l'estat de cada fila, les fonts i les marques de prova.",
+                  descripcio="Criteris per decidir qui és el CEO i si és fundador, fonts, estat de cada fila i llegenda del lloc.",
                   cos=cos, prefix="", actiu="metode", cls_body="p-metode")
 
 
@@ -3616,6 +3764,24 @@ details.tecnic > summary { cursor: pointer; font-size: 13px; color: var(--enllac
 .def-cap { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
 .def:target { background: var(--nv-fons); }
 .prec, .condicions { padding-left: 20px; }
+/* Criteris de CEO i de fundador (pàgina Mètode) */
+.index-pagina { display: flex; flex-wrap: wrap; gap: 8px 10px; margin-top: 18px; }
+.index-pagina a { font-size: 14px; padding: 5px 12px; border: 1px solid var(--linia-forta); border-radius: 999px; text-decoration: none; color: var(--tinta-2); }
+.index-pagina a:hover { border-color: var(--tinta); color: var(--tinta); }
+.esquema { list-style: none; padding: 0; margin: 16px 0 20px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.esquema li { max-width: none; background: var(--sup-2); border: 1px solid var(--linia); border-radius: 6px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+.esquema li b { font: 600 17px/1.3 var(--serif); }
+.esquema li > span:last-child { font-size: 14px; color: var(--tinta-2); }
+.esquema li > span:last-child b { font: 600 14px var(--font); color: var(--tinta); }
+.esquema .pas { width: 26px; height: 26px; border-radius: 50%; background: var(--tinta); color: var(--sup); font: 700 14px/26px var(--font); text-align: center; }
+.principis { padding-left: 20px; }
+.text-llarg h4 { margin: 22px 0 4px; font: 600 15px var(--font); color: var(--tinta-2); }
+.taula-crit { margin: 8px 0 6px; font-size: 14px; }
+.taula-crit th[scope="row"] { font-weight: 400; min-width: 150px; white-space: normal; }
+.taula-crit td { min-width: 150px; }
+.taula-crit td:last-child, .taula-crit thead th:last-child { color: var(--tinta-2); }
+.taula-crit.amb-n td:last-child, .taula-crit.amb-n thead th:last-child { text-align: right; min-width: 56px; white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--tinta); }
+@media (max-width: 760px) { .esquema { grid-template-columns: 1fr; } }
 
 /* Peu */
 .peu { border-top: 1px solid var(--linia); }
