@@ -1,6 +1,6 @@
 # Estat de l'arxivament a Wayback i de la verificació de cites
 
-- Generat: 2026-12-16 21:54 UTC; execució `49905921117`; codi de `main` `ecec171`.
+- Generat: 2026-12-17 06:45 UTC; execució `49988622091`; codi de `main` `ecec171`.
 - Fitxers: `resultats_arxiu.csv` (una fila per URL i intent; mana l'última), `verificacio_cites.csv` (una fila per ISIN-any, camp, URL i cita).
 
 ## Arxivament
