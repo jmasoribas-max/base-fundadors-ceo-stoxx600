@@ -25,3 +25,10 @@ La primera execució amb les cites noves (51044336470) va mostrar un error del v
 - `refes_captures.py` torna a demanar la còpia quan el ZIP arxivat està tallat, com ja feia amb els PDF.
 
 Prova amb els documents originals: les 27 cites que són en ZIP sencers s'han trobat, també amb el codi independent de control. Cap de les 27 cites alterades a propòsit no s'ha donat per bona. L'error només podia fer perdre cites bones, no donar-ne per bones de falses.
+
+## Resultat
+
+- Files del lot: 148; acabades: 148.
+- Cites noves: 111 (77 de CEO i 34 de fundador), de les quals 106 verificades a la còpia de Wayback (104 exactes i 2 amb la comparació flexible). Les 5 restants tenen una còpia tallada, amb error o d'una altra versió, i la fila es recolza en una altra cita que sí que està verificada.
+- Total de la base: 6.008 files acabades de 6.012. Abans del lot n'hi havia 5.839.
+- Philips 2018 (NL0000009538): la cita de CEO verificada a la còpia és de font B (RTÉ/Reuters, 22/10/2018; D4b). Les de l'emissor (informe anual 2018 i comunicat del tercer trimestre) són al registre, però la còpia no es pot llegir.
