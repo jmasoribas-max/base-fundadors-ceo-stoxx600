@@ -163,7 +163,10 @@ def verifica(url: str, cita: str) -> tuple[str, str]:
                 t = "\n".join(parts)
         except Exception:  # noqa: BLE001
             pass
-    if len(t) < 1500:
+    # Un PDF curt (p. ex. un comunicat d'una pàgina) no és una pàgina de bloqueig: el mínim de 1.500 caràcters és
+    # per a les pàgines HTML (22/12/2026).
+    es_pdf = fn.exists() and fn.read_bytes()[:4] == b"%PDF"
+    if len(t) < (300 if es_pdf else 1500):
         return "no_accessible", f"text de {len(t)} caràcters (bloqueig o pàgina amb JavaScript)"
     nc = norm_text(cita)
     if nc and nc[:250] in norm_text(t):
