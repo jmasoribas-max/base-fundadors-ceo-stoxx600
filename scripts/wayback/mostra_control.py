@@ -17,12 +17,14 @@ import argparse
 import csv
 import hashlib
 import html
+import io
 import random
 import re
 import subprocess
 import tempfile
 import time
 import unicodedata
+import zipfile
 from pathlib import Path
 
 import requests
@@ -57,6 +59,13 @@ def text_de(raw: bytes) -> str:
                 p = subprocess.run(["pdftotext", "-q", *mode, t.name, "-"], capture_output=True, timeout=600)
                 parts.append(p.stdout.decode("utf-8", "ignore"))
             return "\n".join(parts)
+    if raw[:2] == b"PK":  # informe ESEF: el text és als fitxers XHTML del ZIP (22/12/2026)
+        try:
+            with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                return "\n".join(text_de(z.read(n)) for n in z.namelist()
+                                 if n.lower().endswith((".xhtml", ".html", ".htm")))
+        except zipfile.BadZipFile:  # ZIP tallat
+            return ""
     t = raw.decode("utf-8", "ignore")
     t = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", t)
     return re.sub(r"<[^>]+>", " ", t)

@@ -47,7 +47,9 @@ from pathlib import Path
 # un error de xarxa, del servidor o de temps en baixar-les (una altra captura del mateix document
 # sol baixar bé). Com la resta, com a molt `--max-intents` vegades per URL.
 MOTIUS = ("http_404", "http_410", "pdftotext_error", "binari_no_llegible", "html_sense_text",
-          "http_403", "http_429", "http_5", "xarxa", "temps_max")
+          "http_403", "http_429", "http_5", "xarxa", "temps_max",
+          "zip_sense_text_extractible")  # 22/12/2026: ZIP tallat (p. ex. a 1 MB) que no s'obre
+RE_ZIP = re.compile(r"(?i)\.zip(\?|$)|downloadregisterfile")
 CAMPS_HIST = ["url", "url_wayback_dolenta", "timestamp_dolent", "motiu", "data", "intent"]
 MOTIU_CITA = "cita_no_trobada"  # la captura es llegeix, però la cita no hi és: se'n demana una de nova
 
@@ -133,6 +135,10 @@ def main() -> int:
             url = (v.get("url") or "").strip()
             wb = (v.get("url_wayback") or "").strip()
             if not url or not wb or url in dolentes or url in ja_demanades:
+                continue
+            # Un possible ZIP jutjat sense llegir els `.xhtml` (abans del 22/12/2026): primer es torna a
+            # verificar la mateixa captura (verifica_cites.py); no cal demanar-ne cap de nova.
+            if RE_ZIP.search(url) and "extractor=xhtml" not in (v.get("detall") or ""):
                 continue
             if timestamp(vigent.get(url, "")) != timestamp(wb):
                 continue

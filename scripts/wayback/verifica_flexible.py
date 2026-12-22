@@ -77,6 +77,8 @@ def text_de(raw: bytes) -> str:
                 p = subprocess.run(["pdftotext", "-q", *mode, t.name, "-"], capture_output=True, timeout=600)
                 parts.append(p.stdout.decode("utf-8", "ignore"))
             return "\n\f\n".join(parts)
+    if raw[:2] == b"PK":  # ZIP (informe ESEF, Office): el mateix extractor que verifica_cites.py (22/12/2026)
+        return vc().zip_a_text(raw)
     t = raw.decode("utf-8", "ignore")
     t = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", t)
     import html
@@ -104,14 +106,20 @@ def flexible(cita: str, text: str) -> str:
     return ""
 
 
-def estricta(cita: str, text: str) -> bool:
-    """La mateixa normalització que verifica_cites.py (coincidència exacta de la cadena normalitzada)."""
+def vc():
+    """El mòdul verifica_cites.py, carregat una sola vegada."""
     import importlib.util
     global _VC
     if "_VC" not in globals():
         spec = importlib.util.spec_from_file_location("vc", Path(__file__).with_name("verifica_cites.py"))
         _VC = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(_VC)
+    return _VC
+
+
+def estricta(cita: str, text: str) -> bool:
+    """La mateixa normalització que verifica_cites.py (coincidència exacta de la cadena normalitzada)."""
+    _VC = vc()
     c = _VC.normalitza(cita)
     return bool(c) and c in _VC.normalitza(text)
 
@@ -165,7 +173,10 @@ def main() -> int:
     if out_p.is_file() and out_p.stat().st_size:
         with out_p.open(newline="", encoding="utf-8") as f:
             previs = list(csv.DictReader(f))
-        fets = {(r["url_wayback"], r["cita"]) for r in previs if r.get("estat_flexible") != "error_baixada"}
+        # Els ZIP jutjats abans que es llegissin els `.xhtml` (22/12/2026) es tornen a fer una vegada.
+        fets = {(r["url_wayback"], r["cita"]) for r in previs if r.get("estat_flexible") != "error_baixada"
+                and not (r.get("estat_flexible") == "no_trobada" and vc().pot_ser_zip(r.get("url") or "")
+                         and vc().MARCA_XHTML not in (r.get("detall") or ""))}
         previs = [r for r in previs if (r["url_wayback"], r["cita"]) in fets]
     pendents = [r for r in cands if (r.get("url_wayback", ""), r["cita"]) not in fets]
     per_url: dict[str, list[dict]] = {}
@@ -214,6 +225,8 @@ def main() -> int:
                     est, det = ("error_baixada" if err.startswith("error") else "captura_no_llegible"), err or "text_buit"
                 else:
                     est, det = "no_trobada", f"captures provades: {1 + len(alt_textos or [])}"
+                    if vc().pot_ser_zip(r.get("url", "")):
+                        det += f" {vc().MARCA_XHTML}"
             nous.append({"isin": r.get("isin", ""), "any": r.get("any", ""), "camp": r.get("camp", ""), "url": r.get("url", ""),
                          "url_wayback": wb, "cita": r["cita"], "estat_estricte": r.get("estat", ""),
                          "estat_flexible": est, "detall": det, "url_wayback_nova": nova})
