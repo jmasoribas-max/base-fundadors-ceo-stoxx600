@@ -16,3 +16,12 @@ Notes:
 - Scout24 2025 (DE000A12DM80): l'emissor no dona el nom de l'ocupador anterior, igual que a la cita que se substitueix.
 - Boliden: l'emissor situa la fusió que dona origen al grup el 1931 i el descobriment del jaciment el 1924. La prova b no canvia amb cap de les dues dates.
 - Quatre files queden fora del lot perquè no els falta una còpia, sinó la prova: Azimut 2016 i Swedbank 2016-2018.
+
+## Correcció del verificador de Wayback
+
+La primera execució amb les cites noves (51044336470) va mostrar un error del verificador. `zip_a_text` no llegia els fitxers `.xhtml`, que és on hi ha el text dels informes anuals en format ESEF (AMF/DILA i AFM). Les cites sortien com a «no trobades» tot i ser a la còpia. S'ha corregit així:
+
+- `verifica_cites.py`, `verifica_flexible.py` i `mostra_control.py` llegeixen ara els `.xhtml`. Les cites de possibles ZIP que havien quedat com a no trobades es tornen a comprovar una sola vegada (marca `extractor=xhtml`).
+- `refes_captures.py` torna a demanar la còpia quan el ZIP arxivat està tallat, com ja feia amb els PDF.
+
+Prova amb els documents originals: les 27 cites que són en ZIP sencers s'han trobat, també amb el codi independent de control. Cap de les 27 cites alterades a propòsit no s'ha donat per bona. L'error només podia fer perdre cites bones, no donar-ne per bones de falses.

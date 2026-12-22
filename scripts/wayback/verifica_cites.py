@@ -401,6 +401,8 @@ def treu_errors_interns(path: Path) -> int:
         camps = reader.fieldnames or []
         files = list(reader)
     def cal_refer(r: dict) -> bool:
+        if zip_antic(r.get("url") or "", r.get("estat") or "", r.get("detall") or ""):
+            return True
         if r.get("estat") != "captura_no_llegible":
             return False
         detall = r.get("detall") or ""
@@ -567,7 +569,26 @@ def pdf_a_text(pdf_path: Path) -> tuple[str, str]:
     return text, ""
 
 
+# Claude, 22/12/2026: fins aleshores `zip_a_text` no llegia els fitxers `.xhtml`, que és on hi ha el text
+# dels informes anuals en format ESEF (AMF/DILA, AFM). Aquelles cites sortien com a no trobades tot i ser a
+# la captura. Els resultats dolents d'una URL que pot ser un ZIP porten ara aquesta marca al detall; els que
+# no la porten són de la versió antiga i es tornen a verificar una sola vegada.
+MARCA_XHTML = "extractor=xhtml"
+
+
+def pot_ser_zip(url: str) -> bool:
+    u = (url or "").lower()
+    return u.split("?")[0].endswith(".zip") or "downloadregisterfile" in u
+
+
+def zip_antic(url: str, estat: str, detall: str) -> bool:
+    """Resultat dolent d'un possible ZIP, obtingut amb l'extractor que no llegia els `.xhtml`."""
+    return (pot_ser_zip(url) and estat in ("cita_no_trobada", "cita_parcial")
+            and MARCA_XHTML not in (detall or ""))
+
+
 def zip_a_text(raw: bytes) -> str:
+    import html
     import io
     import zipfile
 
@@ -576,14 +597,15 @@ def zip_a_text(raw: bytes) -> str:
         with zipfile.ZipFile(io.BytesIO(raw)) as zf:
             for name in zf.namelist():
                 low = name.lower()
-                if low.endswith((".xml", ".txt", ".html", ".htm", ".rels")):
+                if low.endswith((".xml", ".txt", ".html", ".htm", ".xhtml", ".rels")):
                     data = zf.read(name)
                     try:
                         s = data.decode("utf-8")
                     except UnicodeDecodeError:
                         s = data.decode("latin-1", errors="replace")
                     # treu tags xml de manera simple
-                    s = re.sub(r"<[^>]+>", " ", s)
+                    s = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", s)
+                    s = html.unescape(re.sub(r"<[^>]+>", " ", s))
                     parts.append(s)
     except Exception as exc:  # noqa: BLE001
         return ""
@@ -1185,6 +1207,8 @@ def main() -> int:
                 files_out = []
                 for p in per_url[url]:
                     estat, detall = avalua_cita(p["cita"], text, meta, url_wb)
+                    if zip_antic(url, estat, detall):
+                        detall = f"{detall} {MARCA_XHTML}"
                     files_out.append(
                         {
                             **p,
