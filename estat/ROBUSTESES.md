@@ -6,14 +6,14 @@ Mostra principal (`a_mostra_principal`=1): 5.967 files. 379 F (6.35 %).
 
 | Columna | Files que canvien (tota la base) | F a la mostra | P a la mostra | ND a la mostra | Altres a la mostra | % F (F / (F + P)) |
 |---|---:|---:|---:|---:|---:|---:|
-| `founderceo_rob_regla25_nd` | 740 | 340 | 4888 | 739 | 0 | 6.50 % |
+| `founderceo_rob_regla25_nd` | 738 | 340 | 4890 | 737 | 0 | 6.50 % |
 | `founderceo_rob_r25_p1p2` | 98 | 373 | 5496 | 98 | 0 | 6.36 % |
 | `founderceo_rob_r25_p3` | 156 | 379 | 5432 | 156 | 0 | 6.52 % |
 | `founderceo_rob_r25_p4` | 31 | 349 | 5588 | 30 | 0 | 5.88 % |
 | `founderceo_rob_r25_p6` | 3 | 376 | 5588 | 3 | 0 | 6.30 % |
 | `founderceo_rob_r25_p7` | 12 | 379 | 5576 | 12 | 0 | 6.36 % |
-| `founderceo_rob_r25_p8` | 425 | 379 | 5163 | 425 | 0 | 6.84 % |
-| `founderceo_rob_sense_interval` | 52 | 371 | 5544 | 52 | 0 | 6.27 % |
+| `founderceo_rob_r25_p8` | 423 | 379 | 5165 | 423 | 0 | 6.84 % |
+| `founderceo_rob_sense_interval` | 51 | 371 | 5545 | 51 | 0 | 6.27 % |
 | `founderceo_rob_conflicte_fonts` | 7 | 386 | 5581 | 0 | 0 | 6.47 % |
 | `founderceo_rob_dues_fonts` | 11 | 369 | 5588 | 10 | 0 | 6.19 % |
 | `founderceo_rob_sense_gestio_externa` | 12 | 372 | 5587 | 0 | 8 | 6.24 % |
