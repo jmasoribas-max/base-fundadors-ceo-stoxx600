@@ -1,6 +1,6 @@
 # Estat de l'arxivament a Wayback i de la verificació de cites
 
-- Generat: 2027-01-02 06:41 UTC; execució `53261429054`; codi de `main` `fc4ab24`.
+- Generat: 2027-01-02 18:32 UTC; execució `53339653586`; codi de `main` `fc4ab24`.
 - Fitxers: `resultats_arxiu.csv` (una fila per URL i intent; mana l'última), `verificacio_cites.csv` (una fila per ISIN-any, camp, URL i cita).
 
 ## Arxivament
